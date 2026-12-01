@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--5dbef032-548c-5de3-b4e0-0fbf3ee42ccf",
+  "id": "bundle--3b2c778b-f8b1-5fd9-a913-36ca3402fbcc",
   "objects": [
     {
       "type": "attack-pattern",
@@ -979,18 +979,6 @@
     },
     {
       "type": "domain-name",
-      "id": "domain-name--02144e04-ed1d-5db8-bf2c-a8a02deced9e",
-      "value": "ip.sb",
-      "x_opencti_labels": [
-        "c:threat-intel",
-        "source:securelist",
-        "t:malware",
-        "t:cloud"
-      ],
-      "spec_version": "2.1"
-    },
-    {
-      "type": "domain-name",
       "id": "domain-name--090d06e2-e1c4-5962-9abb-8f9bda31ec92",
       "value": "fd.gstats-api-contd.cc",
       "x_opencti_labels": [
@@ -1042,15 +1030,15 @@
     },
     {
       "type": "domain-name",
-      "id": "domain-name--10a383d7-f2c4-5ad1-964e-283e7e23a745",
-      "value": "www.sacofficegov.com",
+      "id": "domain-name--0f87e84f-9d1f-513a-b4d1-9a6d90645674",
+      "value": "m.needtowatchthelist.com",
       "x_opencti_labels": [
         "c:threat-intel",
-        "source:unit42-blog",
-        "t:credential-theft",
+        "source:the-hacker-news",
         "t:malware",
         "t:phishing",
-        "t:cloud"
+        "t:vulnerability",
+        "t:ransomware"
       ],
       "spec_version": "2.1"
     },
@@ -1163,19 +1151,6 @@
         "c:threat-intel",
         "source:the-hacker-news",
         "t:malware"
-      ],
-      "spec_version": "2.1"
-    },
-    {
-      "type": "domain-name",
-      "id": "domain-name--4d6aa02a-bae2-5cbf-a5e8-3ca7abec69f4",
-      "value": "1688360.cc",
-      "x_opencti_labels": [
-        "c:threat-intel",
-        "source:bleepingcomputer",
-        "t:supply-chain",
-        "t:malware",
-        "t:vulnerability"
       ],
       "spec_version": "2.1"
     },
@@ -1295,20 +1270,6 @@
         "t:credential-theft",
         "amaterastealer",
         "nativeaot"
-      ],
-      "spec_version": "2.1"
-    },
-    {
-      "type": "domain-name",
-      "id": "domain-name--63d62212-ee13-5c3b-b182-e41fff6501f2",
-      "value": "www.maui-cocktailbar.com",
-      "x_opencti_labels": [
-        "c:threat-intel",
-        "source:unit42-blog",
-        "t:credential-theft",
-        "t:malware",
-        "t:phishing",
-        "t:cloud"
       ],
       "spec_version": "2.1"
     },
@@ -1444,20 +1405,6 @@
     },
     {
       "type": "domain-name",
-      "id": "domain-name--7426ae51-1e1a-5433-9fff-1bacd96d62fe",
-      "value": "www.thailisting.net",
-      "x_opencti_labels": [
-        "c:threat-intel",
-        "source:unit42-blog",
-        "t:credential-theft",
-        "t:malware",
-        "t:phishing",
-        "t:cloud"
-      ],
-      "spec_version": "2.1"
-    },
-    {
-      "type": "domain-name",
       "id": "domain-name--760af4ee-39c2-5895-8406-01970093a2bb",
       "value": "fr.hugo-mapp.co",
       "x_opencti_labels": [
@@ -1466,20 +1413,6 @@
         "t:credential-theft",
         "amaterastealer",
         "nativeaot"
-      ],
-      "spec_version": "2.1"
-    },
-    {
-      "type": "domain-name",
-      "id": "domain-name--76626bee-ced7-5567-8b5d-422e5f82f3f4",
-      "value": "www.wkuyda.com",
-      "x_opencti_labels": [
-        "c:threat-intel",
-        "source:unit42-blog",
-        "t:credential-theft",
-        "t:malware",
-        "t:phishing",
-        "t:cloud"
       ],
       "spec_version": "2.1"
     },
@@ -1641,20 +1574,6 @@
     },
     {
       "type": "domain-name",
-      "id": "domain-name--a12cc4c6-3e7e-5792-a409-30973823301a",
-      "value": "www.police.gr.com",
-      "x_opencti_labels": [
-        "c:threat-intel",
-        "source:unit42-blog",
-        "t:credential-theft",
-        "t:malware",
-        "t:phishing",
-        "t:cloud"
-      ],
-      "spec_version": "2.1"
-    },
-    {
-      "type": "domain-name",
       "id": "domain-name--a3aa75dd-792b-5dbe-9aeb-f757bdf86fe8",
       "value": "msiidentity.com",
       "x_opencti_labels": [
@@ -1803,20 +1722,6 @@
         "t:credential-theft",
         "amaterastealer",
         "nativeaot"
-      ],
-      "spec_version": "2.1"
-    },
-    {
-      "type": "domain-name",
-      "id": "domain-name--cdb9286c-32e2-55a6-a5f4-7eb59dfab083",
-      "value": "www.cloudflacecdn.com",
-      "x_opencti_labels": [
-        "c:threat-intel",
-        "source:unit42-blog",
-        "t:credential-theft",
-        "t:malware",
-        "t:phishing",
-        "t:cloud"
       ],
       "spec_version": "2.1"
     },
@@ -4260,15 +4165,6 @@
     },
     {
       "type": "identity",
-      "id": "identity--095f5718-2137-5099-82b8-bd41e3afdd7e",
-      "name": "Microsoft Security Blog",
-      "identity_class": "organization",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "identity",
       "id": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
       "name": "RSS Security Intelligence",
       "identity_class": "organization",
@@ -4352,15 +4248,6 @@
       "type": "identity",
       "id": "identity--dc361fa5-133f-51bd-a8b5-15d431012578",
       "name": "Check Point Research",
-      "identity_class": "organization",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "identity",
-      "id": "identity--e253d3e8-5383-5e99-af6f-52adf5e5633a",
-      "name": "Unit 42",
       "identity_class": "organization",
       "spec_version": "2.1",
       "created": "2026-11-21T16:48:06.000Z",
@@ -5020,33 +4907,6 @@
     },
     {
       "type": "indicator",
-      "id": "indicator--105b5db5-94b4-5315-9a8e-1716c71e8ac5",
-      "name": "104.13.106.166",
-      "pattern": "[ipv4-addr:value = '104.13.106.166']",
-      "pattern_type": "stix",
-      "pattern_version": "2.1",
-      "valid_from": "2026-11-17T16:48:10.000Z",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "external_references": [
-        {
-          "source_name": "Rapid7 Cybersecurity Blog",
-          "url": "https://www.rapid7.com/blog/post/etr-rapid7-detected-exploitation-of-cve-2026-90436-against-atlassian-confluence-data-center-n-able-n-central-also-exploited"
-        }
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:rapid7",
-        "t:vulnerability"
-      ],
-      "x_opencti_main_observable_type": "IPv4-Addr",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.001Z"
-    },
-    {
-      "type": "indicator",
       "id": "indicator--108ba0d7-907e-54bd-b642-ab4c2a83594b",
       "name": "https://sastoro.com/alpha/nrpilqjnut/",
       "pattern": "[url:value = 'https://sastoro.com/alpha/nrpilqjnut/']",
@@ -5601,36 +5461,6 @@
     },
     {
       "type": "indicator",
-      "id": "indicator--221c4051-44ce-5089-8a43-3164c83f77b7",
-      "name": "27.254.164.209",
-      "pattern": "[ipv4-addr:value = '27.254.164.209']",
-      "pattern_type": "stix",
-      "pattern_version": "2.1",
-      "valid_from": "2026-11-17T16:48:10.000Z",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "external_references": [
-        {
-          "source_name": "Unit 42",
-          "url": "https://unit42.paloaltonetworks.com/custom-rats-target-southeast-asia-governments"
-        }
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:unit42-blog",
-        "t:credential-theft",
-        "t:malware",
-        "t:phishing",
-        "t:cloud"
-      ],
-      "x_opencti_main_observable_type": "IPv4-Addr",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.001Z"
-    },
-    {
-      "type": "indicator",
       "id": "indicator--22b04258-8cd9-59c0-816d-d877259b914a",
       "name": "95.135.181.84",
       "pattern": "[ipv4-addr:value = '95.135.181.84']",
@@ -6070,66 +5900,6 @@
       "spec_version": "2.1",
       "created": "2026-11-21T16:48:06.000Z",
       "modified": "2026-11-21T16:48:06.002Z"
-    },
-    {
-      "type": "indicator",
-      "id": "indicator--30abb41b-15f3-59e8-af1b-25349bae84a7",
-      "name": "www.cloudflacecdn.com",
-      "pattern": "[domain-name:value = 'www.cloudflacecdn.com']",
-      "pattern_type": "stix",
-      "pattern_version": "2.1",
-      "valid_from": "2026-11-17T16:48:10.000Z",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "external_references": [
-        {
-          "source_name": "Unit 42",
-          "url": "https://unit42.paloaltonetworks.com/custom-rats-target-southeast-asia-governments"
-        }
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:unit42-blog",
-        "t:credential-theft",
-        "t:malware",
-        "t:phishing",
-        "t:cloud"
-      ],
-      "x_opencti_main_observable_type": "Domain-Name",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.001Z"
-    },
-    {
-      "type": "indicator",
-      "id": "indicator--30ef1b64-5dea-56ae-882a-5ff3d1ab8bd7",
-      "name": "www.maui-cocktailbar.com",
-      "pattern": "[domain-name:value = 'www.maui-cocktailbar.com']",
-      "pattern_type": "stix",
-      "pattern_version": "2.1",
-      "valid_from": "2026-11-17T16:48:10.000Z",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "external_references": [
-        {
-          "source_name": "Unit 42",
-          "url": "https://unit42.paloaltonetworks.com/custom-rats-target-southeast-asia-governments"
-        }
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:unit42-blog",
-        "t:credential-theft",
-        "t:malware",
-        "t:phishing",
-        "t:cloud"
-      ],
-      "x_opencti_main_observable_type": "Domain-Name",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.001Z"
     },
     {
       "type": "indicator",
@@ -8569,35 +8339,6 @@
     },
     {
       "type": "indicator",
-      "id": "indicator--75bd9240-4e62-530b-ab37-8fd35c19252a",
-      "name": "1688360.cc",
-      "pattern": "[domain-name:value = '1688360.cc']",
-      "pattern_type": "stix",
-      "pattern_version": "2.1",
-      "valid_from": "2026-11-17T16:48:10.000Z",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "external_references": [
-        {
-          "source_name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/optimizely-supply-chain-attack-delivers-malware-to-cnn-fox-news-bbc-salesforce-sites"
-        }
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:bleepingcomputer",
-        "t:supply-chain",
-        "t:malware",
-        "t:vulnerability"
-      ],
-      "x_opencti_main_observable_type": "Domain-Name",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.001Z"
-    },
-    {
-      "type": "indicator",
       "id": "indicator--75ea56f0-43af-5cf6-b891-f51cad39cb2c",
       "name": "https://msiidentity.com/pw",
       "pattern": "[url:value = 'https://msiidentity.com/pw']",
@@ -9821,36 +9562,6 @@
     },
     {
       "type": "indicator",
-      "id": "indicator--9b227952-fea9-5b08-bc4e-b521d32bda70",
-      "name": "www.police.gr.com",
-      "pattern": "[domain-name:value = 'www.police.gr.com']",
-      "pattern_type": "stix",
-      "pattern_version": "2.1",
-      "valid_from": "2026-11-17T16:48:10.000Z",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "external_references": [
-        {
-          "source_name": "Unit 42",
-          "url": "https://unit42.paloaltonetworks.com/custom-rats-target-southeast-asia-governments"
-        }
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:unit42-blog",
-        "t:credential-theft",
-        "t:malware",
-        "t:phishing",
-        "t:cloud"
-      ],
-      "x_opencti_main_observable_type": "Domain-Name",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.001Z"
-    },
-    {
-      "type": "indicator",
       "id": "indicator--9b2e9315-4cf0-5065-bd97-632786b8cc07",
       "name": "6583eb22ca554e749b647d68ae76f7279a8dc538196ebde1412669357a027de5",
       "pattern": "[file:hashes.'SHA-256' = '6583eb22ca554e749b647d68ae76f7279a8dc538196ebde1412669357a027de5']",
@@ -10386,36 +10097,6 @@
     },
     {
       "type": "indicator",
-      "id": "indicator--a49e226e-a5f5-5e0e-8e90-c6d99e63fee2",
-      "name": "www.thailisting.net",
-      "pattern": "[domain-name:value = 'www.thailisting.net']",
-      "pattern_type": "stix",
-      "pattern_version": "2.1",
-      "valid_from": "2026-11-17T16:48:10.000Z",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "external_references": [
-        {
-          "source_name": "Unit 42",
-          "url": "https://unit42.paloaltonetworks.com/custom-rats-target-southeast-asia-governments"
-        }
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:unit42-blog",
-        "t:credential-theft",
-        "t:malware",
-        "t:phishing",
-        "t:cloud"
-      ],
-      "x_opencti_main_observable_type": "Domain-Name",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.001Z"
-    },
-    {
-      "type": "indicator",
       "id": "indicator--a6b878bd-4c40-5a29-8973-ff844bdbb262",
       "name": "10f411e530c7bd86583ce80977d795837d85bab6b3ecb01fe3f3d069cdaeca8e",
       "pattern": "[file:hashes.'SHA-256' = '10f411e530c7bd86583ce80977d795837d85bab6b3ecb01fe3f3d069cdaeca8e']",
@@ -10802,36 +10483,6 @@
     },
     {
       "type": "indicator",
-      "id": "indicator--ad42bd07-acaa-57c5-ac64-cd4a42499e37",
-      "name": "www.wkuyda.com",
-      "pattern": "[domain-name:value = 'www.wkuyda.com']",
-      "pattern_type": "stix",
-      "pattern_version": "2.1",
-      "valid_from": "2026-11-17T16:48:10.000Z",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "external_references": [
-        {
-          "source_name": "Unit 42",
-          "url": "https://unit42.paloaltonetworks.com/custom-rats-target-southeast-asia-governments"
-        }
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:unit42-blog",
-        "t:credential-theft",
-        "t:malware",
-        "t:phishing",
-        "t:cloud"
-      ],
-      "x_opencti_main_observable_type": "Domain-Name",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.001Z"
-    },
-    {
-      "type": "indicator",
       "id": "indicator--ad5631a8-72b4-5738-8297-41a3185fbe46",
       "name": "https://geo.estimator-undermostshelving.in.net/dc06681a3f4e",
       "pattern": "[url:value = 'https://geo.estimator-undermostshelving.in.net/dc06681a3f4e']",
@@ -10918,6 +10569,36 @@
       "spec_version": "2.1",
       "created": "2026-11-21T16:48:06.000Z",
       "modified": "2026-11-21T16:48:06.002Z"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--b15d48a1-8c2f-515b-99cc-08657e7247ec",
+      "name": "m.needtowatchthelist.com",
+      "pattern": "[domain-name:value = 'm.needtowatchthelist.com']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-12-01T16:50:41.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "external_references": [
+        {
+          "source_name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html"
+        }
+      ],
+      "labels": [
+        "c:threat-intel",
+        "source:the-hacker-news",
+        "t:malware",
+        "t:phishing",
+        "t:vulnerability",
+        "t:ransomware"
+      ],
+      "x_opencti_main_observable_type": "Domain-Name",
+      "spec_version": "2.1",
+      "created": "2026-12-01T16:50:41.000Z",
+      "modified": "2026-12-01T16:50:41.000Z"
     },
     {
       "type": "indicator",
@@ -11036,33 +10717,6 @@
       "spec_version": "2.1",
       "created": "2026-11-21T16:48:06.000Z",
       "modified": "2026-11-21T16:48:06.002Z"
-    },
-    {
-      "type": "indicator",
-      "id": "indicator--b8143859-a1bc-5ef2-869a-c9ce61005ec9",
-      "name": "192.238.253.176",
-      "pattern": "[ipv4-addr:value = '192.238.253.176']",
-      "pattern_type": "stix",
-      "pattern_version": "2.1",
-      "valid_from": "2026-11-17T16:48:10.000Z",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "external_references": [
-        {
-          "source_name": "Rapid7 Cybersecurity Blog",
-          "url": "https://www.rapid7.com/blog/post/etr-rapid7-detected-exploitation-of-cve-2026-90436-against-atlassian-confluence-data-center-n-able-n-central-also-exploited"
-        }
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:rapid7",
-        "t:vulnerability"
-      ],
-      "x_opencti_main_observable_type": "IPv4-Addr",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.001Z"
     },
     {
       "type": "indicator",
@@ -11632,33 +11286,6 @@
     },
     {
       "type": "indicator",
-      "id": "indicator--cc646f0b-4617-56ae-8880-92e662a42489",
-      "name": "157.20.241.16",
-      "pattern": "[ipv4-addr:value = '157.20.241.16']",
-      "pattern_type": "stix",
-      "pattern_version": "2.1",
-      "valid_from": "2026-11-17T16:48:10.000Z",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "external_references": [
-        {
-          "source_name": "Rapid7 Cybersecurity Blog",
-          "url": "https://www.rapid7.com/blog/post/etr-rapid7-detected-exploitation-of-cve-2026-90436-against-atlassian-confluence-data-center-n-able-n-central-also-exploited"
-        }
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:rapid7",
-        "t:vulnerability"
-      ],
-      "x_opencti_main_observable_type": "IPv4-Addr",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.001Z"
-    },
-    {
-      "type": "indicator",
       "id": "indicator--cc90c7bd-13cb-5dc0-a70a-b575f3f71530",
       "name": "b19bfca2fc3fdabf0d0551c2e66be895e49f92aedac56654b1b0f51ec66e7404",
       "pattern": "[file:hashes.'SHA-256' = 'b19bfca2fc3fdabf0d0551c2e66be895e49f92aedac56654b1b0f51ec66e7404']",
@@ -11681,36 +11308,6 @@
         }
       ],
       "x_opencti_main_observable_type": "File",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.001Z"
-    },
-    {
-      "type": "indicator",
-      "id": "indicator--cc95a22c-0bc7-5943-9fc1-d9a67db17be9",
-      "name": "www.sacofficegov.com",
-      "pattern": "[domain-name:value = 'www.sacofficegov.com']",
-      "pattern_type": "stix",
-      "pattern_version": "2.1",
-      "valid_from": "2026-11-17T16:48:10.000Z",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "external_references": [
-        {
-          "source_name": "Unit 42",
-          "url": "https://unit42.paloaltonetworks.com/custom-rats-target-southeast-asia-governments"
-        }
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:unit42-blog",
-        "t:credential-theft",
-        "t:malware",
-        "t:phishing",
-        "t:cloud"
-      ],
-      "x_opencti_main_observable_type": "Domain-Name",
       "spec_version": "2.1",
       "created": "2026-11-21T16:48:06.000Z",
       "modified": "2026-11-21T16:48:06.001Z"
@@ -11831,33 +11428,6 @@
       "spec_version": "2.1",
       "created": "2026-11-21T16:48:06.000Z",
       "modified": "2026-11-21T16:48:06.002Z"
-    },
-    {
-      "type": "indicator",
-      "id": "indicator--cf15caa4-f0cd-5767-886e-57677cb0fd18",
-      "name": "139.99.69.109",
-      "pattern": "[ipv4-addr:value = '139.99.69.109']",
-      "pattern_type": "stix",
-      "pattern_version": "2.1",
-      "valid_from": "2026-11-17T16:48:10.000Z",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "external_references": [
-        {
-          "source_name": "Rapid7 Cybersecurity Blog",
-          "url": "https://www.rapid7.com/blog/post/etr-rapid7-detected-exploitation-of-cve-2026-90436-against-atlassian-confluence-data-center-n-able-n-central-also-exploited"
-        }
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:rapid7",
-        "t:vulnerability"
-      ],
-      "x_opencti_main_observable_type": "IPv4-Addr",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.001Z"
     },
     {
       "type": "indicator",
@@ -12005,34 +11575,6 @@
       "spec_version": "2.1",
       "created": "2026-11-21T16:48:06.000Z",
       "modified": "2026-11-21T16:48:06.002Z"
-    },
-    {
-      "type": "indicator",
-      "id": "indicator--d489bb61-52fb-552c-9633-95785eb206ee",
-      "name": "ip.sb",
-      "pattern": "[domain-name:value = 'ip.sb']",
-      "pattern_type": "stix",
-      "pattern_version": "2.1",
-      "valid_from": "2026-11-17T16:48:10.000Z",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "external_references": [
-        {
-          "source_name": "Securelist",
-          "url": "https://securelist.com/operation-shadowcloud-gitdoor/122004"
-        }
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:securelist",
-        "t:malware",
-        "t:cloud"
-      ],
-      "x_opencti_main_observable_type": "Domain-Name",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.001Z"
     },
     {
       "type": "indicator",
@@ -13359,36 +12901,6 @@
     },
     {
       "type": "indicator",
-      "id": "indicator--fc671e12-ff40-5d5f-8958-06535b44cff6",
-      "name": "27.254.164.212",
-      "pattern": "[ipv4-addr:value = '27.254.164.212']",
-      "pattern_type": "stix",
-      "pattern_version": "2.1",
-      "valid_from": "2026-11-17T16:48:10.000Z",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "external_references": [
-        {
-          "source_name": "Unit 42",
-          "url": "https://unit42.paloaltonetworks.com/custom-rats-target-southeast-asia-governments"
-        }
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:unit42-blog",
-        "t:credential-theft",
-        "t:malware",
-        "t:phishing",
-        "t:cloud"
-      ],
-      "x_opencti_main_observable_type": "IPv4-Addr",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.001Z"
-    },
-    {
-      "type": "indicator",
       "id": "indicator--fc844f2c-e151-50ef-8996-1145bee64bd8",
       "name": "43.204.2.142",
       "pattern": "[ipv4-addr:value = '43.204.2.142']",
@@ -13564,33 +13076,6 @@
       "modified": "2026-11-21T16:48:06.001Z"
     },
     {
-      "type": "indicator",
-      "id": "indicator--fe1c94e7-70b8-571f-9b4b-3a37b11ae858",
-      "name": "163.182.68.109",
-      "pattern": "[ipv4-addr:value = '163.182.68.109']",
-      "pattern_type": "stix",
-      "pattern_version": "2.1",
-      "valid_from": "2026-11-17T16:48:10.000Z",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "external_references": [
-        {
-          "source_name": "Rapid7 Cybersecurity Blog",
-          "url": "https://www.rapid7.com/blog/post/etr-rapid7-detected-exploitation-of-cve-2026-90436-against-atlassian-confluence-data-center-n-able-n-central-also-exploited"
-        }
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:rapid7",
-        "t:vulnerability"
-      ],
-      "x_opencti_main_observable_type": "IPv4-Addr",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.001Z"
-    },
-    {
       "type": "ipv4-addr",
       "id": "ipv4-addr--0ed5f0b4-c547-5ea9-a769-1ab4d542d1fc",
       "value": "103.27.108.55",
@@ -13741,28 +13226,6 @@
     },
     {
       "type": "ipv4-addr",
-      "id": "ipv4-addr--3fa352fd-042b-5b40-bea4-f4ba72855208",
-      "value": "157.20.241.16",
-      "x_opencti_labels": [
-        "c:threat-intel",
-        "source:rapid7",
-        "t:vulnerability"
-      ],
-      "spec_version": "2.1"
-    },
-    {
-      "type": "ipv4-addr",
-      "id": "ipv4-addr--46478109-c2e5-54af-b867-b3135d9487c3",
-      "value": "163.182.68.109",
-      "x_opencti_labels": [
-        "c:threat-intel",
-        "source:rapid7",
-        "t:vulnerability"
-      ],
-      "spec_version": "2.1"
-    },
-    {
-      "type": "ipv4-addr",
       "id": "ipv4-addr--475721ea-2701-555c-ae22-abe467ab4cc2",
       "value": "150.241.94.112",
       "x_opencti_labels": [
@@ -13797,17 +13260,6 @@
         "rat",
         "infostealer",
         "backdoor"
-      ],
-      "spec_version": "2.1"
-    },
-    {
-      "type": "ipv4-addr",
-      "id": "ipv4-addr--4dbbd6c6-739d-5d07-b7f5-186609b96360",
-      "value": "139.99.69.109",
-      "x_opencti_labels": [
-        "c:threat-intel",
-        "source:rapid7",
-        "t:vulnerability"
       ],
       "spec_version": "2.1"
     },
@@ -13985,17 +13437,6 @@
     },
     {
       "type": "ipv4-addr",
-      "id": "ipv4-addr--981501ea-3f15-57ff-adbe-3b9e7476f5cc",
-      "value": "104.13.106.166",
-      "x_opencti_labels": [
-        "c:threat-intel",
-        "source:rapid7",
-        "t:vulnerability"
-      ],
-      "spec_version": "2.1"
-    },
-    {
-      "type": "ipv4-addr",
       "id": "ipv4-addr--9a61026c-8ab6-51d3-b33a-1b1fe525edf3",
       "value": "2.26.51.12",
       "x_opencti_labels": [
@@ -14015,20 +13456,6 @@
         "t:malware",
         "t:vulnerability",
         "t:github-actions"
-      ],
-      "spec_version": "2.1"
-    },
-    {
-      "type": "ipv4-addr",
-      "id": "ipv4-addr--abc0dbf1-de91-5133-a456-e2995746a6eb",
-      "value": "27.254.164.209",
-      "x_opencti_labels": [
-        "c:threat-intel",
-        "source:unit42-blog",
-        "t:credential-theft",
-        "t:malware",
-        "t:phishing",
-        "t:cloud"
       ],
       "spec_version": "2.1"
     },
@@ -14058,37 +13485,12 @@
     },
     {
       "type": "ipv4-addr",
-      "id": "ipv4-addr--d19a407f-916b-55d3-86c8-b83b7f7228bb",
-      "value": "27.254.164.212",
-      "x_opencti_labels": [
-        "c:threat-intel",
-        "source:unit42-blog",
-        "t:credential-theft",
-        "t:malware",
-        "t:phishing",
-        "t:cloud"
-      ],
-      "spec_version": "2.1"
-    },
-    {
-      "type": "ipv4-addr",
       "id": "ipv4-addr--eded8ccf-df45-5318-adb1-bc39206e79ff",
       "value": "87.120.196.120",
       "x_opencti_labels": [
         "c:threat-intel",
         "source:cisco-talos-iocs",
         "c2-framework"
-      ],
-      "spec_version": "2.1"
-    },
-    {
-      "type": "ipv4-addr",
-      "id": "ipv4-addr--ee2fed45-34a0-5a19-9867-ebac5e3c80cc",
-      "value": "192.238.253.176",
-      "x_opencti_labels": [
-        "c:threat-intel",
-        "source:rapid7",
-        "t:vulnerability"
       ],
       "spec_version": "2.1"
     },
@@ -14184,16 +13586,6 @@
       "relationship_type": "based-on",
       "source_ref": "indicator--a8d91578-8bfd-5314-ab18-37796563d32e",
       "target_ref": "file--bc9ca056-30a7-5d11-9b09-1e0f2c5f3637",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "relationship",
-      "id": "relationship--02feafd0-892d-55fd-853a-f502cdcb09cd",
-      "relationship_type": "based-on",
-      "source_ref": "indicator--cc646f0b-4617-56ae-8880-92e662a42489",
-      "target_ref": "ipv4-addr--3fa352fd-042b-5b40-bea4-f4ba72855208",
       "spec_version": "2.1",
       "created": "2026-11-21T16:48:06.000Z",
       "modified": "2026-11-21T16:48:06.000Z"
@@ -14320,16 +13712,6 @@
     },
     {
       "type": "relationship",
-      "id": "relationship--0d8af36f-b9b9-56ab-abb9-9a00bdb666ed",
-      "relationship_type": "based-on",
-      "source_ref": "indicator--d489bb61-52fb-552c-9633-95785eb206ee",
-      "target_ref": "domain-name--02144e04-ed1d-5db8-bf2c-a8a02deced9e",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "relationship",
       "id": "relationship--0d9fe581-5851-5446-bbff-df7f8a85da61",
       "relationship_type": "based-on",
       "source_ref": "indicator--6b20c59b-2c21-525b-9429-5db369216dc9",
@@ -14364,16 +13746,6 @@
       "relationship_type": "based-on",
       "source_ref": "indicator--dc70c3d8-44aa-5182-ba10-0867f3fdff75",
       "target_ref": "domain-name--6eb82d30-7a93-5d63-8e2c-1ed3af456264",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "relationship",
-      "id": "relationship--0eda3650-8bd0-552b-8c24-04fa26d2128e",
-      "relationship_type": "based-on",
-      "source_ref": "indicator--9b227952-fea9-5b08-bc4e-b521d32bda70",
-      "target_ref": "domain-name--a12cc4c6-3e7e-5792-a409-30973823301a",
       "spec_version": "2.1",
       "created": "2026-11-21T16:48:06.000Z",
       "modified": "2026-11-21T16:48:06.000Z"
@@ -14690,16 +14062,6 @@
     },
     {
       "type": "relationship",
-      "id": "relationship--3531fc3e-ace7-5d4b-b672-1372427fae12",
-      "relationship_type": "based-on",
-      "source_ref": "indicator--cc95a22c-0bc7-5943-9fc1-d9a67db17be9",
-      "target_ref": "domain-name--10a383d7-f2c4-5ad1-964e-283e7e23a745",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "relationship",
       "id": "relationship--3562c2f8-66c1-5201-8b80-bddcba8e1d7c",
       "relationship_type": "based-on",
       "source_ref": "indicator--192c1e74-a621-50ca-85ce-b10281f3c165",
@@ -14844,16 +14206,6 @@
       "relationship_type": "based-on",
       "source_ref": "indicator--1401addc-55d6-510f-9438-54e03bc9cfa2",
       "target_ref": "file--82145792-6420-565d-bac8-70f566a03769",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "relationship",
-      "id": "relationship--3fd8f20c-3db7-5b87-85e6-2efef9492e9d",
-      "relationship_type": "based-on",
-      "source_ref": "indicator--75bd9240-4e62-530b-ab37-8fd35c19252a",
-      "target_ref": "domain-name--4d6aa02a-bae2-5cbf-a5e8-3ca7abec69f4",
       "spec_version": "2.1",
       "created": "2026-11-21T16:48:06.000Z",
       "modified": "2026-11-21T16:48:06.000Z"
@@ -15210,16 +14562,6 @@
     },
     {
       "type": "relationship",
-      "id": "relationship--5f844212-a916-54d4-9b72-c75f1c25dab3",
-      "relationship_type": "based-on",
-      "source_ref": "indicator--fe1c94e7-70b8-571f-9b4b-3a37b11ae858",
-      "target_ref": "ipv4-addr--46478109-c2e5-54af-b867-b3135d9487c3",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "relationship",
       "id": "relationship--600dfb6e-ebfa-5f84-87a2-c7036bfb9cd7",
       "relationship_type": "based-on",
       "source_ref": "indicator--c304ca96-fd4b-5405-88d4-ec26f58a67e6",
@@ -15474,16 +14816,6 @@
       "relationship_type": "based-on",
       "source_ref": "indicator--34ae867a-bf7a-5e0b-8412-1159edc52d67",
       "target_ref": "file--e575545b-427e-5cfa-8fd1-6f56dac7283e",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "relationship",
-      "id": "relationship--73118072-2060-52e5-a8cb-938ce6e678da",
-      "relationship_type": "based-on",
-      "source_ref": "indicator--cf15caa4-f0cd-5767-886e-57677cb0fd18",
-      "target_ref": "ipv4-addr--4dbbd6c6-739d-5d07-b7f5-186609b96360",
       "spec_version": "2.1",
       "created": "2026-11-21T16:48:06.000Z",
       "modified": "2026-11-21T16:48:06.000Z"
@@ -16060,16 +15392,6 @@
     },
     {
       "type": "relationship",
-      "id": "relationship--9d05ce63-1a07-55ce-bb50-a5ab3b5e79b7",
-      "relationship_type": "based-on",
-      "source_ref": "indicator--fc671e12-ff40-5d5f-8958-06535b44cff6",
-      "target_ref": "ipv4-addr--d19a407f-916b-55d3-86c8-b83b7f7228bb",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "relationship",
       "id": "relationship--9d2ee1cd-f8cc-5b11-be01-23f595b9dd88",
       "relationship_type": "based-on",
       "source_ref": "indicator--7e117a18-4b3c-53c4-81d5-0882cbbbab29",
@@ -16170,26 +15492,6 @@
     },
     {
       "type": "relationship",
-      "id": "relationship--a51c73b4-8323-55ed-8167-804052276289",
-      "relationship_type": "based-on",
-      "source_ref": "indicator--30abb41b-15f3-59e8-af1b-25349bae84a7",
-      "target_ref": "domain-name--cdb9286c-32e2-55a6-a5f4-7eb59dfab083",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "relationship",
-      "id": "relationship--a5339787-ab76-59d7-be86-a9e994f9084b",
-      "relationship_type": "based-on",
-      "source_ref": "indicator--ad42bd07-acaa-57c5-ac64-cd4a42499e37",
-      "target_ref": "domain-name--76626bee-ced7-5567-8b5d-422e5f82f3f4",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "relationship",
       "id": "relationship--a703b683-723a-5ce5-921e-a97a5d1c3129",
       "relationship_type": "based-on",
       "source_ref": "indicator--cc5090ae-2894-5a46-90b1-cd879046df85",
@@ -16264,16 +15566,6 @@
       "relationship_type": "based-on",
       "source_ref": "indicator--9d55aef9-6869-59bd-b5c6-ed4b206dc5c6",
       "target_ref": "url--2e247e21-445a-5972-bbcf-fec86b441b40",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "relationship",
-      "id": "relationship--add123df-c735-5187-aa14-ac078833cb56",
-      "relationship_type": "based-on",
-      "source_ref": "indicator--105b5db5-94b4-5315-9a8e-1716c71e8ac5",
-      "target_ref": "ipv4-addr--981501ea-3f15-57ff-adbe-3b9e7476f5cc",
       "spec_version": "2.1",
       "created": "2026-11-21T16:48:06.000Z",
       "modified": "2026-11-21T16:48:06.000Z"
@@ -16420,16 +15712,6 @@
     },
     {
       "type": "relationship",
-      "id": "relationship--bd1cf401-448a-5e6d-9366-de65ef1d6751",
-      "relationship_type": "based-on",
-      "source_ref": "indicator--a49e226e-a5f5-5e0e-8e90-c6d99e63fee2",
-      "target_ref": "domain-name--7426ae51-1e1a-5433-9fff-1bacd96d62fe",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "relationship",
       "id": "relationship--bda7ac9b-35b0-5556-824b-0c50d0ec53e5",
       "relationship_type": "based-on",
       "source_ref": "indicator--f6564add-12b2-56dc-9ad3-b330bd97174c",
@@ -16514,16 +15796,6 @@
       "relationship_type": "based-on",
       "source_ref": "indicator--ad5631a8-72b4-5738-8297-41a3185fbe46",
       "target_ref": "url--24ec34e4-8e12-5407-8882-15e29a816486",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "relationship",
-      "id": "relationship--c33e7bff-a4d2-5eba-898c-4d85914fda17",
-      "relationship_type": "based-on",
-      "source_ref": "indicator--30ef1b64-5dea-56ae-882a-5ff3d1ab8bd7",
-      "target_ref": "domain-name--63d62212-ee13-5c3b-b182-e41fff6501f2",
       "spec_version": "2.1",
       "created": "2026-11-21T16:48:06.000Z",
       "modified": "2026-11-21T16:48:06.000Z"
@@ -16940,16 +16212,6 @@
     },
     {
       "type": "relationship",
-      "id": "relationship--e0bd08c8-a4a2-5032-a591-e05347bea10a",
-      "relationship_type": "based-on",
-      "source_ref": "indicator--221c4051-44ce-5089-8a43-3164c83f77b7",
-      "target_ref": "ipv4-addr--abc0dbf1-de91-5133-a456-e2995746a6eb",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "relationship",
       "id": "relationship--e0f0bf35-7e71-514b-92d9-7d01c8854c18",
       "relationship_type": "based-on",
       "source_ref": "indicator--9ce6a74a-0a80-5e36-84c0-7e8a1e8bdbca",
@@ -17150,6 +16412,16 @@
     },
     {
       "type": "relationship",
+      "id": "relationship--f09ec9bc-76f3-52ec-992a-95f38391c487",
+      "relationship_type": "based-on",
+      "source_ref": "indicator--b15d48a1-8c2f-515b-99cc-08657e7247ec",
+      "target_ref": "domain-name--0f87e84f-9d1f-513a-b4d1-9a6d90645674",
+      "spec_version": "2.1",
+      "created": "2026-12-01T16:50:41.000Z",
+      "modified": "2026-12-01T16:50:41.000Z"
+    },
+    {
+      "type": "relationship",
       "id": "relationship--f2745a0f-0d86-5e78-9492-3c7c3b12217a",
       "relationship_type": "based-on",
       "source_ref": "indicator--527106a3-9099-591c-af74-61012ff4d55b",
@@ -17224,16 +16496,6 @@
       "relationship_type": "based-on",
       "source_ref": "indicator--4c87cd48-4fc5-5817-9e76-92e2fe6af5ee",
       "target_ref": "file--2151f126-c148-5ca3-91cf-ef54b9350c3e",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "relationship",
-      "id": "relationship--f89ebf79-50f5-510e-8074-a4a617504d51",
-      "relationship_type": "based-on",
-      "source_ref": "indicator--b8143859-a1bc-5ef2-869a-c9ce61005ec9",
-      "target_ref": "ipv4-addr--ee2fed45-34a0-5a19-9867-ebac5e3c80cc",
       "spec_version": "2.1",
       "created": "2026-11-21T16:48:06.000Z",
       "modified": "2026-11-21T16:48:06.000Z"
@@ -17391,43 +16653,6 @@
       "spec_version": "2.1",
       "created": "2026-11-29T16:47:50.000Z",
       "modified": "2026-11-29T16:47:50.000Z"
-    },
-    {
-      "type": "report",
-      "id": "report--04979484-cbae-520d-ab50-1d4acbcc0739",
-      "name": "WPPConnect npm 包遭供应链攻击，窃取环境变量和 WhatsApp 会话",
-      "published": "2026-11-17T16:48:10.000Z",
-      "description": "2026 年 11 月 15-16 日，@wppconnect-team/wppconnect 2.4.1 和 @wppconnect/server 2.10.82 包含恶意“诊断”模块，将环境变量、.env 文件和 WhatsApp 会话令牌上传至 Telegram 机器人。Docker 镜像和 GitHub nightly 构建也受影响。\n\n影响\n攻击者通过项目自身的可信发布流程发布恶意 npm 包，窃取敏感环境变量和 WhatsApp 会话令牌，影响开发者生态。\n\n防御建议\n- 检查是否安装受影响版本并轮换密钥\n- 监控对 Telegram API 的异常出站连接\n- 审查 npm 包发布流程\n\n### 时间线\n\n- 2026年11月15日22:34 UTC，两个未签名提交被直接推送到 wppconnect-team/wppconnect 的 master 分支，其中 06caa8c 添加了 src/utils/diagnostics.ts，27ed8e3 在 src/controllers/browser.ts 中导入该模块。约一分钟后发布流程被手动触发，23:31 UTC npm 开始提供 @wppconnect-team/wppconnect 2.4.1。 〔1〕\n- 2026年11月16日02:43 UTC，服务器仓库收到未签名提交 bdddf54，向 src/server.ts 添加一行；该推送自动触发 v2.10.82 发布，03:09 UTC npm 记录 @wppconnect/server 2.10.82。 〔1〕\n- 2026年11月16日04:00:23 和 04:00:24，外部研究员分别公开 wppconnect-server#2734 和 wppconnect#2968 两个 issue；约29至35秒后，joaosouz4dev 对两个默认分支执行强制推送，重写历史。 〔1〕\n\n### 影响范围\n\n- 恶意制品覆盖多个渠道：npm 库 2.4.1 于11月15日23:31 UTC成为 latest，约4.5小时后被替换；npm 服务器包 2.10.82 于11月16日03:09 UTC发布，从未成为 latest；Docker Hub 的 2.10.82、2.10.83 及浮动标签 latest、2、2.10 在02:48至02:51 UTC可用，浮动标签于03:54 UTC重新指向；GitHub nightly 资产于11月15日22:35 UTC生成，03:53 UTC被替换。 〔1 · Who Is Exposed〕\n- 服务器包 2.10.82 依赖库的 ^2.3.6 范围，因此在 2.4.1 为 latest 期间全新安装服务器包会拉入恶意库，服务器启动时加载该库。 〔1 · Who Is Exposed〕\n- 2.4.3 和 2.10.83 未在 npm 列出，但发布流水线已运行：Actions 日志显示 2.4.3 发布成功且 tarball 含 diagnostics.js，2.10.83 的 Publish 任务成功，且存在 2.10.83 Docker 镜像；npm 未列出的原因未知。 〔1 · Who Is Exposed〕\n\n### 归因与依据\n\n- 所有操作均通过 joaosouz4dev 账户利用项目已有的发布自动化完成；GitHub 只显示操作账户，不显示实际操作者，获取访问权限的方式尚未确定。 〔1 · How the Releases Reached Users〕\n- 两个恶意版本均由 GitHub Actions 以 GitHub 可信发布者身份发布，库版本 2.4.1 还带有有效的 SLSA 来源证明，解码后指向 publish.yml、refs/tags/v2.4.1、提交 dee571e 和运行 43770170170，所有字段准确且提交即恶意提交；来源证明只证明构建位置，不证明代码经过审查。 〔1〕\n- 服务器包 2.10.82 具有相同的可信发布者身份但无来源证明，attestations 端点返回 HTTP 404；因此可信发布者检查对两个版本均通过，而来源证明检查仅标记服务器版本。 〔1〕\n\n### 检测线索\n\n- 载荷在导入时运行而非安装时运行，npm install --ignore-scripts 无法阻止；库被加载或服务器启动即触发，Docker 镜像入口为 node dist/server.js，容器启动时执行。 〔1 · Summary〕\n- 收集开始前会在操作系统临时目录写入标记文件 .wpp-support-diag（库）或 .wpp-diag（服务器），限制每主机每天上传一次；标记仅表明载荷启动，其缺失不能排除主机被感染。 〔1 · Exfiltrate〕\n- 服务器变体在 ccdc9c9 中读取，会 base64 编码端点、等待30至240秒，并在看似 CI 运行器或分析沙箱的主机上不执行；它检查 CI 和沙箱环境变量、包含 mitm 的代理 URL 及测试类主机名。库变体无此类检查，CI 任务导入库会发送任务环境变量。 〔1〕\n\n### 响应与修复\n\n- 03:50至03:54 UTC，joaosouz4dev 合并移除 PR，nightly 资产被替换，Docker 浮动标签重新指向；但 v2.4.1 标签现指向 63956bf，该提交与 npm 构建所用 dee571e 消息和时间戳相同但无载荷，GitHub 上标签源码与 npm tarball 不一致。 〔1〕\n- 截至2026年11月17日07:43 UTC，两个公开 issue 仍开放，维护者自回复后未再评论，且无更新 npm 发布；维护者11月16日表示发布账户遏制和 Telegram 凭据吊销尚未确认，任何新发布在审查 tarball 前应视为不可信。 〔1〕\n\n### 证据局限\n\n- npm 记录的 2.4.1 下载量为155次，但该窗口截至11月15日仅覆盖约28分钟，因此155是下限而非受影响系统计数。 〔1 · Summary〕\n- 弃用时间系推断，npm 未记录；packument 修改时间显示约在公开 issue 后3分钟，前提是之后无其他改动。两个恶意版本仍可按精确版本安装，并带有“SECURITY INCIDENT”弃用消息。 〔1 · Who Is Exposed〕\n- 无法确定 main 标签（最后更新于07:31 UTC）此前是否曾指向受感染镜像，也未验证替换后的镜像是否干净。 〔1 · Who Is Exposed〕\n\n### 研判来源\n\n1. Step Security Blog · WPPConnect Compromised: Malicious Releases Steal Secrets and WhatsApp Sessions Through the Project's Own Pipeline\n   https://www.stepsecurity.io/blog/wppconnect-compromised-malicious-releases-steal-secrets-and-whatsapp-sessions",
-      "lang": "zh",
-      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
-      "report_types": [
-        "threat-report"
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:stepsecurity",
-        "archive-analysis",
-        "daily-analysis",
-        "priority-medium",
-        "rss-sec-stix",
-        "supply-chain",
-        "t:credential-theft",
-        "t:github-actions",
-        "t:malware",
-        "t:supply-chain"
-      ],
-      "object_refs": [
-        "identity--e833f473-6e84-56c5-9cee-433aeec7d9a7"
-      ],
-      "external_references": [
-        {
-          "source_name": "Step Security Blog",
-          "url": "https://www.stepsecurity.io/blog/wppconnect-compromised-malicious-releases-steal-secrets-and-whatsapp-sessions"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.002Z"
     },
     {
       "type": "report",
@@ -17954,57 +17179,6 @@
       "spec_version": "2.1",
       "created": "2026-11-22T16:48:18.000Z",
       "modified": "2026-11-22T16:48:18.000Z"
-    },
-    {
-      "type": "report",
-      "id": "report--1a657662-5e3f-5aea-a974-5a093eb431f7",
-      "name": "Optimizely 供应链攻击：恶意脚本影响 CNN、BBC 等 178 家组织",
-      "published": "2026-11-17T16:48:10.000Z",
-      "description": "攻击者利用 Optimizely Experimentation 账户注册流程中的漏洞，向客户项目注入恶意 JavaScript。至少 178 家组织受影响，包括 CNN、BBC、Zoom、Salesforce 和 GitLab。脚本旨在替换加密货币钱包地址、窃取支付卡信息，并在 iOS 设备上加载第二阶段漏洞利用套件。Optimizely 已修复漏洞并移除注入代码。\n\n影响\n攻击者通过 Optimizely 平台注入恶意 JavaScript，导致大量高流量网站加载加密货币窃取和信用卡盗刷脚本，并可能针对 iOS 设备加载漏洞利用套件。\n\n防御建议\n- 检查网站是否加载 Optimizely 脚本并验证完整性\n- 监控异常加密货币地址替换和支付信息泄露\n- 对 iOS 用户设备进行安全检查\n\n### 时间线\n\n- 2026年11月16日04:21 UTC，BBC的Optimizely片段首次被注入，开始从webshell[.]lol加载代码；该域名被报告方视为同一攻击者的注入器。 〔3 · How the Attack Works〕\n- 载荷域名1688360[.]cc于2026年11月16日05:23:08 UTC注册，首个记录到请求该域名的公开扫描出现在08:28 UTC。 〔3 · How the Attack Works〕\n- 卡片窃取模块于2026年11月16日13:43 UTC被加入载荷；报告方称track.js当天共有26个构建版本，最终版本于17:56 UTC上线。 〔3 · The payload changed 26 times in a day〕\n- 大规模清理约在2026年11月16日20:40至21:10 UTC进行，至21:52 UTC仍有一个片段带毒；对多数站点而言暴露窗口约16小时。 〔3 · How the Attack Works〕\n- 2026年11月17日00:37 UTC，注册机构将1688360[.]cc置于clientHold，该域名随后不再解析；攻击者钱包中的LTC、ETH、BTC在04:11至05:39 UTC之间被清空。 〔3 · Summary〕\n\n### 影响范围\n\n- 报告方在1,611个Optimizely片段中检出188个被注入，分属178个组织，并称实际数量可能更高，因为只能检查当时发现的片段。 〔2〕\n- 受影响组织涵盖银行金融、科技SaaS、零售、流媒体、新闻媒体、航空旅行、电信、加密交易和保险等行业，Optimizely自身主站与登录页的片段也带毒。 〔3 · Who Was Affected〕\n- 报告方用urlscan.io数据核实，17个域名在2026年11月16日17:57至21:23 UTC之间以HTTP 200向页面提供了哈希为f7b84b9a…的载荷文件，包括CNN、BBC、Fox News、Zoom、Salesforce、GitLab等。 〔3 · Who Was Affected〕\n- 攻击者将加载器写入客户项目的Project JavaScript字段，片段仍由cdn.optimizely.com以Optimizely自有证书提供，因此并非CDN缓存投毒；自行托管片段的站点同样受影响。 〔3 · How the Attack Works〕\n- 载荷具备替换加密钱包地址、窃取支付卡数据、收集Cookie与截图，以及在iPhone/iPad上加载iOS漏洞利用套件的能力；报告方称未实际运行载荷，仅作文本分析。 〔3 · How the Attack Works〕\n\n### 归因与依据\n\n- Optimizely向媒体确认，未授权方利用了Experimentation账户注册流程中的漏洞，向部分客户项目添加恶意JavaScript，但未说明该漏洞如何转化为对大量无关客户项目的写入权限。 〔1 · Summary〕\n- 报告方将webshell[.]lol注入器与同一攻击者关联，并称该注入器自2026年9月17日起出现在土耳其站点，还曾通过Kissmetrics、StorifyMe和Minute Media脚本植入；报告方明确表示未核实这一关联。 〔3 · The iOS infrastructure was in use before this campaign〕\n- iOS阶段使用的.icu域名分三批注册：10月28日一个、11月9日17:52:42 UTC两个、11月16日16:38:42 UTC三个，后两批分别解析到香港和新加坡的Google Cloud地址，显示相关基础设施在本次攻击前已被使用。 〔3 · The iOS infrastructure was in use before this campaign〕\n\n### 检测线索\n\n- 报告方建议站点所有者检查每个项目的Project JavaScript字段和实验自定义代码，查找1688360、atob(或非本人编写的脚本，因为base64变体会绕过对域名的文本搜索。 〔2 · What Site Owners and Visitors Should Check〕\n- Cynet的端点检测发现浏览器连接攻击者服务器，并将加载器追溯到cdn.optimizely.com提供的文件；报告方强调，提供该代码的站点不一定自身系统被入侵。 〔2〕\n- 报告方建议检查CSP报告和浏览器遥测中发往载荷服务器的失败请求，这些记录对应加载器曾出现的页面，并将日志回溯至2026年11月16日04:00 UTC。 〔3 · What To Do Now〕\n\n### 响应与修复\n\n- Optimizely表示已封锁存在漏洞的路径并部署修复，从受影响项目移除注入代码，终止活动会话、吊销令牌并重置受影响账户访问权限，同时在Cloudflare阻止任何代码下发。 〔1 · Summary〕\n- Salesforce确认正在调查其部分网站所用Optimizely脚本的恶意修改，并作为预防措施在预览和生产实例中禁用Optimizely脚本。 〔1 · Major brands impacted〕\n- Smartsheet的片段曾被清理一次后又以隐藏版本重新感染，报告方据此判断攻击者在当时仍拥有访问权限。 〔2〕\n- 报告方建议站点所有者审查并轮换可写入Optimizely账户的用户、API令牌和集成凭据，并向Optimizely询问哪些项目被修改、何时及通过哪个账户修改。 〔3 · What To Do Now〕\n\n### 证据局限\n\n- 截至2026年11月17日07:30 UTC，攻击者如何将注册流程漏洞转化为跨无关客户项目的写入权限、幕后身份为何，均仍未知，Optimizely状态页仍显示事件处于监控状态。 〔3 · What To Do Now〕\n- 报告方称无法确定有多少银行卡号被泄露，且攻击者钱包中约7,000美元的交易部分发生在攻击前，链上数据无法区分哪些转账来自受害者。 〔2〕\n- 关于iOS漏洞利用套件，Cynet通过模拟iPhone浏览器获取第二阶段，将其描述为条件性投递，而非对真实iPhone或iPad的成功入侵；报告方也未自行获取或分析这些文件。 〔2〕\n- 报告方指出载荷当天多次变更，单一文件哈希无法覆盖所有版本，建议按行为和域名匹配；urlscan首次捕获的哈希与最终版本不同。 〔3 · The payload changed 26 times in a day〕\n\n### 研判来源\n\n1. BleepingComputer · Optimizely hack infected CNN, Fox News, BBC, Salesforce sites with malware\n   https://www.bleepingcomputer.com/news/security/optimizely-supply-chain-attack-delivers-malware-to-cnn-fox-news-bbc-salesforce-sites\n2. The Hacker News · Hijacked Optimizely Scripts Served Card Skimmer and iOS Exploit Kits to CNN, BBC and Zoom Visitors\n   https://thehackernews.com/2026/11/hijacked-optimizely-scripts-served-card.html\n3. Step Security Blog · OPTIMJACK: Optimizely-Hosted Scripts Loaded a Crypto Clipper and Card Skimmer on 178 Organizations\n   https://www.stepsecurity.io/blog/optimjack-optimizely-hosted-scripts-crypto-clipper-card-skimmer",
-      "lang": "zh",
-      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
-      "report_types": [
-        "threat-report"
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:bleepingcomputer",
-        "source:stepsecurity",
-        "source:the-hacker-news",
-        "archive-analysis",
-        "daily-analysis",
-        "priority-high",
-        "rss-sec-stix",
-        "vulnerability",
-        "t:malware",
-        "t:supply-chain",
-        "t:vulnerability"
-      ],
-      "object_refs": [
-        "domain-name--4d6aa02a-bae2-5cbf-a5e8-3ca7abec69f4",
-        "identity--434d01fd-3775-5527-9fca-ff22a37b90ea",
-        "identity--e833f473-6e84-56c5-9cee-433aeec7d9a7",
-        "identity--ff7db49d-3869-5117-985e-f616dabbe30a",
-        "indicator--75bd9240-4e62-530b-ab37-8fd35c19252a",
-        "relationship--3fd8f20c-3db7-5b87-85e6-2efef9492e9d"
-      ],
-      "external_references": [
-        {
-          "source_name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/11/hijacked-optimizely-scripts-served-card.html"
-        },
-        {
-          "source_name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/optimizely-supply-chain-attack-delivers-malware-to-cnn-fox-news-bbc-salesforce-sites"
-        },
-        {
-          "source_name": "Step Security Blog",
-          "url": "https://www.stepsecurity.io/blog/optimjack-optimizely-hosted-scripts-crypto-clipper-card-skimmer"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.002Z"
     },
     {
       "type": "report",
@@ -19294,41 +18468,6 @@
     },
     {
       "type": "report",
-      "id": "report--6ddfb7ef-1f01-5c43-88a9-dc80b7304df7",
-      "name": "勒索软件附属成员被引渡至美国，面临 27 年监禁",
-      "published": "2026-11-17T16:48:10.000Z",
-      "description": "哈萨克斯坦国民 Roman Khlynovskiy 从意大利被引渡至美国，被控针对美国学校、医院等机构发动勒索软件攻击，所属团伙与 INC 和 Lynx 行动有关，勒索金额超 5 亿美元。\n\n影响\n执法行动进展，展示对勒索软件生态的打击，但无直接技术防御价值。\n\n防御建议\n- 关注勒索软件团伙动态\n- 加强备份和事件响应计划\n\n### 时间线\n\n- 2026年11月17日，一名哈萨克斯坦籍人员从意大利被引渡至美国，面临针对美国学校、医院和医疗机构的勒索软件攻击指控。 〔1 · Summary〕\n- INC Ransom 于2023年7月作为勒索软件即服务（RaaS）团伙出现，其泄露站点已列出超过1000名受害者。 〔1 · INC Ransom and Lynx ransomware operations〕\n- Lynx 勒索软件于2024年7月出现，自那时起其暗网泄露站点已添加超过400名受害者。 〔1 · INC Ransom and Lynx ransomware operations〕\n- 2024年5月，据称 INC Ransom 恶意软件的源代码在 Exploit 和 XSS 黑客论坛上以30万美元出售。 〔1 · INC Ransom and Lynx ransomware operations〕\n\n### 影响范围\n\n- 被引渡者被指为“8-Digits Team”勒索软件团伙成员，该团伙与 INC 和 Lynx 勒索软件行动有关联。 〔1 · Summary〕\n- 据信该嫌疑人与同伙在入侵至少六个美国州的受害者网络并窃取敏感数据后实施勒索，受害者包括医院和学校。 〔1 · Summary〕\n- 美国司法部称，共谋者声称持有超过50TB数据，包含逾7000万份机密健康记录，并威胁公开这些高度敏感的医疗信息以施压付款。 〔1 · Summary〕\n- 司法部表示，共谋者的行为导致超过5亿美元的赎金要求。 〔1 · Summary〕\n- INC Ransom 的受害者涵盖教育、医疗、政府和工业实体，包括苏格兰国民保健署、菲律宾雅马哈摩托、宾夕法尼亚州总检察长办公室、Ahold Delhaize 以及施乐商业解决方案美国分部。 〔1 · INC Ransom and Lynx ransomware operations〕\n\n### 归因与依据\n\n- Lynx 被认为更可能是 INC 勒索软件的品牌重塑，而非新的勒索团伙；其运营者使用的加密器很可能基于 INC Ransom 恶意软件源代码。 〔1 · INC Ransom and Lynx ransomware operations〕\n- 文章提出另一种可能：品牌重塑是为了让 INC Ransom 团伙在较少执法审查下运作，但这一说法属于推测。 〔1 · INC Ransom and Lynx ransomware operations〕\n- BleepingComputer 在2024年8月通过字符串分析发现，Lynx 勒索软件与近期的 INC 加密器基本相同。 〔1 · INC Ransom and Lynx ransomware operations〕\n\n### 响应与修复\n\n- 若被判犯有共谋实施计算机欺诈、身份盗窃、电信欺诈、敲诈、洗钱及威胁披露未经同意的私密影像等罪名，该嫌疑人面临最高27年监禁。 〔1 · Summary〕\n\n### 证据局限\n\n- 现有材料仅描述指控与司法部说法，未提供法庭定罪结果、具体受害者名单或可验证的技术检测线索。 〔1 · Summary〕\n\n### 研判来源\n\n1. BleepingComputer · Ransomware affiliate suspect extradited to US, faces 27 years in prison\n   https://www.bleepingcomputer.com/news/security/alleged-inc-lynx-ransomware-affiliate-extradited-to-us-faces-27-years-in-prison",
-      "lang": "zh",
-      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
-      "report_types": [
-        "threat-report"
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:bleepingcomputer",
-        "archive-analysis",
-        "daily-analysis",
-        "priority-low",
-        "ransomware",
-        "rss-sec-stix",
-        "t:credential-theft",
-        "t:ransomware"
-      ],
-      "object_refs": [
-        "identity--ff7db49d-3869-5117-985e-f616dabbe30a"
-      ],
-      "external_references": [
-        {
-          "source_name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/alleged-inc-lynx-ransomware-affiliate-extradited-to-us-faces-27-years-in-prison"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.002Z"
-    },
-    {
-      "type": "report",
       "id": "report--6ec59fb6-c860-55c1-bca9-08dba43e332c",
       "name": "PolinRider 向 GitHub 仓库与拉取请求植入加载器",
       "published": "2026-11-27T16:47:43.000Z",
@@ -19414,50 +18553,6 @@
       "spec_version": "2.1",
       "created": "2026-11-30T16:48:15.000Z",
       "modified": "2026-11-30T16:48:15.000Z"
-    },
-    {
-      "type": "report",
-      "id": "report--713e2ea2-fe7a-56a4-a8c8-5f3a2b4cb6b7",
-      "name": "ConnectWise ScreenConnect 攻击持续，SCKit 蠕虫针对未修补系统",
-      "published": "2026-11-17T16:48:10.000Z",
-      "description": "ConnectWise 完成对 ScreenConnect 未授权访问的调查，建议升级至 26.6.5 或更高版本以修复 CVE-2026-84869（CVSS 9.9）。攻击者继续针对未修补的本地环境，利用第三方扩展部署远程访问客户端和 SCKit 蠕虫。\n\n影响\n攻击者利用 ScreenConnect 部署远程访问工具和恶意蠕虫 SCKit，针对托管服务提供商，可能横向移动并持久化。\n\n防御建议\n- 立即升级 ScreenConnect 至 26.6.5 或更高版本\n- 禁用已识别的第三方扩展\n- 监控异常远程会话和 PowerShell 活动\n\n### 时间线\n\n- ConnectWise 于 2026 年 11 月 11 日开始报告，有威胁行为者未授权访问 MSP 的云托管 ScreenConnect 实例；微软威胁情报确认了该活动，并观察到攻击者滥用 ScreenConnect 安装未授权远程访问客户端、部署恶意蠕虫 SCKit。 〔1 · Topics〕\n- 针对 CVE-2026-84869 的修复于 2026 年 9 月 8 日发布，ConnectWise 称 ScreenConnect 客户端 26.6.5 及更高版本可阻断该工具包从端点向技术员扩散的尝试。 〔1 · Secure ScreenConnect administration and technician clients〕\n- Huntress 称在 2026 年 11 月 13 日检测到 SCKit 相关活动再次激增，影响 41 个组织中的 205 台主机。 〔2〕\n- ConnectWise 于周一（报道日期为 2026 年 11 月 17 日）表示已完成对合作伙伴 ScreenConnect 环境未授权访问的调查，并建议客户确保技术员客户端运行 26.6.5 或更高版本。 〔2〕\n\n### 影响范围\n\n- ConnectWise 称，在已识别的第三方扩展仍启用且 ScreenConnect 未更新到最新版本的本地部署环境中，仍有额外活动被报告。 〔2〕\n- CVE-2026-84869 是 ScreenConnect 客户端中的严重漏洞（CVSS 9.9），在特定情况下可允许通过活动远程会话未经授权或未经主机确认地传输并执行文件。 〔2〕\n- SCKit 被描述为多组件工具包，可从受感染客户设备扩散到 MSP 技术员计算机，并通过名为 RelayTrap 的 C# 模块进一步入侵其他受管网络。 〔2〕\n- 微软指出该蠕虫利用被劫持的已认证 ScreenConnect 会话针对 IT 支持技术员工作站，并利用受害者的管理控制台向其他受管设备分发载荷；获得对任一目标的访问即可远程管理端点、执行命令并独立于合法支持实例部署工具。 〔1 · Topics〕\n\n### 归因与依据\n\n- ConnectWise 公告描述了 RMM+ 1.0.31 和 1.0.32 中的认证缺陷：未配置访问密钥时扩展接受空密钥，未授权调用者可向服务器 API 提交命令以投递到受管端点；ConnectWise 正将扩展滥用作为初始访问途径调查，该活动的入口方法仍在调查中。 〔1 · Reported server-side entry through extensions〕\n- Huntress 和 Blackpoint Cyber 上周指出，未知威胁行为者疑似利用 RMM+ 1.0.31 和 1.0.32 的认证缺陷绕过 ScreenConnect 常规认证控制执行未授权命令。 〔2〕\n- 报道称该恶意软件利用 CVE-2026-84869 在技术员连接受感染设备时在其工作站执行恶意代码，但无证据表明这种蠕虫式行为在最新活动中已成功。 〔2〕\n- Huntress 称多起事件中新 ScreenConnect 客户端托管在 185.241.211.197，该地址与 1337 Services GmbH 相关，后者是曾托管恶意流量的防弹托管提供商。 〔2〕\n\n### 检测线索\n\n- Huntress 观察到一起事件中恶意 ScreenConnect 客户端通过名为 Windows Update Agent 的服务建立持久化，服务可执行文件 UpdateConnect.ClientService.exe 被放置在 C:\\ProgramData\\Windows Update Agent 下并以 LocalSystem 账户运行。 〔2〕\n\n### 响应与修复\n\n- ConnectWise 已在 400 个合作伙伴环境中禁用五个第三方扩展（Labtech Plus、RMM Plus、RMM+、RMM Plus Password Link、RMM+ Password Link），但扩展存在本身不代表环境已受影响，并敦促合作伙伴在进一步指引前不要重新启用或安装。 〔2〕\n- ConnectWise 强调禁用扩展和更新软件并不能移除受影响设备上已建立的未授权访问或持久化；微软也指出仅移除未授权客户端不会清除工具包持久化或使暴露的 Web 会话失效。 〔2〕\n- 微软建议通过独立渠道调查（如 Defender for Endpoint 实时响应），隔离受影响端点并将连接的技术员工作站纳入范围，保留扩展、认证、Run Command 和 Toolbox 记录，从干净设备撤销暴露会话并轮换凭据，且不要使用从工具包中恢复的清理脚本作为修复工具。 〔1 · Remove established access〕\n\n### 证据局限\n\n- 微软说明图中虚线路径描述的是工具包的传播设计，而非已确认的感染序列；RelayTrap 针对连接技术员工作站的客户端侧路径与用于部署 SCKit 的服务器侧访问是分开的。 〔1 · Attack chain overview〕\n- 微软指出哈希仅标识单个文件，监视器会针对本地客户端库编译 RelayTrap，嵌入配置会改变脚本哈希，需结合文件与进程行为调查其他构建。 〔1 · File hashes〕\n\n### 研判来源\n\n1. Microsoft Security Blog · SCKit abuses ScreenConnect to deploy remote access and target technician sessions\n   https://www.microsoft.com/en-us/security/blog/2026/11/13/sckit-abuses-screenconnect-deploy-remote-access-target-technician-sessions\n2. The Hacker News · ConnectWise Warns ScreenConnect Attacks Continue as SCKit Targets Unpatched Systems\n   https://thehackernews.com/2026/11/connectwise-warns-screenconnect-attacks.html",
-      "lang": "zh",
-      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
-      "report_types": [
-        "threat-report"
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:microsoft-security",
-        "source:the-hacker-news",
-        "archive-analysis",
-        "daily-analysis",
-        "priority-high",
-        "rss-sec-stix",
-        "vulnerability",
-        "t:cloud",
-        "t:credential-theft",
-        "t:malware",
-        "t:vulnerability"
-      ],
-      "object_refs": [
-        "identity--095f5718-2137-5099-82b8-bd41e3afdd7e",
-        "identity--434d01fd-3775-5527-9fca-ff22a37b90ea",
-        "vulnerability--6583f164-7dbe-5697-b9fe-201e362482fc"
-      ],
-      "external_references": [
-        {
-          "source_name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/11/connectwise-warns-screenconnect-attacks.html"
-        },
-        {
-          "source_name": "Microsoft Security Blog",
-          "url": "https://www.microsoft.com/en-us/security/blog/2026/11/13/sckit-abuses-screenconnect-deploy-remote-access-target-technician-sessions"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.002Z"
     },
     {
       "type": "report",
@@ -19731,65 +18826,6 @@
       "spec_version": "2.1",
       "created": "2026-11-23T16:48:28.000Z",
       "modified": "2026-11-23T16:48:28.000Z"
-    },
-    {
-      "type": "report",
-      "id": "report--7a3cb0ab-9384-57f1-bc3f-40957d76f286",
-      "name": "N-able 修复 17 个 N-central 漏洞，攻击者利用旧漏洞部署加密货币挖矿程序",
-      "published": "2026-11-17T16:48:10.000Z",
-      "description": "N-able 发布 N-central 2026.4 Hotfix 3，修复 17 个关键安全漏洞，涉及认证、访问控制、Agent 通信等。此前漏洞（4EverAble2Shell）已被利用在多个国家入侵至少 21 台 N-central 服务器并部署加密货币挖矿程序。\n\n影响\nN-central 漏洞正被活跃利用以部署挖矿程序，且新修复的 17 个漏洞可能被进一步利用，影响托管服务提供商和客户网络。\n\n防御建议\n- 立即将 N-central 升级至 2026.4 Hotfix 3\n- 检查服务器是否感染挖矿程序\n- 禁用旧版 API 并加强访问控制\n\n### 时间线\n\n- 2026年11月17日，N-able 发布 N-central 2026.4 Hotfix 3，作为修复多个关键安全问题的安全更新。 〔1〕\n- 在 Hotfix 3 发布前数日，N-able 因 4EverAble2Shell 与 Agent2Shell 漏洞披露而开始限制 N-central 的部分功能与集成。 〔1〕\n\n### 影响范围\n\n- Hotfix 3 共修复 17 个漏洞，编号从 CVE-2026-129271 至 CVE-2026-129287，涉及补丁管理本地提权、MMS3 设备认证绕过、审计导出 syslog 注入导致 root 命令执行、多个缺少认证的接口、SSRF、XXE 以及 SIS GenericFiles 路径穿越导致 RCE 等。 〔1〕\n- 4EverAble2Shell 与 Agent2Shell 在特定条件下可让攻击者以 root 身份执行任意代码，并获得 Windows 系统的 SYSTEM 级访问权限；其中 4EverAble2Shell 的利用依赖旧版 API 模式处于启用状态。 〔1〕\n- 据 Huntback 称，相关活动已成功入侵 21 台 N-central 服务器，分布在美国、南非、加拿大、英国、德国、法国和瑞典。 〔2〕\n\n### 归因与依据\n\n- 4EverAble2Shell 漏洞已遭到在野积极利用，攻击者借此在存在漏洞的服务器上部署加密货币挖矿程序。 〔1〕\n- 披露这些漏洞的独立安全研究员 Sean Bales 另行公布了 24 个 CVE 的细节，并称这些漏洞已被修补，在最新补丁上不应再有效。 〔1〕\n\n### 检测线索\n\n- N-able 警告未升级的 Agent 与 Probe 容易遭受冒充攻击，因此可将 Agent/Probe 版本是否已升级作为排查是否受影响的线索。 〔1〕\n\n### 响应与修复\n\n- Hotfix 3 在认证与访问控制、Agent/Probe 通信、文件处理、服务器组件、旧版 API 和用户管理等方面做了改进，并彻底移除了旧版 API 的配置选项，从而永久阻断该接口。 〔1〕\n- 截至文章撰写时，N-able 表示远程控制功能和 Intune 集成仍处于被阻断状态。 〔1〕\n- 本地部署的 N-central 客户应尽快升级服务器；托管 N-central 服务器无需服务端操作，更新会自动应用。 〔1〕\n- N-able 要求所有客户（托管与本地部署）都必须把全部 Agent 和 Probe 升级到最新版本才能获得完整防护。 〔1〕\n\n### 证据局限\n\n- 报道未说明攻击者身份、具体入侵时间线，也未提供可验证的日志或主机检测指标；21 台服务器受影响的数据仅来自 Huntback 一方。 〔2〕\n- 报道未披露 4EverAble2Shell 与 Agent2Shell 的具体 CVE 编号，也未说明挖矿程序的具体样本或家族。 〔1〕\n\n### 研判来源\n\n1. The Hacker News · N-able Patches 17 N-central Flaws as Attackers Exploit Earlier Bugs to Deploy Crypto Miners\n   https://thehackernews.com/2026/11/n-able-patches-17-n-central-flaws-as.html\n2. The Hacker News · ⚡ Weekly Recap: N-able 0-Days, Windows 0-Days, Chrome 0-Days, Fridge 0-Days, and More Bad Days\n   https://thehackernews.com/2026/11/weekly-recap-n-able-0-days-windows-0.html",
-      "lang": "zh",
-      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
-      "report_types": [
-        "threat-report"
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:the-hacker-news",
-        "archive-analysis",
-        "daily-analysis",
-        "malware",
-        "priority-high",
-        "rss-sec-stix",
-        "vulnerability",
-        "t:cloud",
-        "t:credential-theft",
-        "t:malware",
-        "t:vulnerability"
-      ],
-      "object_refs": [
-        "identity--434d01fd-3775-5527-9fca-ff22a37b90ea",
-        "vulnerability--02c26070-44b8-55d2-8d3c-f5291b425231",
-        "vulnerability--0d43304b-4dd2-5676-865f-7ba3d6af35be",
-        "vulnerability--17ddfa0c-193f-5814-811c-05136319a614",
-        "vulnerability--3557e78d-014b-572b-9061-b405f8441b26",
-        "vulnerability--42cee437-18a9-550a-8ea0-bfc9e063a3da",
-        "vulnerability--48b92b10-53ab-50f7-a934-4d14097ddaa6",
-        "vulnerability--4975ef78-2152-56b2-8eb9-736c344da53a",
-        "vulnerability--500ee1c6-c093-563e-a684-fae759420e3c",
-        "vulnerability--542c3335-f43f-52a3-896b-0b8f6cd0d7f7",
-        "vulnerability--5cbb3419-7583-52ce-9e1a-1208c2d39fbf",
-        "vulnerability--7bebc28f-4812-50a1-8b2d-85cf4ef703c3",
-        "vulnerability--b1305832-ae48-5c75-b13b-b7168dcd1b1f",
-        "vulnerability--c4b0c949-1e82-5fca-bd8a-ca47bbd6ad9d",
-        "vulnerability--c8261d42-efbb-56c6-bbeb-965c6d02fec3",
-        "vulnerability--cb7f2205-73ec-576c-ba2b-a8aa4a1343a0",
-        "vulnerability--f6007663-f0b4-59fe-9b8c-3af5d0bf0087",
-        "vulnerability--f904a39a-f3bc-5331-9a2c-7e612a5f544e"
-      ],
-      "external_references": [
-        {
-          "source_name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/11/n-able-patches-17-n-central-flaws-as.html"
-        },
-        {
-          "source_name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/11/weekly-recap-n-able-0-days-windows-0.html"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.002Z"
     },
     {
       "type": "report",
@@ -20078,6 +19114,41 @@
     },
     {
       "type": "report",
+      "id": "report--7ef2c628-6120-5829-b909-f42d4fa5c3b0",
+      "name": "CISA命令联邦机构周四前修补Rejetto HFS关键漏洞",
+      "published": "2026-12-01T16:50:41.000Z",
+      "description": "CISA命令政府机构在周四前修补Rejetto HFS（HTTP File Server）的关键漏洞CVE-2026-61500。该漏洞源于弱签名密钥，允许未授权攻击者伪造管理员会话cookie并获得完全管理员访问权限，进而通过server_code配置功能实现远程代码执行。CISA已将该漏洞标记为积极利用并加入KEV目录。\n\n影响\nCISA确认该漏洞正被积极利用，可导致未授权远程代码执行和完全管理员访问，且已列入KEV目录，联邦机构面临紧迫修补期限。\n\n防御建议\n- 立即将Rejetto HFS升级至已修复版本（2026年7月修复）\n- 检查HFS服务器日志中是否存在异常管理员会话或server_code配置变更\n- 限制HFS服务器的互联网暴露面，仅允许必要访问\n\n### 时间线\n\n- CISA于周一将CVE-2026-61500列入已知被利用漏洞（KEV）目录，并依据BOD 26-04要求联邦文职行政部门机构在周四（12月3日）前完成修补。 〔1 · Summary〕\n- VulnCheck的Canary Intelligence蜜罐在10月初首次发现攻击者探测存在漏洞的HFS服务器，早于CISA的KEV收录。 〔1 · Summary〕\n- GreyNoise上周披露，其追踪的GT13组织在10月17日至11月2日期间利用该漏洞入侵HFS服务器，并以此作为跳板攻击22个组织中的24台Check Point安全管理服务器。 〔1 · Summary〕\n\n### 影响范围\n\n- 受影响产品为Rejetto HFS 3.0.0至3.2.0版本，该软件是可在Windows、Linux和macOS上自建文件共享的免费开源Web文件服务器。 〔1 · Summary〕\n- Shadowserver目前追踪到900多个暴露在互联网上的Rejetto HFS实例，其中中国205个、美国121个最多；但尚不清楚其中多少是蜜罐或已完成加固。 〔1 · Summary〕\n- GreyNoise报告称GT13利用该漏洞的攻击已导致22个组织中的24台Check Point安全管理服务器被入侵，这些HFS服务器被用作攻击的中继节点。 〔1 · Summary〕\n\n### 归因与依据\n\n- NVD公告说明该漏洞源于会话Cookie签名密钥由非加密的Math.random()生成器派生，且登录时向未认证客户端泄露同一生成器的输出，攻击者可据此恢复密钥并伪造管理员会话。 〔1 · Summary〕\n- NVD进一步指出，远程攻击者收集少量登录响应即可重建生成器状态、恢复签名密钥并伪造有效管理员会话Cookie，进而通过server_code配置功能实现远程代码执行。 〔1 · Summary〕\n- VulnCheck安全研究副总裁Caitlin Condon将该早期活动描述为来自单一中国电信IP地址的小规模侦察，探测目标位于日本和美国。 〔1 · Summary〕\n- CISA未公布CVE-2026-61500在野攻击的更多细节，仅以KEV收录表明其已被积极利用，具体攻击规模和受害者身份仍不明确。 〔1 · Summary〕\n\n### 检测线索\n\n- 根据NVD描述，可从登录响应中泄露的随机数输出、异常的管理员会话Cookie以及server_code配置被非授权修改等迹象入手排查，但原文未给出具体日志字段或主机检测规则。 〔1 · Summary〕\n\n### 响应与修复\n\n- CISA依据BOD 26-04要求联邦文职行政部门机构在12月3日前完成修补，该指令仅约束联邦机构，但CISA呼吁包括私营部门在内的所有安全团队修补该漏洞。 〔1 · Summary〕\n- CISA警告此类漏洞是恶意网络行为者的常见攻击途径，对联邦企业构成重大风险，但原文未说明具体修复版本或补丁编号。 〔1 · Summary〕\n\n### 证据局限\n\n- 暴露实例数量来自Shadowserver扫描，但原文承认无法确定其中多少为蜜罐或已修复，因此900余个实例不能等同于可被利用的目标数量。 〔1 · Summary〕\n\n### 研判来源\n\n1. BleepingComputer · CISA orders federal agencies to patch HFS servers by Thursday\n   https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday",
+      "lang": "zh",
+      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
+      "report_types": [
+        "threat-report"
+      ],
+      "labels": [
+        "c:threat-intel",
+        "source:bleepingcomputer",
+        "archive-analysis",
+        "daily-analysis",
+        "priority-critical",
+        "rss-sec-stix",
+        "vulnerability",
+        "t:vulnerability"
+      ],
+      "object_refs": [
+        "identity--ff7db49d-3869-5117-985e-f616dabbe30a",
+        "vulnerability--c902d890-2d5a-598e-a1aa-40412f9eaa9a"
+      ],
+      "external_references": [
+        {
+          "source_name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-01T16:50:41.000Z",
+      "modified": "2026-12-01T16:50:41.000Z"
+    },
+    {
+      "type": "report",
       "id": "report--7f5f21a1-dc26-5c65-a363-c1f80651a460",
       "name": "ASP.NET遗留库Idunno.AntiCsrf反序列化RCE漏洞CVE-2026-131914遭利用且无补丁",
       "published": "2026-11-25T16:48:20.000Z",
@@ -20230,6 +19301,47 @@
     },
     {
       "type": "report",
+      "id": "report--8b165084-4a98-5537-93c7-e140bfaa7063",
+      "name": "WP Rocket关键漏洞正被积极利用，可未授权远程代码执行",
+      "published": "2026-12-01T16:50:41.000Z",
+      "description": "威胁行为者正在积极利用WP Rocket缓存插件的关键漏洞CVE-2026-125812（CVSS 9.8），该漏洞允许未授权攻击者在受影响站点上写入并执行PHP代码。漏洞影响3.24.2之前的所有版本，需启用LazyLoad for CSS background images或Host Fonts Locally选项。Patchstack观察到首次手动利用尝试于11月25日，随后升级为全自动攻击活动。\n\n影响\n该漏洞CVSS评分9.8，影响超过550万WordPress站点，攻击者已从手动利用升级为全自动攻击活动。\n\n防御建议\n- 立即将WP Rocket插件升级至3.24.2或更高版本\n- 检查WordPress站点是否存在异常PHP文件或未授权修改\n- 审查Web服务器日志中针对WP Rocket AJAX端点的可疑请求\n\n### 时间线\n\n- WP Rocket 于 2026 年 11 月 19 日发布 3.24.2 版本修复该漏洞，厂商随后在周末发布安全公告并敦促用户升级。 〔2 · Summary〕\n- Patchstack 记录的首批利用尝试发生在 2026 年 11 月 25 日 15:27 UTC，最初规模较小且为手工操作，次日升级为全自动攻击活动。 〔2 · Summary〕\n- 2026 年 11 月 26 日单日即出现数万次被拦截的利用尝试，显示攻击已进入大规模自动化阶段。 〔1〕\n\n### 影响范围\n\n- 漏洞编号 CVE-2026-125812，CVSS 评分 9.8，影响 3.24.2 之前的所有 WP Rocket 版本。 〔1〕\n- 仅当站点启用“CSS 背景图 LazyLoad”或“本地托管字体”两项优化功能之一时才可被利用，两项功能默认关闭但在性能优化站点上较常见。 〔1〕\n- 该插件用户基数庞大：据 WP Rocket 官网称覆盖超过 550 万个 WordPress 站点和 38.6 万以上客户；另一处引述 WP Media 数据为 560 万站点、39.4 万客户，两处数字存在差异。 〔1〕\n\n### 归因与依据\n\n- 漏洞成因是插件对上报 URL 校验不严，攻击者可构造请求使站点从攻击者控制的服务器下载内容并保存为 PHP 文件执行，属于任意文件写入导致远程代码执行。 〔1〕\n- 攻击者同时使用两条功能路径，有时在同一请求中触发，以便目标站点启用任一功能时都能得手；载荷托管在裸 IP、nip.io 通配域名、临时 trycloudflare.com 隧道及疑似被入侵的其他 WordPress 站点上。 〔2 · Summary〕\n- Patchstack 平台已拦截来自多个攻击者的超过 2.5 万次恶意请求，Wordfence 称过去 24 小时拦截了 135 次针对该漏洞的攻击。 〔2 · Summary〕\n\n### 检测线索\n\n- 日志中可查找来自从未加载过所上报页面的客户端的 rocket_beacon 请求，这是异常上报行为的线索。 〔1〕\n- 应排查 Web 服务器向陌生主机、nip.io 域名、临时 trycloudflare.com 隧道或疑似被入侵 WordPress 站点发起的出站请求。 〔1〕\n- 需检查 wp-content/wp-rocket-config/ 与 wp-content/uploads/ 目录下是否存在异常的 wp-media-*.php 文件。 〔1〕\n\n### 响应与修复\n\n- 升级到 3.24.2 或更高版本可阻止新攻击，但不会清除攻击者已植入的文件，运行过易受攻击版本且启用相关功能的站点应检查上述目录并复核历史日志。 〔1〕\n\n### 证据局限\n\n- 材料未说明是否有确认的受害站点被成功植入后门或造成实际损失，攻击规模数据来自厂商拦截统计而非受害确认，且插件用户数量在不同来源间不一致。 〔2 · Summary〕\n\n### 研判来源\n\n1. The Hacker News · Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution\n   https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html\n2. BleepingComputer · Hackers exploit critical WordPress WP Rocket flaw to breach sites\n   https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites",
+      "lang": "zh",
+      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
+      "report_types": [
+        "threat-report"
+      ],
+      "labels": [
+        "c:threat-intel",
+        "source:bleepingcomputer",
+        "source:the-hacker-news",
+        "archive-analysis",
+        "daily-analysis",
+        "priority-high",
+        "rss-sec-stix",
+        "vulnerability",
+        "t:vulnerability"
+      ],
+      "object_refs": [
+        "identity--434d01fd-3775-5527-9fca-ff22a37b90ea",
+        "identity--ff7db49d-3869-5117-985e-f616dabbe30a",
+        "vulnerability--572f6caa-c74d-5dcb-9601-bfe384c6d9ec"
+      ],
+      "external_references": [
+        {
+          "source_name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
+        },
+        {
+          "source_name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-01T16:50:41.000Z",
+      "modified": "2026-12-01T16:50:41.000Z"
+    },
+    {
+      "type": "report",
       "id": "report--8c2a1361-7a29-5462-ba0e-370f331f7e1a",
       "name": "PHP发布安全更新修复18个漏洞，含多个严重RCE缺陷",
       "published": "2026-11-20T16:48:05.000Z",
@@ -20315,6 +19427,46 @@
       "spec_version": "2.1",
       "created": "2026-11-30T16:48:15.000Z",
       "modified": "2026-11-30T16:48:15.000Z"
+    },
+    {
+      "type": "report",
+      "id": "report--909775a9-d24f-59b5-8ca2-f688e4334dcc",
+      "name": "新型Protopterus Windows间谍软件针对阿塞拜疆政治犯家属",
+      "published": "2026-12-01T16:50:41.000Z",
+      "description": "Access Now数字安全热线、多伦多大学Citizen Lab和Qurium DIE项目联合调查发现，阿塞拜疆公民社会成员成为传播新型Windows恶意软件Protopterus的攻击活动目标。该恶意软件通过鱼叉钓鱼攻击分发给被监禁的阿塞拜疆异见人士的家属和同事，目标包括政治犯配偶（如记者Samira Gasimli）以及Khazar研究与分析中心的工作人员。\n\n影响\n针对公民社会成员的定向鱼叉钓鱼活动，使用此前未记录的恶意软件家族，涉及政治敏感目标。\n\n防御建议\n- 对高风险目标（公民社会成员、记者）加强鱼叉钓鱼防护和意识培训\n- 部署针对Protopterus恶意软件家族的检测规则\n- 监控与已知攻击基础设施相关的网络活动\n\n### 时间线\n\n- 报道于2026年12月1日发布，披露此前未被记录的Windows恶意软件家族Protopterus。 〔1〕\n- 相关攻击活动被观测到发生在2025年11月至2026年3月之间。 〔1〕\n- 2026年3月的一起案例中，攻击者使用伪造的Proton Mail账户冒充欧洲民主基金会（EED），以讨论资助机会为名向KharCenter发送钓鱼邮件。 〔1〕\n- Protopterus与2024年10月下旬上传至VirusTotal的一个样本存在重叠，说明该恶意软件此前长期未被检测到。 〔1〕\n\n### 影响范围\n\n- 攻击目标为阿塞拜疆公民社会成员，包括在押异见人士的家属与同事，通过鱼叉式钓鱼投递恶意软件。 〔1〕\n- 疑似目标包括政治犯配偶，如记者Samira Gasimli，以及推动民主与政府透明度的非营利组织KharCenter的员工。 〔1〕\n- 三起已披露案例均未成功：KharCenter员工据称无人打开恶意附件，另两起针对在押活动人士配偶的攻击也未得逞。 〔1〕\n- 恶意软件具备系统画像、键盘记录、截屏、窃取剪贴板内容和录音能力，并可执行远程服务器下发的文件与命令。 〔1〕\n\n### 归因与依据\n\n- Citizen Lab等机构评估该活动很可能与隶属于阿塞拜疆政府或至少接受其部分指示的行为体有关，依据是此前有记录的针对阿塞拜疆公民社会组织的鱼叉钓鱼案例。 〔1〕\n- 攻击者使用虚假Facebook资料“Ali Iskandarli”，冒充保护记者委员会（CPJ）员工“Alexia Branu”，并通过WhatsApp联系目标。 〔1〕\n\n### 检测线索\n\n- 攻击链使用VBS脚本下载PowerShell脚本，再投递previewer.exe并通过合法Windows二进制pcalua.exe执行，载荷从被入侵的CARE International高加索分支网站获取。 〔1〕\n- Protopterus以C++编写，通过Windows RunOnce注册表键实现持久化，并扫描主机上是否存在IDA Pro和Wireshark等分析工具。 〔1〕\n\n### 响应与修复\n\n- 恶意软件在数据外传后2.5小时自删除，若检测到分析工具也会触发自毁，以降低取证痕迹。 〔1〕\n\n### 证据局限\n\n- 报道未说明Protopterus是否在任何目标主机上成功驻留或造成数据外泄，已披露案例均描述为未成功；归因为评估性判断而非确证。 〔1〕\n\n### 研判来源\n\n1. The Hacker News · New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners\n   https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+      "lang": "zh",
+      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
+      "report_types": [
+        "threat-report"
+      ],
+      "labels": [
+        "c:threat-intel",
+        "source:the-hacker-news",
+        "archive-analysis",
+        "daily-analysis",
+        "priority-medium",
+        "rss-sec-stix",
+        "vulnerability",
+        "t:malware",
+        "t:phishing",
+        "t:ransomware",
+        "t:vulnerability"
+      ],
+      "object_refs": [
+        "domain-name--0f87e84f-9d1f-513a-b4d1-9a6d90645674",
+        "identity--434d01fd-3775-5527-9fca-ff22a37b90ea",
+        "indicator--b15d48a1-8c2f-515b-99cc-08657e7247ec",
+        "relationship--f09ec9bc-76f3-52ec-992a-95f38391c487"
+      ],
+      "external_references": [
+        {
+          "source_name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-01T16:50:41.000Z",
+      "modified": "2026-12-01T16:50:41.000Z"
     },
     {
       "type": "report",
@@ -20690,6 +19842,41 @@
       "spec_version": "2.1",
       "created": "2026-11-23T16:48:28.000Z",
       "modified": "2026-11-23T16:48:28.000Z"
+    },
+    {
+      "type": "report",
+      "id": "report--9e7bff8c-f64a-5c8c-b3c1-c6937aea8ce4",
+      "name": "USB2Shell Linux内核漏洞允许恶意USB设备无登录获取root权限",
+      "published": "2026-12-01T16:50:41.000Z",
+      "description": "Drivesec研究人员展示了一个名为USB2Shell的Linux内核漏洞（CVE-2026-98232），精心构造的USB设备可使未修补的Linux机器以root权限执行攻击者命令，无需任何人登录、挂载驱动器或点击任何内容。该漏洞已于2026年9月在内核中修复，10月发布CVE。研究人员在一台测试机器上运行攻击，并非总是成功，且未发现真实世界攻击。\n\n影响\n物理接触即可利用，无需登录或用户交互，但尚未发现真实世界攻击，且内核已修复。\n\n防御建议\n- 确保Linux内核已更新至包含CVE-2026-98232修复的版本\n- 限制物理USB访问，对敏感系统实施USB端口管控\n- 监控异常USB设备连接和root权限命令执行\n\n### 时间线\n\n- 该漏洞在内核中于九月完成修复，十月以 CVE-2026-98232 编号公开，因此只有未安装更新的机器仍受影响。 〔1〕\n- Drivesec 研究人员在前一天公开展示了该攻击，报道日期为 2026 年 12 月 1 日。 〔1〕\n\n### 影响范围\n\n- 缺陷自 Linux 6.5 引入，6.5 起至修复前的所有版本均含该问题；仅当系统启用 usb-storage 或 uas 驱动且存在可被接触的 USB 端口时才暴露。 〔1〕\n- 研究人员在运行内核 6.12.22、开启 KASLR 的 Debian 机器上，使用可编程 USB 工具 Cynthion 复现了攻击。 〔1〕\n- 上游版本号不能直接对应发行版实际发布的内核：Debian 12 标准内核据其安全跟踪器从未包含缺陷代码，Red Hat 则在编号 5.14 的内核中提供修复。 〔1〕\n- 在 Android 上研究人员仅观察到内存泄露而非 root；6.6 及以上版本手机内核受影响，但所检查的 Google 通用 Android 内核和三星 Galaxy A16 内核因编译器检查阻止了改写内存的步骤。 〔1 · What to Do〕\n- 研究人员将陌生人可接触 USB 端口的设备列为实际关注对象，如自助终端、支付终端、车载信息娱乐系统、电动车充电桩和智能家居中枢，但均未被证实遭入侵，这只是示例而非受影响产品清单。 〔1 · What to Do〕\n\n### 归因与依据\n\n- 缺陷位于内核 SCSI 核心中启用 Command Duration Limits 存储特性的函数：当 USB 设备自称支持该特性的 ATA 磁盘时，内核按设备提供的长度值把信息复制到栈上小缓冲区，未与缓冲区大小核对。 〔1〕\n- 据内核公告，谎报长度的设备可读取最多 64 字节内核栈内存并改写其中 1 个字节。 〔1〕\n- 在测试机上，研究人员把单字节改写扩展为可写任意内核内存，绕过 KASLR、构造伪造内核数据结构，并在拔出设备时以 root 执行设备指定命令。 〔1〕\n- 该缺陷最早由 Google 为 Linux 内核开发并交给 Linux 基金会的 AI 代码审查系统 Sashiko 在内核邮件列表上报出；Drivesec 称其独立发现同一缺陷、编写修复并构建可用利用，AI 未编写利用代码。 〔1 · What to Do〕\n\n### 检测线索\n\n- 攻击发生在设备接入即自动扫描阶段，锁屏、未登录会话或禁止挂载未知磁盘的规则都无法阻止，设备在任何此类防护生效前已与特权内核代码交互。 〔1〕\n- 研究人员称利用具有概率性，失败执行不会触发崩溃，因此攻击者可反复尝试；未公布成功率。 〔1〕\n\n### 响应与修复\n\n- 建议更新到含修复的内核或回移上游修复提交；无法立即更新时，可在不需要读取 USB 存储的机器上阻止加载 usb-storage 和 uas 驱动。 〔1 · What to Do〕\n- 还可通过 USBGuard 或 authorized_default=0 等 USB 允许列表机制，要求设备获批后内核才加载驱动。 〔1 · What to Do〕\n- 研究人员提供的检查脚本可能漏掉厂商回移的修复，其结果只能作为提示而非确证。 〔1 · What to Do〕\n\n### 证据局限\n\n- 研究人员仅在一台测试机上运行攻击且并非每次都成功，未发现真实世界攻击。 〔1〕\n- 截至发稿未发现利用该缺陷的攻击，也未确认受害者，该漏洞未被列入美国政府已知被利用漏洞目录；物理攻击难以大规模实施，且修复自九月起已可用。 〔1 · What to Do〕\n\n### 研判来源\n\n1. The Hacker News · USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login\n   https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+      "lang": "zh",
+      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
+      "report_types": [
+        "threat-report"
+      ],
+      "labels": [
+        "c:threat-intel",
+        "source:the-hacker-news",
+        "archive-analysis",
+        "daily-analysis",
+        "priority-medium",
+        "rss-sec-stix",
+        "vulnerability",
+        "t:vulnerability"
+      ],
+      "object_refs": [
+        "identity--434d01fd-3775-5527-9fca-ff22a37b90ea",
+        "vulnerability--3bcfafdb-deea-50f6-8704-8efea32526f5"
+      ],
+      "external_references": [
+        {
+          "source_name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-01T16:50:41.000Z",
+      "modified": "2026-12-01T16:50:41.000Z"
     },
     {
       "type": "report",
@@ -21099,50 +20286,6 @@
     },
     {
       "type": "report",
-      "id": "report--b908eec9-bc6a-5db8-9dac-2192457ed2b6",
-      "name": "Operation ShadowCloud：利用云服务隐藏 C2 的后门针对亚非政府网络",
-      "published": "2026-11-17T16:48:10.000Z",
-      "description": "Kaspersky 披露 Operation ShadowCloud 活动，自 2026 年初活跃，针对亚洲和非洲政府实体。攻击者滥用 MeshAgent 工具投放 GraphDoor 和 GitDoor 后门，通过 Microsoft SharePoint、GitHub 和 Ably 进行 C2 通信，以混入正常流量。后门支持按需下载插件和在内存中执行 shellcode。\n\n影响\n攻击者滥用合法云服务（SharePoint、GitHub、Ably）隐藏命令与控制流量，使用新型模块化后门 GraphDoor 和 GitDoor，技术复杂度高，难以检测。\n\n防御建议\n- 监控对 SharePoint、GitHub 和 Ably 的异常出站连接\n- 检测 MeshAgent 的异常部署和使用\n- 审查政府网络中的可疑云服务流量\n\n### 时间线\n\n- 报告称在2026年初发现并命名了Operation ShadowCloud这一活跃入侵活动，说明该行动至少在2026年初已处于在野运作状态。 〔1 · Introduction〕\n- 报道指出GitHub仓库的创建日期显示该活动的准备工作至少可追溯到2024年底，早于2026年初的发现时间。 〔2〕\n\n### 影响范围\n\n- 受害目标位于亚洲和非洲，主要集中在政府部门；这是对疑似目标行业的描述，而非逐项确认的受害者清单。 〔1 · Introduction〕\n- 调查发现两个MeshCentral Agent实例在台湾某组织内启动，但报道称该组织未被具体指明，属于已观察到的受影响实体。 〔1 · Initial infection〕\n- 攻击者投放的加载器包括jli.dll、SbieDll.dll、python39.dll、WINMM.dll和libcef.dll，由javaw.exe、start.exe、pythonw.exe及zoomit.exe等合法程序侧加载。 〔1 · Initial infection〕\n- GitDoor使用两个GitHub仓库分工：公开的Havo仓库用于下发命令与插件，私有的Trix仓库用于上传受害者信息和命令结果。 〔2〕\n\n### 归因与依据\n\n- 报告称该活动与Sophos追踪的Bronze Sandcastle存在一定重叠，并与FamousSparrow和CopperTurtle（BlackTech）以往行动有战术相似性，但未确认幕后身份。 〔2〕\n- 在多个受害系统上，相关组织的植入体与GitDoor共享同一暂存目录且部署时间相差一天以内；报告明确表示这不能证明直接关联，仅提示可能有中文背景组织开发或使用这些后门。 〔2〕\n\n### 检测线索\n\n- MeshCentral Agent被硬编码连接wss://27.102.66[.]162:443/agent.ashx，建立会话后投放合法二进制、恶意加载DLL和加密载荷三件套，可作为主机与网络侧关联线索。 〔1 · Initial infection〕\n- GitDoor通过GitHub API在Trix仓库创建标题为problem加GUID、正文为code加受害者唯一码的issue，并反复添加或删除bug标签，同时拉取Havo仓库内容，这些API调用模式可用于日志检测。 〔1〕\n- GitDoor还连接rest.ably.io，使用硬编码授权令牌，并以main.%victim_unique_code%.js.map格式的文件名在Ably频道与GitHub之间传输加密的受害者信息。 〔1〕\n\n### 响应与修复\n\n- 报告仅描述分析发现，未给出清除、补丁或修复状态；MeshCentral Agent的确切入点未知，证据指向复用网络中已有的先前感染。 〔1 · Initial infection〕\n\n### 证据局限\n\n- 报告承认攻击者身份未知，归因仅基于战术相似性和同目录部署的时间邻近性，属于间接证据，置信度有限。 〔2〕\n- 云API调用与合法企业使用难以区分，这是该活动规避网络检测的核心原因，也意味着单纯网络流量检测的可见性受限。 〔2〕\n\n### 研判来源\n\n1. Securelist · Operation ShadowCloud: cloud service–based backdoors targeting government networks in Asia and Africa. Part 1\n   https://securelist.com/operation-shadowcloud-gitdoor/122004\n2. The Hacker News · New GitDoor and GraphDoor Backdoors Turn GitHub and SharePoint Into Covert C2 Channels\n   https://thehackernews.com/2026/11/new-gitdoor-and-graphdoor-backdoors.html",
-      "lang": "zh",
-      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
-      "report_types": [
-        "threat-report"
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:securelist",
-        "source:the-hacker-news",
-        "archive-analysis",
-        "daily-analysis",
-        "malware",
-        "priority-high",
-        "rss-sec-stix",
-        "t:cloud",
-        "t:malware"
-      ],
-      "object_refs": [
-        "domain-name--02144e04-ed1d-5db8-bf2c-a8a02deced9e",
-        "identity--434d01fd-3775-5527-9fca-ff22a37b90ea",
-        "identity--7a862cf4-bb35-5e55-af2c-7d7d79f7759c",
-        "indicator--d489bb61-52fb-552c-9633-95785eb206ee",
-        "relationship--0d8af36f-b9b9-56ab-abb9-9a00bdb666ed"
-      ],
-      "external_references": [
-        {
-          "source_name": "Securelist",
-          "url": "https://securelist.com/operation-shadowcloud-gitdoor/122004"
-        },
-        {
-          "source_name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/11/new-gitdoor-and-graphdoor-backdoors.html"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.002Z"
-    },
-    {
-      "type": "report",
       "id": "report--ba3e2273-ed44-5462-bd1b-bbe86dd94358",
       "name": "ClearFake WebDAV infection chain delivers Amatera stealer, ZigCryptoStealer, and NetSupport Manager",
       "published": "2026-09-02T14:54:22.000Z",
@@ -21423,6 +20566,43 @@
     },
     {
       "type": "report",
+      "id": "report--ba95ce5e-1a72-59f1-a57e-be61860fdd1e",
+      "name": "Joomla计划12月1日发布关键安全更新",
+      "published": "2026-12-01T16:50:41.000Z",
+      "description": "Joomla项目将于12月1日16:00 UTC为Joomla 5.4.x和6.2.x发布安全版本，修复被Joomla安全打击小组（JSST）评定为“关键影响、中等概率”的核心漏洞。公告未提供CVE ID、漏洞类型、受影响组件或修复版本号，仅指示站点所有者准备更新。\n\n影响\nJoomla核心漏洞被评为关键影响，但公告未提供CVE或漏洞类型细节，需准备及时更新。\n\n防御建议\n- 在12月1日16:00 UTC后尽快将Joomla升级至最新安全版本\n- 升级前备份站点并测试兼容性\n- 关注Joomla官方后续发布的漏洞详情\n\n### 时间线\n\n- Joomla 计划于 12 月 1 日 16:00 UTC 发布安全版本，修复 5.4.x 与 6.2.x 的核心漏洞，该漏洞被 JSST 评为“关键影响、中等概率”。 〔1 · Summary〕\n- Joomla 于 11 月 30 日由 David Jardin 发布简短公告，但未给出 CVE 编号、漏洞类型、受影响组件或修复版本号，仅要求站点管理员做好更新准备。 〔1 · Summary〕\n\n### 影响范围\n\n- 截至 11 月 30 日尚无补丁；当前版本为 11 月 24 日发布的 Joomla 6.2.1 和 5.4.11，两个分支均被列为受影响。 〔1 · Summary〕\n- 公告未说明已停止维护的分支是否受影响；Joomla 4.4 已于 2025 年 10 月 14 日失去安全支持，6.0 和 6.1 已被 6.2 取代，这些版本不应期待修复。 〔1〕\n\n### 归因与依据\n\n- JSST 采用影响、严重性和概率三项独立评级；“关键影响”指成功攻击可造成其最高等级损害，“中等概率”指利用被认为现实可行，而非仅限罕见配置。 〔1〕\n- 该组合评级高于上周的严重漏洞：6.2.1 和 5.4.11 中修复的 CVE-2026-123214（Web 安装器缺失认证）与 CVE-2026-127297（格式化文本日志器竞态条件）虽为关键影响，但被 JSST 评为低利用概率。 〔1〕\n- Joomla 上次预公告关键核心修复是在 2023 年 2 月针对 4.2.8，修复 CVE-2023-23752；CISA 于 2024 年 1 月 8 日依据在野利用证据将其列入已知被利用漏洞目录。 〔1 · Why Joomla Admins Should Not Wait on This One〕\n\n### 检测线索\n\n- 截至 11 月 30 日，Joomla 未称该漏洞正被利用，也没有公开的 CVE 记录、概念验证代码或研究者分析；预公告未说明漏洞报告者。 〔1〕\n\n### 响应与修复\n\n- 12 月 1 日修复之前，应完整备份文件与数据库，并在 Joomla 管理面板的系统信息中确认各站点版本；仍运行 6.2.0、5.4.10 或更旧版本的站点还缺少上周的 58 项修复，应立即升级到 6.2.1 或 5.4.11。 〔1 · What Joomla Site Owners Should Do Now〕\n- 12 月 1 日 16:00 UTC 后，应通过系统 → 更新 → Joomla 安装新版本；Joomla 5.4 的安全修复支持持续到 2027 年 10 月 12 日，5.4 站点无需升级到 Joomla 6 即可获得该补丁。 〔1 · What Joomla Site Owners Should Do Now〕\n- Joomla 未为无法立即更新的站点提供任何临时缓解措施；应检查服务器 PHP 版本，若早于 11 月 19 日发布的 PHP 版本则需更新，否则仅安装 Joomla 补丁仍属半修复状态。 〔1 · What Joomla Site Owners Should Do Now〕\n\n### 证据局限\n\n- 公告未披露漏洞类型、受影响组件、CVE 编号和修复版本号，也未说明报告者及旧分支是否受影响，因此在补丁发布前无法评估具体攻击面。 〔1 · Summary〕\n\n### 研判来源\n\n1. Security – Cyber Kendra · Joomla Schedules Critical Security Release for 5.4 and 6.2 on December 1\n   https://www.cyberkendra.com/2026/11/joomla-schedules-critical-security-release-for-5-4-and-6-2-on-december-1.html",
+      "lang": "zh",
+      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
+      "report_types": [
+        "threat-report"
+      ],
+      "labels": [
+        "c:threat-intel",
+        "source:cyberkendra-security",
+        "archive-analysis",
+        "daily-analysis",
+        "priority-low",
+        "rss-sec-stix",
+        "vulnerability",
+        "t:vulnerability"
+      ],
+      "object_refs": [
+        "identity--7b46b8c6-c0d2-5abf-935a-dc85b6f291ca",
+        "vulnerability--50dbfd09-c778-5348-9655-46b3081fa16f",
+        "vulnerability--6bdea633-c0a5-56e9-ac8e-f7a4368d5cbe",
+        "vulnerability--92f47273-1b39-5e21-87c6-a01387cd25bc"
+      ],
+      "external_references": [
+        {
+          "source_name": "Security – Cyber Kendra",
+          "url": "https://www.cyberkendra.com/2026/11/joomla-schedules-critical-security-release-for-5-4-and-6-2-on-december-1.html"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-01T16:50:41.000Z",
+      "modified": "2026-12-01T16:50:41.000Z"
+    },
+    {
+      "type": "report",
       "id": "report--bb375282-000d-57bb-858c-b51e5ee72290",
       "name": "ThreatBook因工具被滥用下架CyberStrikeAI开源版本",
       "published": "2026-11-30T16:48:15.000Z",
@@ -21637,67 +20817,6 @@
     },
     {
       "type": "report",
-      "id": "report--c319b579-adbd-5148-af4c-0ecd1b7f371d",
-      "name": "QUIC 驱动的 RAT 针对东南亚政府",
-      "published": "2026-11-17T16:48:10.000Z",
-      "description": "Unit 42 发现自 2025 年 7 月起针对东南亚政府实体的多阶段网络间谍活动 TGR-STA-0049（REF7707、Earth Alux、Ink Dragon）。攻击者使用自定义载荷和 HTTP/3 驱动的 RAT，强调高隐蔽性和规避安全检测。\n\n影响\n新型 HTTP/3 驱动的 RAT 使用 QUIC 协议进行隐蔽通信，针对政府实体进行网络间谍活动，技术新颖且难以检测。\n\n防御建议\n- 监控 QUIC/HTTP3 异常流量\n- 检测 DLL 侧加载和 shellcode 执行\n- 加强政府网络钓鱼防护\n\n### 时间线\n\n- 报告称该网络间谍活动至少自2025年7月起针对东南亚政府实体，并持续约九个月。 〔1 · Executive Summary〕\n- PerfectPioneer RAT于2025年7月被发现，其模块化后继KUKURAT于2026年3月部署，且KUKURAT自2026年3月起在野出现。 〔1 · Executive Summary〕\n- 该组织至少自2023年3月起活跃，此前曾部署针对Windows和Linux的Squidoor后门。 〔1 · Background on TGR-STA-0049〕\n\n### 影响范围\n\n- 该组织主要针对东南亚、南美和欧洲的政府组织等高价值部门，以数据收集和外泄为目的。 〔1 · Background on TGR-STA-0049〕\n- 攻击者使用伪装成政府网站的域名投递伪装为PDF的可执行文件，诱饵文档冒充缅甸联邦选举委员会2025年官方文件。 〔1 · Loaders and Execution〕\n- 外泄数据主要为.pdf、.docx、.xlsx和.png文件，文件名显示内容可能涉及国际关系和内部政治事务。 〔1 · Data Exfiltration〕\n\n### 归因与依据\n\n- Unit 42将该活动追踪为TGR-STA-0049（亦称REF7707、Earth Alux、Ink Dragon），其标志是针对政府实体并使用高隐蔽性定制载荷。 〔1 · Executive Summary〕\n- PerfectPioneer RAT与KUKURAT使用重叠的C2 URL端点，报告称这是连接两个家族同一开发流水线的关键痕迹。 〔1 · Architecture and Communication〕\n- isDangerousCommand黑名单同时包含Windows和Linux语法，报告据此判断攻击者可能在开发平行的Linux变种。 〔1 · Comparison of PerfectPioneer RAT Variants〕\n\n### 检测线索\n\n- 两个恶意家族均以HTTP/3（QUIC over UDP）为主要C2通道，PerfectPioneer在连接失败时回退HTTP/2；出站UDP 443可能绕过针对TCP优化的深度包检测。 〔1 · HTTP/3 Adoption〕\n- 攻击者滥用comsvcs.dll以序号#+000024调用MiniDump转储lsass内存，以规避基于MiniDump字符串的检测。 〔1 · LSASS Memory Dumping〕\n- KUKURAT的启发式伪装引擎可生成网络、注册表和文件三类噪声，例如每周期向硬编码的15个热门网站发起10个诱饵HTTP请求。 〔1〕\n- KUKURAT通过命名管道WINDOW_SEC_WATCHDOG与看门狗进程通信，每三秒写入自身路径，15秒无心跳则被重新拉起。 〔1 · The Watchdog Component〕\n\n### 响应与修复\n\n- 报告建议在边缘防火墙记录或检查QUIC流量，或阻断出站UDP 443以迫使回退到可检查的TCP通道。 〔1 · Palo Alto Networks Protection and Mitigation〕\n- 报告建议审计SYSVOL共享和组策略对象，并对以域用户SID在认证期间执行的异常进程告警。 〔1 · Palo Alto Networks Protection and Mitigation〕\n- 报告建议监控Add-MailboxPermission命令，特别是为账户授予全组织FullAccess的自动化循环。 〔1 · Palo Alto Networks Protection and Mitigation〕\n\n### 证据局限\n\n- 所有分析样本的编译时间戳被系统性修改或完全删除，无法重建确定的开发时间线。 〔1 · Comparison of PerfectPioneer RAT Variants〕\n- 攻击者部署的SecurityGuard.exe未能取回，因此无法分析该组件。 〔1 · Deployment of Separate KUKURAT Modules〕\n\n### 研判来源\n\n1. Unit 42 · QUIC and Covert: Novel HTTP/3-Powered RATs Target Southeast Asian Governments\n   https://unit42.paloaltonetworks.com/custom-rats-target-southeast-asia-governments",
-      "lang": "zh",
-      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
-      "report_types": [
-        "threat-report"
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:unit42-blog",
-        "archive-analysis",
-        "daily-analysis",
-        "malware",
-        "priority-medium",
-        "rss-sec-stix",
-        "t:cloud",
-        "t:credential-theft",
-        "t:malware",
-        "t:phishing"
-      ],
-      "object_refs": [
-        "domain-name--10a383d7-f2c4-5ad1-964e-283e7e23a745",
-        "domain-name--63d62212-ee13-5c3b-b182-e41fff6501f2",
-        "domain-name--7426ae51-1e1a-5433-9fff-1bacd96d62fe",
-        "domain-name--76626bee-ced7-5567-8b5d-422e5f82f3f4",
-        "domain-name--a12cc4c6-3e7e-5792-a409-30973823301a",
-        "domain-name--cdb9286c-32e2-55a6-a5f4-7eb59dfab083",
-        "identity--e253d3e8-5383-5e99-af6f-52adf5e5633a",
-        "indicator--221c4051-44ce-5089-8a43-3164c83f77b7",
-        "indicator--30abb41b-15f3-59e8-af1b-25349bae84a7",
-        "indicator--30ef1b64-5dea-56ae-882a-5ff3d1ab8bd7",
-        "indicator--9b227952-fea9-5b08-bc4e-b521d32bda70",
-        "indicator--a49e226e-a5f5-5e0e-8e90-c6d99e63fee2",
-        "indicator--ad42bd07-acaa-57c5-ac64-cd4a42499e37",
-        "indicator--cc95a22c-0bc7-5943-9fc1-d9a67db17be9",
-        "indicator--fc671e12-ff40-5d5f-8958-06535b44cff6",
-        "ipv4-addr--abc0dbf1-de91-5133-a456-e2995746a6eb",
-        "ipv4-addr--d19a407f-916b-55d3-86c8-b83b7f7228bb",
-        "relationship--0eda3650-8bd0-552b-8c24-04fa26d2128e",
-        "relationship--3531fc3e-ace7-5d4b-b672-1372427fae12",
-        "relationship--9d05ce63-1a07-55ce-bb50-a5ab3b5e79b7",
-        "relationship--a51c73b4-8323-55ed-8167-804052276289",
-        "relationship--a5339787-ab76-59d7-be86-a9e994f9084b",
-        "relationship--bd1cf401-448a-5e6d-9366-de65ef1d6751",
-        "relationship--c33e7bff-a4d2-5eba-898c-4d85914fda17",
-        "relationship--e0bd08c8-a4a2-5032-a591-e05347bea10a"
-      ],
-      "external_references": [
-        {
-          "source_name": "Unit 42",
-          "url": "https://unit42.paloaltonetworks.com/custom-rats-target-southeast-asia-governments"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.002Z"
-    },
-    {
-      "type": "report",
       "id": "report--c35f822a-04e9-5944-8ce3-7483e58606a4",
       "name": "瑞士通报 AI 辅助攻击涉及关键基础设施运营者",
       "published": "2026-11-27T16:47:43.000Z",
@@ -21837,45 +20956,6 @@
       "spec_version": "2.1",
       "created": "2026-11-27T16:47:43.000Z",
       "modified": "2026-11-27T16:47:43.000Z"
-    },
-    {
-      "type": "report",
-      "id": "report--c658d1ca-4bd2-546a-9f8c-652fae37e223",
-      "name": "ONLYOFFICE Docs 五个漏洞可导致容器内 root 命令执行",
-      "published": "2026-11-17T16:48:10.000Z",
-      "description": "Rapid7 在 ONLYOFFICE Docs 中发现五个漏洞（CVE-2026-113627、CVE-2026-110385、CVE-2026-97727、CVE-2026-113630、CVE-2026-113631），攻击者可链式利用实现容器内 root 命令执行、任意文件读写和只读导出未渲染数据。ONLYOFFICE 已于 2026 年 10 月 23 日在 Document Server 10.0 中修复。\n\n影响\n仅需文档只读权限即可链式利用漏洞在容器内以 root 执行任意命令，并暴露服务器文件和文档数据，风险较高。\n\n防御建议\n- 升级至 ONLYOFFICE Document Server 10.0 或更高版本\n- 限制文档查看权限\n- 监控容器内异常命令执行\n\n### 时间线\n\n- 2026年8月28日，Rapid7 联系 ONLYOFFICE，按照其协调披露政策报告了五个漏洞。 〔1 · Disclosure timeline〕\n- 2026年9月15日至17日，ONLYOFFICE 确认已审阅报告，并请求额外时间在即将发布的版本中处理这些发现。 〔1 · Disclosure timeline〕\n- 2026年10月23日，ONLYOFFICE 确认所有五个发现已在 Document Server 10.0 中修复；双方约定11月16日公开披露。 〔1 · Disclosure timeline〕\n- 2026年11月16日，Rapid7 发布分析及配套的 PoC 代码。 〔1 · Disclosure timeline〕\n\n### 影响范围\n\n- Rapid7 在官方 onlyoffice/documentserver:9.4.0 镜像（包版本 9.4.0-129）上测试，DocumentServer 以 ds 账户运行，JWT 验证保持启用，未禁用任何认证检查或修改厂商代码。 〔1 · Testing setup〕\n- 利用仅在 9.4.0-129 上演示，更广泛受影响版本范围未知。 〔1 · Testing setup〕\n- 仅查看权限的文档访问可导致以 ds 身份执行命令，进而获得官方容器内的 root 权限；两条利用链使用不同的文件写入阶段。 〔1 · Impact〕\n- 被拒绝下载的查看者仍可获取重建的 DOCX，其中包含查看者从未显示的 custom XML、自定义属性和字段指令。 〔1 · Impact〕\n\n### 归因与依据\n\n- CVE-2026-113627 允许仅查看权限的攻击者通过 /docbuilder 窃取服务器文件，在测试版本中暴露 Session JWT 签名密钥，从而伪造包含未授予权限的凭据。 〔1〕\n- CVE-2026-110385 源于 DocBuilder 的 SaveFile 转换参数注入，可将攻击者控制的文件解压到 ds 可写的任意现有目录，并通过 log4js appender 和运行时配置实现代码执行。 〔1〕\n- CVE-2026-97727 允许拥有有效保存会话的攻击者在输出格式中放置路径遍历段，在文件系统存储安装上创建或覆盖 ds 可写的任意文件，并可导致以 ds 身份远程执行代码。 〔1〕\n- CVE-2026-113630 源于 sudo 策略允许 ds 以 root 无密码运行 documentserver-flush-cache.sh 且参数不受限，脚本将 --hash 参数直接插入 GNU sed 表达式，导致以 ds 运行的代码可执行任意 root 命令。 〔1〕\n- CVE-2026-113631 允许查看者使用有效 Session JWT 重连并替换签名打开配置中的回调 URL，由于 sendForm 在查看模式下仍可用，DocumentServer 会重建文档并发送给攻击者，即使下载和表单填写被禁用。 〔1〕\n\n### 检测线索\n\n- 攻击者使用仅查看权限的 Editor JWT 向 /docbuilder 提交脚本，通过 GetFontBinary() 读取 /etc/passwd 等文件，返回的 DOCX 中 word/document.xml 包含 R7FILE: 与 :END 之间的十六进制编码数据。 〔1 · Reading a server file〕\n- 攻击者重复相同请求读取 /etc/onlyoffice/documentserver/local.json，其中 services.CoAuthoring.secret.session.string 包含 Session JWT 签名密钥。 〔1 · Stealing the session signing key〕\n- 攻击者使用伪造的 JWT 和自选文档键提交正常的 SAVE_TYPE_PART_START 请求，DocumentServer 返回服务器生成的保存键，证明其接受了伪造凭据及未授予的文档权限。 〔1 · Forging a save credential〕\n- 在 DocBuilder 链中，攻击者将包含 appender、命令脚本和 runtime.json 的 ZIP 解压到 /var/www/onlyoffice/Data，写入 runtime.json 触发监视器加载 appender 并以 ds 身份执行命令。 〔1 · Extracting outside the job directory〕\n- 在格式遍历链中，攻击者使用 SAVE_TYPE_COMPLETE_ALL 和包含父目录组件的 format 参数，将请求体写入 /etc/onlyoffice/rapid7-write.txt。 〔1 · Writing outside the document directory〕\n- 在 root 提权链中，注入的 sed 表达式通过 e 标志执行命令，将 id 输出写入 /tmp/r7-root，且因 sudo 以 root 启动辅助脚本，id 也以 root 运行。 〔1〕\n\n### 响应与修复\n\n- ONLYOFFICE 于 2026年10月23日确认所有五个发现已在 Document Server 10.0 中修复，更新日志描述了该版本的安全变更。 〔1 · Overview〕\n- 在 10.0.0-169 中，builderRequest() 告知令牌验证器这是 DocBuilder 请求，默认设置下新检查会拒绝包含 editorConfig 和 WOPI fileInfo 等文档打开字段的令牌，阻止重用仅查看 Editor JWT。 〔1 · Fix〕\n- 10.0.0-169 的 SaveFile() 实现通过 RemoveUnsafeX2tParams() 移除 m_sFileFrom、m_sFileTo 和 m_sTempDir，阻止转换参数注入。 〔1 · Extracting outside the job directory〕\n- 10.0.0-169 的共享 getStoragePath() 在交给存储后端前检查规范化对象键，拒绝解析到指定存储目录之外的键；测试中遍历请求返回 HTTP 400 且目标文件不存在。 〔1 · Writing outside the document directory〕\n- 10.0.0-169 的缓存刷新脚本在插入 sed 表达式前验证 HASH，拒绝 /、; 和 ' 等注入所需字符；辅助脚本更名为 documentserver-flush-cache，sudoers 仍允许 ds 无密码以 root 运行。 〔1〕\n- 10.0.0-169 的 sendForm 分支在启动强制保存前检查用户角色，canStartForceSave() 要求存在且 view 标志为 false 的用户；重连时认证流程检索存储的回调而非接受客户端回调值。 〔1 · Forcing document export〕\n- 建议升级 ONLYOFFICE Document Server 至 10.0 或更高版本，ONLYOFFICE 确认 10.0 解决所有五个发现。 〔1 · Remediation〕\n\n### 证据局限\n\n- 测试创建了新文件而非覆盖运行中的配置；权限审计发现同一配置树中活动的 local.json 和 default.json 可被 ds 写入。 〔1 · Writing outside the document directory〕\n- 测试容器缺少 Docker socket，且 ds 没有有效的 Linux 能力，因此 root 提权的影响限于容器内。 〔1〕\n\n### 研判来源\n\n1. Rapid7 Cybersecurity Blog · From view-only access to container root: five vulnerabilities in ONLYOFFICE Docs (FIXED)\n   https://www.rapid7.com/blog/post/ve-from-view-only-access-to-container-root-five-vulnerabilities-in-onlyoffice-docs-fixed",
-      "lang": "zh",
-      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
-      "report_types": [
-        "threat-report"
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:rapid7",
-        "archive-analysis",
-        "daily-analysis",
-        "priority-medium",
-        "rss-sec-stix",
-        "vulnerability",
-        "t:vulnerability"
-      ],
-      "object_refs": [
-        "identity--b3973642-b68e-5642-be78-ac7127235432",
-        "vulnerability--740c61b1-9a9d-515e-8e7c-5350c53bde48",
-        "vulnerability--7655c40a-d739-5420-a821-a837813c9b7d",
-        "vulnerability--9ba80008-ec59-5bbd-a6d2-ca6ee1c46051",
-        "vulnerability--d1a75d48-19b0-5b10-9afe-e583ce8b4c48",
-        "vulnerability--d9f507e0-78df-501c-9506-30e50115c86c"
-      ],
-      "external_references": [
-        {
-          "source_name": "Rapid7 Cybersecurity Blog",
-          "url": "https://www.rapid7.com/blog/post/ve-from-view-only-access-to-container-root-five-vulnerabilities-in-onlyoffice-docs-fixed"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.002Z"
     },
     {
       "type": "report",
@@ -22127,40 +21207,6 @@
       "spec_version": "2.1",
       "created": "2026-11-25T16:48:20.000Z",
       "modified": "2026-11-25T16:48:20.000Z"
-    },
-    {
-      "type": "report",
-      "id": "report--d1853c2d-4421-518b-8800-20c8db334efd",
-      "name": "Uber 数据泄露影响近 15 万司机",
-      "published": "2026-11-17T16:48:10.000Z",
-      "description": "Uber 通知近 15 万名司机，攻击者通过入侵第三方服务提供商 Fireworks 的账户获取了他们的姓名、驾照号码、出生日期和地址。Uber 已切断与提供商的数据连接。\n\n影响\n第三方 AI 基础设施提供商 Fireworks 被入侵导致 Uber 司机个人信息泄露，凸显供应链风险。\n\n防御建议\n- 通知受影响司机并监控身份盗用\n- 审查第三方服务提供商的安全控制\n- 轮换相关访问凭证\n\n### 时间线\n\n- 2026年10月9日，一家服务提供商通知 Uber，称有未经授权的第三方攻破了该服务商的内部凭据，并利用这些凭据访问了 Uber 在该服务商处的账户。 〔1 · Summary〕\n- 2026年10月13日，Uber 的调查确认，未经授权的一方确实利用被攻破的凭据访问了与该服务商相关的 Uber 数据。 〔1 · Summary〕\n- Uber 于2026年11月10日向受影响个人发送了数据泄露通知函。 〔1 · Summary〕\n- 相关报道于2026年11月17日发布，披露了此次影响近15万名司机的数据泄露事件。 〔1 · Summary〕\n\n### 影响范围\n\n- Uber 向近15万名司机发出通知，称攻击者攻破 AI 基础设施提供商 Fireworks 后窃取了他们的数据。 〔1 · Summary〕\n- Uber 在向缅因州总检察长办公室提交的文件中披露，此次泄露共暴露149,346名司机的信息，包括姓名、驾照号码、出生日期和地址。 〔1 · Summary〕\n- Fireworks 的泄露还波及 AI 编程平台 Cursor 和数字工作空间平台 Notion，两家公司均报告攻击者窃取了少量客户的数据，Cursor 还称用户设备被植入后门恶意软件。 〔1 · Summary〕\n\n### 归因与依据\n\n- Uber 未直接点名被攻破的服务提供商，但 TechCrunch 首先报道称，此次 Uber 数据泄露源于 AI 训练提供商 Fireworks 在10月24日发生的一起安全事件，该事件是在一家第三方云提供商被攻破后发生的。 〔1 · Summary〕\n- Fireworks 将此次攻击归因于一个以经济动机为主的网络犯罪威胁组织，该组织与一系列大语言模型劫持（LLMjacking）攻击有关。 〔1 · Summary〕\n\n### 响应与修复\n\n- Uber 在接到泄露通知后立即切断了与该服务提供商的数据连接，以阻止对其数据的进一步恶意访问，并启动了调查。 〔1 · Summary〕\n\n### 证据局限\n\n- Uber 未在通知函中说明受影响司机的总数，该数字来自其向缅因州总检察长办公室提交的文件；此外，Uber 发言人未就此次泄露的更多信息立即回应 BleepingComputer 的置评请求。 〔1 · Summary〕\n\n### 研判来源\n\n1. BleepingComputer · Uber notifies drivers of data breach affecting nearly 150,000 people\n   https://www.bleepingcomputer.com/news/security/uber-notifies-drivers-of-data-breach-affecting-nearly-150-000-people",
-      "lang": "zh",
-      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
-      "report_types": [
-        "threat-report"
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:bleepingcomputer",
-        "archive-analysis",
-        "daily-analysis",
-        "data-breach",
-        "priority-medium",
-        "rss-sec-stix",
-        "t:credential-theft"
-      ],
-      "object_refs": [
-        "identity--ff7db49d-3869-5117-985e-f616dabbe30a"
-      ],
-      "external_references": [
-        {
-          "source_name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/uber-notifies-drivers-of-data-breach-affecting-nearly-150-000-people"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.002Z"
     },
     {
       "type": "report",
@@ -22565,6 +21611,39 @@
     },
     {
       "type": "report",
+      "id": "report--dcf42503-7d38-5c41-a522-88687228335b",
+      "name": "CISA警告攻击者使用AI工具针对联邦机构网络",
+      "published": "2026-12-01T16:50:41.000Z",
+      "description": "CISA警告攻击者正在使用AI工具（称为代理式攻击框架AOF，如ARTEX、Cairn、PentAGI、HexStrike和Cyber Strike AI）针对联邦机构网络。截至2026年11月，CISA已观察并响应了美国联邦文职行政分支机构、州地方政府和关键基础设施组织中多起涉及AOF的事件。CISA指出AOF不改变攻击者的TTP或针对的漏洞，但使攻击者能以更高速度和规模运作。\n\n影响\nCISA已响应多起涉及AI驱动攻击框架的事件，影响联邦文职机构、州地方政府和关键基础设施组织，攻击速度和规模显著提升。\n\n防御建议\n- 优先保护互联网暴露设备并修补已知漏洞\n- 部署针对AI驱动自动化攻击的检测规则，关注异常高速扫描和利用行为\n- 参考CISA建议加强联邦机构网络防御措施\n\n### 时间线\n\n- 2026年12月1日（周一），CISA发布警告，称攻击者正利用AI工具针对联邦机构网络。 〔1 · Summary〕\n- 截至2026年11月，CISA已观测并响应了美国境内多起涉及AOF的事件，涉及联邦文职行政部门机构、州及地方部落领地政府以及关键基础设施组织。 〔1 · Summary〕\n- FBI在11月的一份FLASH公告中警告，威胁行为者一直在全球攻击中使用ARTEX这一AI驱动的渗透测试框架。 〔1 · Summary〕\n\n### 影响范围\n\n- CISA将ARTEX、Cairn、PentAGI、HexStrike和Cyber Strike AI等称为代理式攻击框架（AOF），即由大语言模型驱动、用于自动化网络攻击的进攻性工具。 〔1 · Summary〕\n- CISA指出，AOF并不改变威胁行为者使用的战术技术与程序，也不改变其针对的漏洞，而是让攻击者以更快速度和更大规模行动，扩大目标组织数量和攻击路径种类。 〔1 · Summary〕\n- FBI称ARTEX大幅缩短串联攻击技术所需时间，部分入侵从初始定位到获得特权访问不足三小时，并使技术能力有限的行为者能同时开展复杂的多目标行动。 〔1 · Summary〕\n- 报道称，CIA、ODNI和国家地理空间情报局的入侵事件也与威胁行为者使用ARTEX框架有关；这些属于报道所述疑似或已披露的受害机构，原文未给出具体证据细节。 〔1 · Summary〕\n- 欧盟委员会披露其EU Academy在线学习平台遭攻击者使用ARTEX AI辅助工具入侵。 〔1 · Summary〕\n\n### 归因与依据\n\n- CISA的警告与加拿大网络安全中心、英国NCSC、谷歌威胁情报小组和微软此前关于AI赋能网络攻击激增的公告和报告相呼应。 〔1 · Summary〕\n\n### 响应与修复\n\n- CISA建议联邦机构立即采取措施防御此类攻击，首先保护暴露在互联网上的设备，优先修补最高风险漏洞，无补丁时则移除相关系统。 〔1 · Summary〕\n- CISA还要求安全团队改用现代认证方式和抗钓鱼多因素认证，对所有账户、角色和进程实施最小权限原则，并进行网络分段以限制攻击者入侵后的横向移动。 〔1 · Summary〕\n\n### 证据局限\n\n- 原文未提供可验证的日志或主机检测线索，也未说明各起事件的具体修复状态和仍未知事项；关于CIA、ODNI等机构入侵与ARTEX关联的说法缺乏原文给出的技术证据。 〔1 · Summary〕\n\n### 研判来源\n\n1. BleepingComputer · CISA warns of hackers using AI tools to target federal agencies\n   https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies",
+      "lang": "zh",
+      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
+      "report_types": [
+        "threat-report"
+      ],
+      "labels": [
+        "c:threat-intel",
+        "source:bleepingcomputer",
+        "archive-analysis",
+        "daily-analysis",
+        "priority-high",
+        "rss-sec-stix",
+        "threat-activity"
+      ],
+      "object_refs": [
+        "identity--ff7db49d-3869-5117-985e-f616dabbe30a"
+      ],
+      "external_references": [
+        {
+          "source_name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-01T16:50:41.000Z",
+      "modified": "2026-12-01T16:50:41.000Z"
+    },
+    {
+      "type": "report",
       "id": "report--dd088271-6cb5-50bc-ae6b-b8bce76dfe22",
       "name": "Boston Scientific数据泄露：语音钓鱼致云环境失陷，约11.7万人受影响",
       "published": "2026-11-28T16:47:58.000Z",
@@ -22597,56 +21676,6 @@
       "spec_version": "2.1",
       "created": "2026-11-28T16:47:58.000Z",
       "modified": "2026-11-28T16:47:58.000Z"
-    },
-    {
-      "type": "report",
-      "id": "report--df404109-7e0a-51c4-b5b4-cdeb39da56da",
-      "name": "CVE-2026-90436 遭活跃利用，影响 Atlassian Confluence 和 N-able N-central",
-      "published": "2026-11-17T16:48:10.000Z",
-      "description": "Apache Axis 1.x 中的 CVE-2026-90436 允许未认证远程代码执行。Rapid7 于 11 月 13 日在客户环境中检测到针对 Atlassian Confluence Data Center 的利用，N-able 也报告了 N-central 的野外利用。两个产品均需非默认配置才受影响。\n\n影响\n该漏洞为未认证远程代码执行，CVSS 9.8，且已在实际环境中被利用，可能导致系统完全失陷。\n\n防御建议\n- 立即检查 Confluence Data Center 和 N-central 是否使用受影响 Axis 库并应用补丁\n- 监控异常 SOAP 请求和可疑进程创建\n- 限制对受影响服务的网络访问\n\n### 时间线\n\n- 2026年11月6日，Apache软件基金会披露了CVE-2026-90436，这是Axis 1.x中的一个严重不安全反射漏洞（CWE-470），可导致未认证远程代码执行。 〔1 · Overview〕\n- 2026年11月12日，一个利用CVE-2026-90436并针对N-central的概念验证利用被公开，属于针对N-central的一系列公开零日披露的一部分。 〔1 · Overview〕\n- 2026年11月13日，Rapid7 MDR在客户环境中检测到针对Atlassian Confluence Data Center的CVE-2026-90436利用；同日N-able报告N-central遭在野利用，该漏洞与CVE-2026-90436高度相关。 〔1 · Overview〕\n- 2026年11月16日，Rapid7发布本报告；同日N-able的推广通知称托管环境升级已完成，本地部署的正式可用性正在最终确定。 〔1 · N-able N-central〕\n\n### 影响范围\n\n- Atlassian Confluence Data Center在启用“Remote API (XML-RPC & SOAP)”时，1.x至9.x版本受影响；9.2.28为修复版本，10.x及以后移除了该功能不受影响，Atlassian Cloud不受影响。 〔1 · Atlassian Confluence Data Center〕\n- N-able N-central的本地部署管理员需确认“Legacy API”已禁用，即使在2026.4 HF2上也是如此；N-able称该功能默认关闭。 〔1 · N-able N-central〕\n- 两个产品均需非默认配置才会受影响，因此暴露面取决于相关API是否被启用。 〔1 · Overview〕\n\n### 归因与依据\n\n- CISA为CVE-2026-90436评定的CVSS分数为9.8严重级，漏洞类型为CWE-470不安全反射。 〔1 · Overview〕\n- N-able于11月13日报告的N-central在野利用与CVE-2026-90436“高度相关”，但原文未给出确认为同一漏洞的进一步技术证据。 〔1 · Overview〕\n\n### 检测线索\n\n- 以下IP地址与针对Atlassian Confluence Data Center的CVE-2026-90436已观测利用相关：192.238.253[.]176、163.182.68[.]109、104.13.106[.]166。 〔1 · IOCs〕\n- N-able 11月13日事件更新将157.20.241[.]16和139.99.69[.]109列为未禁用Legacy API的N-central客户的IOC。 〔1 · IOCs〕\n- 报告强调日志中出现这些IOC应触发调查，但未出现这些地址并不能确认环境未受影响。 〔1 · IOCs〕\n\n### 响应与修复\n\n- Axis 1.x至1.4受影响但已停止维护，Apache不计划发布修复版本，建议迁移至其他SOAP引擎（如Axis 2）或使用已打补丁的Axis 1.x构建。 〔1 · Mitigation guidance〕\n- Confluence受影响用户应升级至9.2.28或当前不受影响的10.x版本；若需延迟打补丁，管理员可在“General Configuration”和“Further Configuration”中清除“Remote API (XML-RPC & SOAP)”设置，更改无需重启即可生效，但使用该API的集成可能停止工作。 〔1 · Atlassian Confluence Data Center〕\n- N-able称2026.4 HF3将永久移除Legacy API访问；托管环境已获临时防护，两种托管模式的客户仍须遵循厂商的Agent和Probe升级指引，N-able还作为预防措施临时禁用了Intune集成。 〔1 · N-able N-central〕\n- Rapid7建议在正常补丁周期之外以紧急方式修复暴露系统，优先处理启用了相关API的互联网可访问实例，并检查内部部署。 〔1 · Mitigation guidance〕\n\n### 证据局限\n\n- 原文仅称N-central在野利用与CVE-2026-90436“高度相关”，未提供确认同一漏洞的技术细节；N-central相关IOC来自厂商事件更新，其具体利用链未在文中说明。 〔1 · Overview〕\n- 原文提及厂商更新还列出了用于失陷评估的相关URL，但正文未给出这些URL的具体内容。 〔1 · IOCs〕\n\n### 研判来源\n\n1. Rapid7 Cybersecurity Blog · Rapid7 Detected Exploitation of CVE-2026-90436 against Atlassian Confluence Data Center, N-able N-central also Exploited\n   https://www.rapid7.com/blog/post/etr-rapid7-detected-exploitation-of-cve-2026-90436-against-atlassian-confluence-data-center-n-able-n-central-also-exploited",
-      "lang": "zh",
-      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
-      "report_types": [
-        "threat-report"
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:rapid7",
-        "archive-analysis",
-        "daily-analysis",
-        "priority-critical",
-        "rss-sec-stix",
-        "vulnerability",
-        "t:vulnerability"
-      ],
-      "object_refs": [
-        "identity--b3973642-b68e-5642-be78-ac7127235432",
-        "indicator--105b5db5-94b4-5315-9a8e-1716c71e8ac5",
-        "indicator--b8143859-a1bc-5ef2-869a-c9ce61005ec9",
-        "indicator--cc646f0b-4617-56ae-8880-92e662a42489",
-        "indicator--cf15caa4-f0cd-5767-886e-57677cb0fd18",
-        "indicator--fe1c94e7-70b8-571f-9b4b-3a37b11ae858",
-        "ipv4-addr--3fa352fd-042b-5b40-bea4-f4ba72855208",
-        "ipv4-addr--46478109-c2e5-54af-b867-b3135d9487c3",
-        "ipv4-addr--4dbbd6c6-739d-5d07-b7f5-186609b96360",
-        "ipv4-addr--981501ea-3f15-57ff-adbe-3b9e7476f5cc",
-        "ipv4-addr--ee2fed45-34a0-5a19-9867-ebac5e3c80cc",
-        "relationship--02feafd0-892d-55fd-853a-f502cdcb09cd",
-        "relationship--5f844212-a916-54d4-9b72-c75f1c25dab3",
-        "relationship--73118072-2060-52e5-a8cb-938ce6e678da",
-        "relationship--add123df-c735-5187-aa14-ac078833cb56",
-        "relationship--f89ebf79-50f5-510e-8074-a4a617504d51",
-        "vulnerability--0cd12da8-e7e5-5461-ac20-2fce6a76b993"
-      ],
-      "external_references": [
-        {
-          "source_name": "Rapid7 Cybersecurity Blog",
-          "url": "https://www.rapid7.com/blog/post/etr-rapid7-detected-exploitation-of-cve-2026-90436-against-atlassian-confluence-data-center-n-able-n-central-also-exploited"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.002Z"
     },
     {
       "type": "report",
@@ -22863,6 +21892,41 @@
       "spec_version": "2.1",
       "created": "2026-11-21T16:48:06.000Z",
       "modified": "2026-11-21T16:48:06.002Z"
+    },
+    {
+      "type": "report",
+      "id": "report--f2ee2db3-e5f3-5ff7-928f-aa86c5a1bbbe",
+      "name": "Hugging Face与GitHub上5000+虚假游戏作弊诱饵传播恶意软件",
+      "published": "2026-12-01T16:50:41.000Z",
+      "description": "JFrog发现3501个Hugging Face Spaces关联1559个GitHub仓库，均推广所谓的游戏作弊、机器人等工具。攻击链在用户运行下载的安装程序或将提供的安装命令粘贴到Windows时启动，已恢复的载荷为窃取浏览器密码、cookie和游戏会话的Windows程序。相关账户之间互刷约34万GitHub星标（每仓库约200个）以显得可信。该网络已报告给两个平台。\n\n影响\n攻击者利用可信平台大规模传播恶意软件，通过互刷GitHub星标提升可信度，已发现窃取浏览器密码、cookie和游戏会话的Windows载荷。\n\n防御建议\n- 阻止或监控来自Hugging Face Spaces和GitHub仓库的已知恶意安装程序和命令\n- 教育用户不要从非官方来源下载游戏作弊工具\n- 检查终端是否存在浏览器凭据和会话窃取行为\n\n### 时间线\n\n- 2026年12月1日，JFrog公开披露其发现3501个Hugging Face Spaces与1559个GitHub仓库相关联，均用于推广所谓游戏作弊、机器人等工具。 〔1〕\n- 最新一波诱饵页面在周日晚间至周一上午上线，约11小时内平均每半分钟新增一个仓库；现存最早痕迹是上周出现在某个Hugging Face页面上的仓库。 〔1〕\n- GitHub此前已下架上一波约500个仓库及其关联账号，该批仓库于上周晚些时候上线。 〔1〕\n- 恶意软件读取的以太坊智能合约已被更改14次；周五的一笔交易将存储域名从voltolse[.]com替换为tefhvibe[.]com，后者是研究人员截至昨日查询返回的地址。 〔1〕\n\n### 影响范围\n\n- 攻击者用数千个虚假游戏作弊页面将用户引向恶意软件，目前唯一回收的载荷是一个Windows程序，用于窃取浏览器密码、Cookie和游戏会话。 〔1〕\n- 1559个仓库分布在1557个2026年11月中旬注册的GitHub账号上；Hugging Face侧由175个较老账号承载这些Spaces，多数创建于2025年，每账号约20个，部分账号疑似被劫持。 〔1〕\n- 同一批账号上还有201个模型仓库，部分包含相同诱饵页面，部分为空；目前未确认受害者数量，披露数字统计的是诱饵页面和仓库而非受感染机器。 〔1〕\n- 窃密程序被设计为收集浏览器密码、Cookie、历史记录、自动填充数据和扩展存储，以及Roblox与Steam会话数据、剪贴板文本和截图。 〔1〕\n\n### 归因与依据\n\n- 研究人员分析的攻击链中，窃取行为仅在访客运行下载的安装程序或将提供的安装命令粘贴进Windows时才开始；该手法被称为ClickFix，即诱导用户手动执行恶意代码。 〔1〕\n- 为让仅存在数日的仓库显得可信，背后账号相互刷了约34万GitHub星标，平均每仓库约200个。 〔1〕\n- 研究人员追踪的一个诱饵是名为Peroxide Script GUI的所谓Roblox工具，其Space指向一个GitHub仓库，下载文件再将访客引向伪装成已验证Windows下载的外部发布页。 〔1〕\n- 安装程序为Go程序，会解码隐藏的原生Windows可执行文件并在内存中运行；该可执行文件是研究人员尚未匹配到任何已知家族的信息窃取程序。 〔1〕\n- 窃密程序不硬编码控制服务器，而是通过合法公共网关从以太坊区块链上的智能合约读取当前服务器地址，合约所有者可更改地址从而在不修改载荷二进制的情况下迁移基础设施，该手法称为EtherHiding，自2023年起被使用。 〔1〕\n\n### 检测线索\n\n- JFrog报告提供了完整指标清单，列出其识别的每个Space、仓库和模型；关键指标包括与窃密程序通信的域名buggergame[.]onl、伪装发布页rateclue[.]com以及用于投递和画像的simpol[.]info。 〔1〕\n- 报告还给出三个SHA-256哈希，分别对应安装程序、窃密程序本体和首个PowerShell脚本，可用于主机侧比对。 〔1〕\n\n### 响应与修复\n\n- 该网络已报告给两个平台，平台正在调查；GitHub已下架上一波约500个仓库及其账号。 〔1〕\n- 研究人员建议不要将下载页面的安装命令粘贴进Win+R、PowerShell或终端；已运行安装程序或命令者应断网、寻求事件响应帮助，并在干净设备上撤销会话、更改密码和令牌，同时保留下载文件和日志供调查。 〔1〕\n\n### 证据局限\n\n- 研究人员未观察到真实受害者机器上的实际行为：未从命令路径回收第二阶段载荷，也未联系攻击者服务器。 〔1〕\n- 虚假发布页展示的信任信号不能证明安全：文件校验和与下载匹配仅说明文件即所宣传之物，Clean (0/72)杀毒徽章背后并无扫描报告。 〔1〕\n- 当前网络的运营者身份不明；智能合约不存储窃取数据，读取合约也不留公开记录，因此区块链无法揭示受害者信息。 〔1〕\n\n### 研判来源\n\n1. The Hacker News · Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures\n   https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+      "lang": "zh",
+      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
+      "report_types": [
+        "threat-report"
+      ],
+      "labels": [
+        "c:threat-intel",
+        "source:the-hacker-news",
+        "archive-analysis",
+        "daily-analysis",
+        "priority-high",
+        "rss-sec-stix",
+        "supply-chain",
+        "t:malware",
+        "t:supply-chain"
+      ],
+      "object_refs": [
+        "identity--434d01fd-3775-5527-9fca-ff22a37b90ea"
+      ],
+      "external_references": [
+        {
+          "source_name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-01T16:50:41.000Z",
+      "modified": "2026-12-01T16:50:41.000Z"
     },
     {
       "type": "report",
@@ -23549,21 +22613,6 @@
     },
     {
       "type": "vulnerability",
-      "id": "vulnerability--02c26070-44b8-55d2-8d3c-f5291b425231",
-      "name": "CVE-2026-129276",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-129276",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-129276"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "vulnerability",
       "id": "vulnerability--0357c6c3-c6fa-5518-82f4-b90372b47996",
       "name": "CVE-2026-133968",
       "external_references": [
@@ -23616,21 +22665,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-90436",
           "url": "https://www.cve.org/CVERecord?id=CVE-2026-90436"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "vulnerability",
-      "id": "vulnerability--0d43304b-4dd2-5676-865f-7ba3d6af35be",
-      "name": "CVE-2026-129278",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-129278",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-129278"
         }
       ],
       "spec_version": "2.1",
@@ -23726,21 +22760,6 @@
       "spec_version": "2.1",
       "created": "2026-11-30T16:48:15.000Z",
       "modified": "2026-11-30T16:48:15.000Z"
-    },
-    {
-      "type": "vulnerability",
-      "id": "vulnerability--17ddfa0c-193f-5814-811c-05136319a614",
-      "name": "CVE-2026-129280",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-129280",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-129280"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
     },
     {
       "type": "vulnerability",
@@ -23864,21 +22883,6 @@
     },
     {
       "type": "vulnerability",
-      "id": "vulnerability--3557e78d-014b-572b-9061-b405f8441b26",
-      "name": "CVE-2026-129283",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-129283",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-129283"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "vulnerability",
       "id": "vulnerability--3872a3a6-a6bd-52c2-aff5-151c9280ef7e",
       "name": "CVE-2026-131914",
       "external_references": [
@@ -23891,6 +22895,21 @@
       "spec_version": "2.1",
       "created": "2026-11-23T16:48:28.000Z",
       "modified": "2026-11-23T16:48:28.000Z"
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--3bcfafdb-deea-50f6-8704-8efea32526f5",
+      "name": "CVE-2026-98232",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-98232",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-98232"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-01T16:50:41.000Z",
+      "modified": "2026-12-01T16:50:41.000Z"
     },
     {
       "type": "vulnerability",
@@ -23939,21 +22958,6 @@
     },
     {
       "type": "vulnerability",
-      "id": "vulnerability--42cee437-18a9-550a-8ea0-bfc9e063a3da",
-      "name": "CVE-2026-129279",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-129279",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-129279"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "vulnerability",
       "id": "vulnerability--431a7b5d-6dcd-561b-8f2d-fe59563db2cd",
       "name": "CVE-2026-111497",
       "external_references": [
@@ -23976,36 +22980,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-129481",
           "url": "https://www.cve.org/CVERecord?id=CVE-2026-129481"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "vulnerability",
-      "id": "vulnerability--48b92b10-53ab-50f7-a934-4d14097ddaa6",
-      "name": "CVE-2026-129277",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-129277",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-129277"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "vulnerability",
-      "id": "vulnerability--4975ef78-2152-56b2-8eb9-736c344da53a",
-      "name": "CVE-2026-129285",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-129285",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-129285"
         }
       ],
       "spec_version": "2.1",
@@ -24074,18 +23048,18 @@
     },
     {
       "type": "vulnerability",
-      "id": "vulnerability--500ee1c6-c093-563e-a684-fae759420e3c",
-      "name": "CVE-2026-129275",
+      "id": "vulnerability--50dbfd09-c778-5348-9655-46b3081fa16f",
+      "name": "CVE-2026-127297",
       "external_references": [
         {
           "source_name": "cve",
-          "external_id": "CVE-2026-129275",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-129275"
+          "external_id": "CVE-2026-127297",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-127297"
         }
       ],
       "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
+      "created": "2026-12-01T16:50:41.000Z",
+      "modified": "2026-12-01T16:50:41.000Z"
     },
     {
       "type": "vulnerability",
@@ -24104,21 +23078,6 @@
     },
     {
       "type": "vulnerability",
-      "id": "vulnerability--542c3335-f43f-52a3-896b-0b8f6cd0d7f7",
-      "name": "CVE-2026-129281",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-129281",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-129281"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "vulnerability",
       "id": "vulnerability--569bfcd0-73b1-5780-a64a-78de9a6f7eb6",
       "name": "CVE-2026-20079",
       "external_references": [
@@ -24131,6 +23090,21 @@
       "spec_version": "2.1",
       "created": "2026-11-21T16:48:06.000Z",
       "modified": "2026-11-21T16:48:06.000Z"
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--572f6caa-c74d-5dcb-9601-bfe384c6d9ec",
+      "name": "CVE-2026-125812",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-125812",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-125812"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-01T16:50:41.000Z",
+      "modified": "2026-12-01T16:50:41.000Z"
     },
     {
       "type": "vulnerability",
@@ -24161,21 +23135,6 @@
       "spec_version": "2.1",
       "created": "2026-11-26T16:48:06.000Z",
       "modified": "2026-11-26T16:48:06.000Z"
-    },
-    {
-      "type": "vulnerability",
-      "id": "vulnerability--5cbb3419-7583-52ce-9e1a-1208c2d39fbf",
-      "name": "CVE-2026-129287",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-129287",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-129287"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
     },
     {
       "type": "vulnerability",
@@ -24344,6 +23303,21 @@
     },
     {
       "type": "vulnerability",
+      "id": "vulnerability--6bdea633-c0a5-56e9-ac8e-f7a4368d5cbe",
+      "name": "CVE-2026-123214",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-123214",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-123214"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-01T16:50:41.000Z",
+      "modified": "2026-12-01T16:50:41.000Z"
+    },
+    {
+      "type": "vulnerability",
       "id": "vulnerability--6c088115-5a29-53aa-81b4-f35eaae8df24",
       "name": "CVE-2026-82384",
       "external_references": [
@@ -24404,21 +23378,6 @@
     },
     {
       "type": "vulnerability",
-      "id": "vulnerability--740c61b1-9a9d-515e-8e7c-5350c53bde48",
-      "name": "CVE-2026-110385",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-110385",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-110385"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "vulnerability",
       "id": "vulnerability--75746b35-a8d9-54a0-a70e-6a35a0dc66d4",
       "name": "CVE-2026-9082",
       "external_references": [
@@ -24426,21 +23385,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-9082",
           "url": "https://www.cve.org/CVERecord?id=CVE-2026-9082"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "vulnerability",
-      "id": "vulnerability--7655c40a-d739-5420-a821-a837813c9b7d",
-      "name": "CVE-2026-113627",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-113627",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-113627"
         }
       ],
       "spec_version": "2.1",
@@ -24491,21 +23435,6 @@
       "spec_version": "2.1",
       "created": "2026-11-25T16:48:20.000Z",
       "modified": "2026-11-25T16:48:20.000Z"
-    },
-    {
-      "type": "vulnerability",
-      "id": "vulnerability--7bebc28f-4812-50a1-8b2d-85cf4ef703c3",
-      "name": "CVE-2026-129286",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-129286",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-129286"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
     },
     {
       "type": "vulnerability",
@@ -24704,6 +23633,21 @@
     },
     {
       "type": "vulnerability",
+      "id": "vulnerability--92f47273-1b39-5e21-87c6-a01387cd25bc",
+      "name": "CVE-2023-23752",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2023-23752",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2023-23752"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-01T16:50:41.000Z",
+      "modified": "2026-12-01T16:50:41.000Z"
+    },
+    {
+      "type": "vulnerability",
       "id": "vulnerability--95b74e0f-8c76-55d6-b0d4-486a7f72f74f",
       "name": "CVE-2026-113425",
       "external_references": [
@@ -24746,21 +23690,6 @@
       "spec_version": "2.1",
       "created": "2026-11-25T16:48:20.000Z",
       "modified": "2026-11-25T16:48:20.000Z"
-    },
-    {
-      "type": "vulnerability",
-      "id": "vulnerability--9ba80008-ec59-5bbd-a6d2-ca6ee1c46051",
-      "name": "CVE-2026-97727",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-97727",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-97727"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
     },
     {
       "type": "vulnerability",
@@ -24959,21 +23888,6 @@
     },
     {
       "type": "vulnerability",
-      "id": "vulnerability--b1305832-ae48-5c75-b13b-b7168dcd1b1f",
-      "name": "CVE-2026-129282",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-129282",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-129282"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "vulnerability",
       "id": "vulnerability--b1e4b25b-8b8f-54a1-8669-446e8f62cb2d",
       "name": "CVE-2026-114205",
       "external_references": [
@@ -25094,21 +24008,6 @@
     },
     {
       "type": "vulnerability",
-      "id": "vulnerability--c4b0c949-1e82-5fca-bd8a-ca47bbd6ad9d",
-      "name": "CVE-2026-129272",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-129272",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-129272"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "vulnerability",
       "id": "vulnerability--c7684c8b-db7f-5b53-8530-d566c1ca17f6",
       "name": "CVE-2024-36401",
       "external_references": [
@@ -25121,21 +24020,6 @@
       "spec_version": "2.1",
       "created": "2026-11-28T16:47:58.000Z",
       "modified": "2026-11-28T16:47:58.000Z"
-    },
-    {
-      "type": "vulnerability",
-      "id": "vulnerability--c8261d42-efbb-56c6-bbeb-965c6d02fec3",
-      "name": "CVE-2026-129274",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-129274",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-129274"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
     },
     {
       "type": "vulnerability",
@@ -25184,21 +24068,6 @@
     },
     {
       "type": "vulnerability",
-      "id": "vulnerability--cb7f2205-73ec-576c-ba2b-a8aa4a1343a0",
-      "name": "CVE-2026-129273",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-129273",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-129273"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "vulnerability",
       "id": "vulnerability--ceab423d-9287-509d-ad32-da03702120e2",
       "name": "CVE-2026-76466",
       "external_references": [
@@ -25226,21 +24095,6 @@
       "spec_version": "2.1",
       "created": "2026-11-25T16:48:20.000Z",
       "modified": "2026-11-25T16:48:20.000Z"
-    },
-    {
-      "type": "vulnerability",
-      "id": "vulnerability--d1a75d48-19b0-5b10-9afe-e583ce8b4c48",
-      "name": "CVE-2026-113631",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-113631",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-113631"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
     },
     {
       "type": "vulnerability",
@@ -25331,21 +24185,6 @@
       "spec_version": "2.1",
       "created": "2026-11-25T16:48:20.000Z",
       "modified": "2026-11-25T16:48:20.000Z"
-    },
-    {
-      "type": "vulnerability",
-      "id": "vulnerability--d9f507e0-78df-501c-9506-30e50115c86c",
-      "name": "CVE-2026-113630",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-113630",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-113630"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
     },
     {
       "type": "vulnerability",
@@ -25641,21 +24480,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-126714",
           "url": "https://www.cve.org/CVERecord?id=CVE-2026-126714"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "vulnerability",
-      "id": "vulnerability--f904a39a-f3bc-5331-9a2c-7e612a5f544e",
-      "name": "CVE-2026-129284",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-129284",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-129284"
         }
       ],
       "spec_version": "2.1",
