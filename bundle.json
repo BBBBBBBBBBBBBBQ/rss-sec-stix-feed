@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--3b2c778b-f8b1-5fd9-a913-36ca3402fbcc",
+  "id": "bundle--7240d42a-a199-56c6-accf-9fd25b462b19",
   "objects": [
     {
       "type": "attack-pattern",
@@ -34,21 +34,6 @@
     },
     {
       "type": "attack-pattern",
-      "id": "attack-pattern--0d8a3fee-aab6-57e0-adae-ed32f016fe94",
-      "name": "Email Collection: Remote Email Collection",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1114.002",
-          "url": "https://attack.mitre.org/techniques/T1114/002/"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "attack-pattern",
       "id": "attack-pattern--0e3468b8-dc0e-508c-8214-b1da569c42f8",
       "name": "Windows Management Instrumentation",
       "external_references": [
@@ -64,6 +49,21 @@
     },
     {
       "type": "attack-pattern",
+      "id": "attack-pattern--1775f06c-e409-52ac-9c85-45075925f9e0",
+      "name": "Legacy platform credential recovery",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1078",
+          "url": "https://attack.mitre.org/techniques/T1078/"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-02T16:52:17.000Z",
+      "modified": "2026-12-02T16:52:17.000Z"
+    },
+    {
+      "type": "attack-pattern",
       "id": "attack-pattern--1a78a488-b734-58f7-b029-308e143faa2e",
       "name": "Virtualization/Sandbox Evasion",
       "external_references": [
@@ -76,6 +76,21 @@
       "spec_version": "2.1",
       "created": "2026-11-21T16:48:06.000Z",
       "modified": "2026-11-21T16:48:06.000Z"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--287ded41-065d-5f8f-b8f9-5201833add60",
+      "name": "Database privilege assessment",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1069",
+          "url": "https://attack.mitre.org/techniques/T1069/"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-02T16:52:17.000Z",
+      "modified": "2026-12-02T16:52:17.000Z"
     },
     {
       "type": "attack-pattern",
@@ -275,7 +290,7 @@
     {
       "type": "attack-pattern",
       "id": "attack-pattern--5c1deea5-94da-515c-ab31-07f7348c993f",
-      "name": "Credentials In Files",
+      "name": "Legacy platform credential recovery",
       "external_references": [
         {
           "source_name": "mitre-attack",
@@ -285,7 +300,7 @@
       ],
       "spec_version": "2.1",
       "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.001Z"
+      "modified": "2026-12-02T16:52:17.000Z"
     },
     {
       "type": "attack-pattern",
@@ -331,21 +346,6 @@
       "spec_version": "2.1",
       "created": "2026-11-21T16:48:06.000Z",
       "modified": "2026-11-23T16:48:28.000Z"
-    },
-    {
-      "type": "attack-pattern",
-      "id": "attack-pattern--65293481-b1c6-5421-ac91-85dd893f99a5",
-      "name": "Data from Cloud Storage",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1530",
-          "url": "https://attack.mitre.org/techniques/T1530/"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
     },
     {
       "type": "attack-pattern",
@@ -410,7 +410,7 @@
     {
       "type": "attack-pattern",
       "id": "attack-pattern--6f03e11f-0a4d-5938-abb7-5031a5a279cf",
-      "name": "Command and Scripting Interpreter",
+      "name": "Command execution via database",
       "external_references": [
         {
           "source_name": "mitre-attack",
@@ -420,7 +420,7 @@
       ],
       "spec_version": "2.1",
       "created": "2026-11-23T16:48:28.000Z",
-      "modified": "2026-11-23T16:48:28.000Z"
+      "modified": "2026-12-02T16:52:17.000Z"
     },
     {
       "type": "attack-pattern",
@@ -499,21 +499,6 @@
     },
     {
       "type": "attack-pattern",
-      "id": "attack-pattern--8d8ce1ff-70fb-5ca5-8e15-7ec71477190e",
-      "name": "Exfiltration to Cloud Storage",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1567.002",
-          "url": "https://attack.mitre.org/techniques/T1567/002/"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "attack-pattern",
       "id": "attack-pattern--8e5098a8-6e57-5678-9512-577498aafb0e",
       "name": "Hijack Execution Flow",
       "external_references": [
@@ -529,18 +514,18 @@
     },
     {
       "type": "attack-pattern",
-      "id": "attack-pattern--8eaaa415-7447-57f5-9805-d732bde88ec9",
-      "name": "Account Manipulation: Device Registration",
+      "id": "attack-pattern--90a3f7f1-d15e-5756-80cb-0f3b84be23b7",
+      "name": "Database privilege assessment",
       "external_references": [
         {
           "source_name": "mitre-attack",
-          "external_id": "T1098.005",
-          "url": "https://attack.mitre.org/techniques/T1098/005/"
+          "external_id": "T1190",
+          "url": "https://attack.mitre.org/techniques/T1190/"
         }
       ],
       "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
+      "created": "2026-12-02T16:52:17.000Z",
+      "modified": "2026-12-02T16:52:17.000Z"
     },
     {
       "type": "attack-pattern",
@@ -574,21 +559,6 @@
     },
     {
       "type": "attack-pattern",
-      "id": "attack-pattern--97d7c015-72d8-5342-afa7-687865021804",
-      "name": "Multi-Factor Authentication Request Generation",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1621",
-          "url": "https://attack.mitre.org/techniques/T1621/"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "attack-pattern",
       "id": "attack-pattern--9baa30cd-e4b6-5296-8d1a-b6ed46f01bbf",
       "name": "HTML Smuggling",
       "external_references": [
@@ -601,6 +571,21 @@
       "spec_version": "2.1",
       "created": "2026-11-21T16:48:06.000Z",
       "modified": "2026-11-21T16:48:06.000Z"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--9e920a62-95f1-5349-8c49-3403b8c4f562",
+      "name": "Command execution via database",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1059.004",
+          "url": "https://attack.mitre.org/techniques/T1059/004/"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-02T16:52:17.000Z",
+      "modified": "2026-12-02T16:52:17.000Z"
     },
     {
       "type": "attack-pattern",
@@ -631,6 +616,21 @@
       "spec_version": "2.1",
       "created": "2026-11-25T16:48:20.000Z",
       "modified": "2026-11-25T16:48:20.000Z"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--ac16fadd-c0cd-5cca-a81d-e877cd43c4e9",
+      "name": "SSRF-based internal enumeration",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1046",
+          "url": "https://attack.mitre.org/techniques/T1046/"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-02T16:52:17.000Z",
+      "modified": "2026-12-02T16:52:17.000Z"
     },
     {
       "type": "attack-pattern",
@@ -676,21 +676,6 @@
       "spec_version": "2.1",
       "created": "2026-11-25T16:48:20.000Z",
       "modified": "2026-11-25T16:48:20.000Z"
-    },
-    {
-      "type": "attack-pattern",
-      "id": "attack-pattern--c7a1ef6e-0cb5-51b1-978b-92a8fb4db3c4",
-      "name": "Valid Accounts: Cloud Accounts",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1078.004",
-          "url": "https://attack.mitre.org/techniques/T1078/004/"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
     },
     {
       "type": "attack-pattern",
@@ -769,21 +754,6 @@
     },
     {
       "type": "attack-pattern",
-      "id": "attack-pattern--da9ba300-9f0f-5f3e-ab0f-8ac8dcbde839",
-      "name": "Automated Collection",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1119",
-          "url": "https://attack.mitre.org/techniques/T1119/"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "attack-pattern",
       "id": "attack-pattern--dbcc14aa-4b59-5ce5-a9bd-edcc077965cf",
       "name": "Execution through Module Load",
       "external_references": [
@@ -821,36 +791,6 @@
           "source_name": "mitre-attack",
           "external_id": "T1140",
           "url": "https://attack.mitre.org/techniques/T1140/"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "attack-pattern",
-      "id": "attack-pattern--e9f04cf4-557e-5696-942f-16d4565340d8",
-      "name": "Impair Defenses: Disable or Modify Cloud Logs / Alerts",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1562.008",
-          "url": "https://attack.mitre.org/techniques/T1562/008/"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "attack-pattern",
-      "id": "attack-pattern--ecd45603-f9ac-55c4-951f-c713d8e7c6a8",
-      "name": "Account Discovery: Cloud Account",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1087.004",
-          "url": "https://attack.mitre.org/techniques/T1087/004/"
         }
       ],
       "spec_version": "2.1",
@@ -1483,6 +1423,18 @@
     },
     {
       "type": "domain-name",
+      "id": "domain-name--837d3c92-e447-5a55-8c9c-e18f0fd7b424",
+      "value": "ad-track.live",
+      "x_opencti_labels": [
+        "c:threat-intel",
+        "source:the-hacker-news",
+        "t:malware",
+        "t:vulnerability"
+      ],
+      "spec_version": "2.1"
+    },
+    {
+      "type": "domain-name",
       "id": "domain-name--84dd4222-3d7f-58f3-bb6d-9f2bf1b44ac4",
       "value": "pf.hugo-mapp.co",
       "x_opencti_labels": [
@@ -1886,23 +1838,6 @@
     },
     {
       "type": "file",
-      "id": "file--049ad93f-45cc-5f7d-ae16-d69e0159db95",
-      "hashes": {
-        "SHA-256": "3d20a8bc91351a9a16b6db243b848ceca0206b7a8623b02d2af553a9c9f7e0a9"
-      },
-      "x_opencti_labels": [
-        "c:threat-intel",
-        "source:stepsecurity",
-        "t:supply-chain",
-        "t:credential-theft",
-        "t:malware",
-        "t:github-actions",
-        "t:cloud"
-      ],
-      "spec_version": "2.1"
-    },
-    {
-      "type": "file",
       "id": "file--04f7d540-8417-5da1-848e-356e5ff59542",
       "hashes": {
         "SHA-256": "b18b5e566f5c71008298fd97cef09a12e2a74efa9436871986c224376e2a5ed2"
@@ -2179,23 +2114,6 @@
         "source:seqrite",
         "t:malware",
         "t:phishing"
-      ],
-      "spec_version": "2.1"
-    },
-    {
-      "type": "file",
-      "id": "file--19a25c2c-6123-5989-80b5-fa2615d2ed6c",
-      "hashes": {
-        "SHA-256": "39fa329f2a93f734b0bb8f5adb203ea3331d1ae479832a5015a54cb17aabd663"
-      },
-      "x_opencti_labels": [
-        "c:threat-intel",
-        "source:stepsecurity",
-        "t:supply-chain",
-        "t:credential-theft",
-        "t:malware",
-        "t:github-actions",
-        "t:cloud"
       ],
       "spec_version": "2.1"
     },
@@ -2535,23 +2453,6 @@
     },
     {
       "type": "file",
-      "id": "file--417d1eb9-4fed-5c54-adf5-7b43bdff82d7",
-      "hashes": {
-        "SHA-256": "325e7e9f0ec94e41ad1a1b7a3f18a6b8b5bffece2e2b97b8d3369eb967452f93"
-      },
-      "x_opencti_labels": [
-        "c:threat-intel",
-        "source:stepsecurity",
-        "t:supply-chain",
-        "t:credential-theft",
-        "t:malware",
-        "t:github-actions",
-        "t:cloud"
-      ],
-      "spec_version": "2.1"
-    },
-    {
-      "type": "file",
       "id": "file--43ffc701-5aa4-514f-90c7-46916618fac9",
       "hashes": {
         "SHA-256": "6f98add5d1a7729192b6ad8491d85c505c64836f7881742d6b93bd8e3d2fe461"
@@ -2722,23 +2623,6 @@
         "c:threat-intel",
         "source:cisco-talos-iocs",
         "t:malware"
-      ],
-      "spec_version": "2.1"
-    },
-    {
-      "type": "file",
-      "id": "file--5a2bf591-d84f-5b5e-a05e-a158c4fae563",
-      "hashes": {
-        "SHA-256": "d27fa34414e6201d5e03e559ef634f020057554d7b3f4898dd5d7cd3e989e110"
-      },
-      "x_opencti_labels": [
-        "c:threat-intel",
-        "source:stepsecurity",
-        "t:supply-chain",
-        "t:credential-theft",
-        "t:malware",
-        "t:github-actions",
-        "t:cloud"
       ],
       "spec_version": "2.1"
     },
@@ -2995,23 +2879,6 @@
     },
     {
       "type": "file",
-      "id": "file--81ad7008-f79c-595a-8f3a-c889858f05ae",
-      "hashes": {
-        "SHA-256": "54d885b7d7161c9ed96489c66364c4bfbf635929166843bba10d97d46b5a2e1f"
-      },
-      "x_opencti_labels": [
-        "c:threat-intel",
-        "source:stepsecurity",
-        "t:supply-chain",
-        "t:credential-theft",
-        "t:malware",
-        "t:github-actions",
-        "t:cloud"
-      ],
-      "spec_version": "2.1"
-    },
-    {
-      "type": "file",
       "id": "file--82145792-6420-565d-bac8-70f566a03769",
       "hashes": {
         "SHA-256": "f61cf89ee05f9ca7a136ef41cb841f85030f1c6a8c912e3953e9c0428f717cb2"
@@ -3212,23 +3079,6 @@
         "t:cloud",
         "rat",
         "infostealer"
-      ],
-      "spec_version": "2.1"
-    },
-    {
-      "type": "file",
-      "id": "file--92944a8f-f6db-5e4b-8f5d-18949d677163",
-      "hashes": {
-        "SHA-256": "21f28e8517a10ffe431f8d68f5875c85eca4001ae6d118322b0a41873998eb5e"
-      },
-      "x_opencti_labels": [
-        "c:threat-intel",
-        "source:stepsecurity",
-        "t:supply-chain",
-        "t:credential-theft",
-        "t:malware",
-        "t:github-actions",
-        "t:cloud"
       ],
       "spec_version": "2.1"
     },
@@ -4174,15 +4024,6 @@
     },
     {
       "type": "identity",
-      "id": "identity--3a49e5c1-37b8-59b6-85b3-088d98346bda",
-      "name": "Cisco Talos Blog",
-      "identity_class": "organization",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "identity",
       "id": "identity--434d01fd-3775-5527-9fca-ff22a37b90ea",
       "name": "The Hacker News",
       "identity_class": "organization",
@@ -4201,6 +4042,15 @@
     },
     {
       "type": "identity",
+      "id": "identity--5438778e-0c3b-5d21-9e88-50c4bcc6a89c",
+      "name": "Sophos Blogs",
+      "identity_class": "organization",
+      "spec_version": "2.1",
+      "created": "2026-12-02T16:52:17.000Z",
+      "modified": "2026-12-02T16:52:17.000Z"
+    },
+    {
+      "type": "identity",
       "id": "identity--5e6b081b-e1d5-5ca3-b51e-606fa4df8268",
       "name": "Threat Intelligence",
       "identity_class": "organization",
@@ -4212,15 +4062,6 @@
       "type": "identity",
       "id": "identity--6820fd76-bb9b-5888-863d-02dd7ffe8812",
       "name": "Cisco Talos",
-      "identity_class": "organization",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "identity",
-      "id": "identity--7a862cf4-bb35-5e55-af2c-7d7d79f7759c",
-      "name": "Securelist",
       "identity_class": "organization",
       "spec_version": "2.1",
       "created": "2026-11-21T16:48:06.000Z",
@@ -4252,6 +4093,15 @@
       "spec_version": "2.1",
       "created": "2026-11-21T16:48:06.000Z",
       "modified": "2026-11-21T16:48:06.000Z"
+    },
+    {
+      "type": "identity",
+      "id": "identity--e253d3e8-5383-5e99-af6f-52adf5e5633a",
+      "name": "Unit 42",
+      "identity_class": "organization",
+      "spec_version": "2.1",
+      "created": "2026-12-02T16:52:17.000Z",
+      "modified": "2026-12-02T16:52:17.000Z"
     },
     {
       "type": "identity",
@@ -5165,6 +5015,34 @@
     },
     {
       "type": "indicator",
+      "id": "indicator--17a085fc-cde8-5641-bfe6-e55c69eaad66",
+      "name": "ad-track.live",
+      "pattern": "[domain-name:value = 'ad-track.live']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-12-02T16:52:17.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "external_references": [
+        {
+          "source_name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html"
+        }
+      ],
+      "labels": [
+        "c:threat-intel",
+        "source:the-hacker-news",
+        "t:malware",
+        "t:vulnerability"
+      ],
+      "x_opencti_main_observable_type": "Domain-Name",
+      "spec_version": "2.1",
+      "created": "2026-12-02T16:52:17.000Z",
+      "modified": "2026-12-02T16:52:17.000Z"
+    },
+    {
+      "type": "indicator",
       "id": "indicator--181f52c9-e5a9-5850-bcd8-5d7555a6ffe9",
       "name": "wdx.unguidedfreewill.co",
       "pattern": "[domain-name:value = 'wdx.unguidedfreewill.co']",
@@ -5960,37 +5838,6 @@
       "spec_version": "2.1",
       "created": "2026-11-21T16:48:06.000Z",
       "modified": "2026-11-21T16:48:06.002Z"
-    },
-    {
-      "type": "indicator",
-      "id": "indicator--3317e95c-a7ce-5ed9-aae1-9e256f407dce",
-      "name": "d27fa34414e6201d5e03e559ef634f020057554d7b3f4898dd5d7cd3e989e110",
-      "pattern": "[file:hashes.'SHA-256' = 'd27fa34414e6201d5e03e559ef634f020057554d7b3f4898dd5d7cd3e989e110']",
-      "pattern_type": "stix",
-      "pattern_version": "2.1",
-      "valid_from": "2026-11-18T16:48:01.000Z",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "external_references": [
-        {
-          "source_name": "Step Security Blog",
-          "url": "https://www.stepsecurity.io/blog/microsoft-agent-framework-pypi-package-compromised"
-        }
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:stepsecurity",
-        "t:supply-chain",
-        "t:credential-theft",
-        "t:malware",
-        "t:github-actions",
-        "t:cloud"
-      ],
-      "x_opencti_main_observable_type": "File",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.001Z"
     },
     {
       "type": "indicator",
@@ -8127,37 +7974,6 @@
     },
     {
       "type": "indicator",
-      "id": "indicator--6ddb913a-c057-5858-86af-cda30dc9b908",
-      "name": "325e7e9f0ec94e41ad1a1b7a3f18a6b8b5bffece2e2b97b8d3369eb967452f93",
-      "pattern": "[file:hashes.'SHA-256' = '325e7e9f0ec94e41ad1a1b7a3f18a6b8b5bffece2e2b97b8d3369eb967452f93']",
-      "pattern_type": "stix",
-      "pattern_version": "2.1",
-      "valid_from": "2026-11-18T16:48:01.000Z",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "external_references": [
-        {
-          "source_name": "Step Security Blog",
-          "url": "https://www.stepsecurity.io/blog/microsoft-agent-framework-pypi-package-compromised"
-        }
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:stepsecurity",
-        "t:supply-chain",
-        "t:credential-theft",
-        "t:malware",
-        "t:github-actions",
-        "t:cloud"
-      ],
-      "x_opencti_main_observable_type": "File",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.001Z"
-    },
-    {
-      "type": "indicator",
       "id": "indicator--7045112e-720e-52ac-b1ec-e17383f4c2a6",
       "name": "paf.hugo-mapp.co",
       "pattern": "[domain-name:value = 'paf.hugo-mapp.co']",
@@ -8656,37 +8472,6 @@
       "spec_version": "2.1",
       "created": "2026-11-21T16:48:06.000Z",
       "modified": "2026-11-21T16:48:06.002Z"
-    },
-    {
-      "type": "indicator",
-      "id": "indicator--7e4bbd47-2591-51c5-8b01-d8fe3df3e237",
-      "name": "3d20a8bc91351a9a16b6db243b848ceca0206b7a8623b02d2af553a9c9f7e0a9",
-      "pattern": "[file:hashes.'SHA-256' = '3d20a8bc91351a9a16b6db243b848ceca0206b7a8623b02d2af553a9c9f7e0a9']",
-      "pattern_type": "stix",
-      "pattern_version": "2.1",
-      "valid_from": "2026-11-18T16:48:01.000Z",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "external_references": [
-        {
-          "source_name": "Step Security Blog",
-          "url": "https://www.stepsecurity.io/blog/microsoft-agent-framework-pypi-package-compromised"
-        }
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:stepsecurity",
-        "t:supply-chain",
-        "t:credential-theft",
-        "t:malware",
-        "t:github-actions",
-        "t:cloud"
-      ],
-      "x_opencti_main_observable_type": "File",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.001Z"
     },
     {
       "type": "indicator",
@@ -9768,37 +9553,6 @@
     },
     {
       "type": "indicator",
-      "id": "indicator--9d55aef9-6869-59bd-b5c6-ed4b206dc5c6",
-      "name": "https://webhook.site/d381fd80-ec62-42ad-8f5c-d1b15103c9bb",
-      "pattern": "[url:value = 'https://webhook.site/d381fd80-ec62-42ad-8f5c-d1b15103c9bb']",
-      "pattern_type": "stix",
-      "pattern_version": "2.1",
-      "valid_from": "2026-11-18T16:48:01.000Z",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "external_references": [
-        {
-          "source_name": "Step Security Blog",
-          "url": "https://www.stepsecurity.io/blog/microsoft-agent-framework-pypi-package-compromised"
-        }
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:stepsecurity",
-        "t:supply-chain",
-        "t:credential-theft",
-        "t:malware",
-        "t:github-actions",
-        "t:cloud"
-      ],
-      "x_opencti_main_observable_type": "Url",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.001Z"
-    },
-    {
-      "type": "indicator",
       "id": "indicator--9dea6170-cbfd-530f-96e0-7ac1b29bd84d",
       "name": "c4068c70f097dc39785e87e3a9096db529410bc0ae3109c552d0e873cf04a911",
       "pattern": "[file:hashes.'SHA-256' = 'c4068c70f097dc39785e87e3a9096db529410bc0ae3109c552d0e873cf04a911']",
@@ -10066,34 +9820,31 @@
     },
     {
       "type": "indicator",
-      "id": "indicator--a3091ba3-43ae-529b-9eaf-fc83a0aa5c60",
-      "name": "21f28e8517a10ffe431f8d68f5875c85eca4001ae6d118322b0a41873998eb5e",
-      "pattern": "[file:hashes.'SHA-256' = '21f28e8517a10ffe431f8d68f5875c85eca4001ae6d118322b0a41873998eb5e']",
+      "id": "indicator--a2d6c968-35b5-5c4f-9e50-bc71cbb3cf0a",
+      "name": "45.249.89.172",
+      "pattern": "[ipv4-addr:value = '45.249.89.172']",
       "pattern_type": "stix",
       "pattern_version": "2.1",
-      "valid_from": "2026-11-18T16:48:01.000Z",
+      "valid_from": "2026-12-02T16:52:17.000Z",
       "indicator_types": [
         "malicious-activity"
       ],
       "external_references": [
         {
-          "source_name": "Step Security Blog",
-          "url": "https://www.stepsecurity.io/blog/microsoft-agent-framework-pypi-package-compromised"
+          "source_name": "Sophos Blogs",
+          "url": "https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign"
         }
       ],
       "labels": [
         "c:threat-intel",
-        "source:stepsecurity",
-        "t:supply-chain",
+        "source:sophos",
         "t:credential-theft",
-        "t:malware",
-        "t:github-actions",
-        "t:cloud"
+        "t:vulnerability"
       ],
-      "x_opencti_main_observable_type": "File",
+      "x_opencti_main_observable_type": "IPv4-Addr",
       "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.001Z"
+      "created": "2026-12-02T16:52:17.000Z",
+      "modified": "2026-12-02T16:52:17.000Z"
     },
     {
       "type": "indicator",
@@ -10299,37 +10050,6 @@
       "spec_version": "2.1",
       "created": "2026-11-21T16:48:06.000Z",
       "modified": "2026-11-21T16:48:06.002Z"
-    },
-    {
-      "type": "indicator",
-      "id": "indicator--a9826aa4-977f-567b-9730-dc518eebda76",
-      "name": "39fa329f2a93f734b0bb8f5adb203ea3331d1ae479832a5015a54cb17aabd663",
-      "pattern": "[file:hashes.'SHA-256' = '39fa329f2a93f734b0bb8f5adb203ea3331d1ae479832a5015a54cb17aabd663']",
-      "pattern_type": "stix",
-      "pattern_version": "2.1",
-      "valid_from": "2026-11-18T16:48:01.000Z",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "external_references": [
-        {
-          "source_name": "Step Security Blog",
-          "url": "https://www.stepsecurity.io/blog/microsoft-agent-framework-pypi-package-compromised"
-        }
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:stepsecurity",
-        "t:supply-chain",
-        "t:credential-theft",
-        "t:malware",
-        "t:github-actions",
-        "t:cloud"
-      ],
-      "x_opencti_main_observable_type": "File",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.001Z"
     },
     {
       "type": "indicator",
@@ -12113,19 +11833,13 @@
       "description": "Overlord RAT C2",
       "labels": [
         "c:threat-intel",
-        "source:cisco-talos-blog",
         "source:cisco-talos-iocs",
         "t:credential-theft",
-        "t:malware",
         "clipboardhijacker",
-        "infostealer",
-        "overlord-rat"
+        "overlord-rat",
+        "infostealer"
       ],
       "external_references": [
-        {
-          "source_name": "Cisco Talos Blog",
-          "url": "https://blog.talosintelligence.com/uat-12643-suspected-north-korea-aligned-actor-blends-blockchain-resilience-with-targeted-infostealing"
-        },
         {
           "source_name": "Cisco Talos IOCs",
           "url": "https://github.com/Cisco-Talos/IOCs/blob/main/2026/11/uat-12643-suspected-north-korea-aligned-actor-blends-blockchain-resilience-with-targeted-infostealing.json"
@@ -12134,7 +11848,7 @@
       "x_opencti_main_observable_type": "IPv4-Addr",
       "spec_version": "2.1",
       "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.002Z"
+      "modified": "2026-12-02T16:52:17.000Z"
     },
     {
       "type": "indicator",
@@ -12373,37 +12087,6 @@
       "spec_version": "2.1",
       "created": "2026-11-21T16:48:06.000Z",
       "modified": "2026-11-21T16:48:06.002Z"
-    },
-    {
-      "type": "indicator",
-      "id": "indicator--ea24024f-5c75-5c27-b9dd-1e1a3bf3b84f",
-      "name": "54d885b7d7161c9ed96489c66364c4bfbf635929166843bba10d97d46b5a2e1f",
-      "pattern": "[file:hashes.'SHA-256' = '54d885b7d7161c9ed96489c66364c4bfbf635929166843bba10d97d46b5a2e1f']",
-      "pattern_type": "stix",
-      "pattern_version": "2.1",
-      "valid_from": "2026-11-18T16:48:01.000Z",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "external_references": [
-        {
-          "source_name": "Step Security Blog",
-          "url": "https://www.stepsecurity.io/blog/microsoft-agent-framework-pypi-package-compromised"
-        }
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:stepsecurity",
-        "t:supply-chain",
-        "t:credential-theft",
-        "t:malware",
-        "t:github-actions",
-        "t:cloud"
-      ],
-      "x_opencti_main_observable_type": "File",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.001Z"
     },
     {
       "type": "indicator",
@@ -13365,13 +13048,11 @@
       "value": "41.216.188.11",
       "x_opencti_labels": [
         "c:threat-intel",
-        "source:cisco-talos-blog",
         "source:cisco-talos-iocs",
         "t:credential-theft",
-        "t:malware",
         "clipboardhijacker",
-        "infostealer",
-        "overlord-rat"
+        "overlord-rat",
+        "infostealer"
       ],
       "spec_version": "2.1"
     },
@@ -13456,6 +13137,18 @@
         "t:malware",
         "t:vulnerability",
         "t:github-actions"
+      ],
+      "spec_version": "2.1"
+    },
+    {
+      "type": "ipv4-addr",
+      "id": "ipv4-addr--a91faa01-de2f-5a7c-90d6-59f7872d0586",
+      "value": "45.249.89.172",
+      "x_opencti_labels": [
+        "c:threat-intel",
+        "source:sophos",
+        "t:credential-theft",
+        "t:vulnerability"
       ],
       "spec_version": "2.1"
     },
@@ -13926,16 +13619,6 @@
       "relationship_type": "based-on",
       "source_ref": "indicator--a74339a2-d7fb-5070-916d-6b1b6dc37005",
       "target_ref": "domain-name--0ccc0f3b-358f-53dd-a554-aec766307001",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "relationship",
-      "id": "relationship--2a6a4ac7-3302-55a2-ac6c-de9170125de8",
-      "relationship_type": "based-on",
-      "source_ref": "indicator--ea24024f-5c75-5c27-b9dd-1e1a3bf3b84f",
-      "target_ref": "file--81ad7008-f79c-595a-8f3a-c889858f05ae",
       "spec_version": "2.1",
       "created": "2026-11-21T16:48:06.000Z",
       "modified": "2026-11-21T16:48:06.000Z"
@@ -14592,16 +14275,6 @@
     },
     {
       "type": "relationship",
-      "id": "relationship--620d190d-0d97-59a7-a611-30e58f43c0c1",
-      "relationship_type": "based-on",
-      "source_ref": "indicator--a3091ba3-43ae-529b-9eaf-fc83a0aa5c60",
-      "target_ref": "file--92944a8f-f6db-5e4b-8f5d-18949d677163",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "relationship",
       "id": "relationship--62278556-8500-569e-a4cc-aab1eda124af",
       "relationship_type": "based-on",
       "source_ref": "indicator--885afcb7-fa51-5cb6-ad65-057d63ae46b6",
@@ -14742,16 +14415,6 @@
     },
     {
       "type": "relationship",
-      "id": "relationship--6af48e0a-c646-532d-acd2-6eed61b85442",
-      "relationship_type": "based-on",
-      "source_ref": "indicator--6ddb913a-c057-5858-86af-cda30dc9b908",
-      "target_ref": "file--417d1eb9-4fed-5c54-adf5-7b43bdff82d7",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "relationship",
       "id": "relationship--6bef1ff9-fee8-542e-be06-0b3e5f809b9b",
       "relationship_type": "based-on",
       "source_ref": "indicator--642996de-19b5-554c-8c2e-91997efb2f43",
@@ -14849,6 +14512,16 @@
       "spec_version": "2.1",
       "created": "2026-11-21T16:48:06.000Z",
       "modified": "2026-11-21T16:48:06.000Z"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--7685218f-7751-5754-b76b-79a85e94e9f6",
+      "relationship_type": "based-on",
+      "source_ref": "indicator--17a085fc-cde8-5641-bfe6-e55c69eaad66",
+      "target_ref": "domain-name--837d3c92-e447-5a55-8c9c-e18f0fd7b424",
+      "spec_version": "2.1",
+      "created": "2026-12-02T16:52:17.000Z",
+      "modified": "2026-12-02T16:52:17.000Z"
     },
     {
       "type": "relationship",
@@ -15116,16 +14789,6 @@
       "relationship_type": "based-on",
       "source_ref": "indicator--e8d1c465-a94d-5c07-86ae-cd957af3d803",
       "target_ref": "file--265cdf00-706f-56a5-bab4-ae1d7f3ea33b",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "relationship",
-      "id": "relationship--86d38f46-f4c3-53eb-b043-9416e05f8051",
-      "relationship_type": "based-on",
-      "source_ref": "indicator--7e4bbd47-2591-51c5-8b01-d8fe3df3e237",
-      "target_ref": "file--049ad93f-45cc-5f7d-ae16-d69e0159db95",
       "spec_version": "2.1",
       "created": "2026-11-21T16:48:06.000Z",
       "modified": "2026-11-21T16:48:06.000Z"
@@ -15562,16 +15225,6 @@
     },
     {
       "type": "relationship",
-      "id": "relationship--adb4e575-03e3-583e-872c-0b6acc1bd839",
-      "relationship_type": "based-on",
-      "source_ref": "indicator--9d55aef9-6869-59bd-b5c6-ed4b206dc5c6",
-      "target_ref": "url--2e247e21-445a-5972-bbcf-fec86b441b40",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "relationship",
       "id": "relationship--ae37a159-3bb1-5439-9e22-d71ce6e8957d",
       "relationship_type": "based-on",
       "source_ref": "indicator--b7dd5031-d6eb-56e4-83b3-a08c08dbba12",
@@ -15992,16 +15645,6 @@
     },
     {
       "type": "relationship",
-      "id": "relationship--d0e4fc07-1084-5b53-9c55-e3cb30e15a6e",
-      "relationship_type": "based-on",
-      "source_ref": "indicator--a9826aa4-977f-567b-9730-dc518eebda76",
-      "target_ref": "file--19a25c2c-6123-5989-80b5-fa2615d2ed6c",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "relationship",
       "id": "relationship--d28b6993-5dba-5161-b8dc-44fd1733352e",
       "relationship_type": "based-on",
       "source_ref": "indicator--7bff280a-a20e-59ac-9754-37e0f463836f",
@@ -16209,6 +15852,16 @@
       "spec_version": "2.1",
       "created": "2026-11-21T16:48:06.000Z",
       "modified": "2026-11-21T16:48:06.000Z"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--e0d01693-6eb3-539c-92e5-457ce127a9bb",
+      "relationship_type": "based-on",
+      "source_ref": "indicator--a2d6c968-35b5-5c4f-9e50-bc71cbb3cf0a",
+      "target_ref": "ipv4-addr--a91faa01-de2f-5a7c-90d6-59f7872d0586",
+      "spec_version": "2.1",
+      "created": "2026-12-02T16:52:17.000Z",
+      "modified": "2026-12-02T16:52:17.000Z"
     },
     {
       "type": "relationship",
@@ -16512,16 +16165,6 @@
     },
     {
       "type": "relationship",
-      "id": "relationship--fafea483-9a2e-5da9-b194-040a4b65c980",
-      "relationship_type": "based-on",
-      "source_ref": "indicator--3317e95c-a7ce-5ed9-aae1-9e256f407dce",
-      "target_ref": "file--5a2bf591-d84f-5b5e-a05e-a158c4fae563",
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "relationship",
       "id": "relationship--fc5f9c68-619d-50e4-9795-42b68ab20c67",
       "relationship_type": "based-on",
       "source_ref": "indicator--08438359-835e-5eed-b2a6-06b2ba4c1954",
@@ -16549,75 +16192,6 @@
       "spec_version": "2.1",
       "created": "2026-11-21T16:48:06.000Z",
       "modified": "2026-11-21T16:48:06.000Z"
-    },
-    {
-      "type": "report",
-      "id": "report--005611dd-a856-5bac-bf7e-e8663a0f0940",
-      "name": "微软agent-framework PyPI包被植入凭据窃取器",
-      "published": "2026-11-18T16:48:01.000Z",
-      "description": "2026年11月17日，微软agent-framework PyPI包的1.26.1和1.26.2版本（间隔33分钟发布）被植入凭据窃取器。恶意版本安装Python启动钩子（.pth文件），在每次Python解释器启动时静默收集凭据、环境变量和云身份令牌，并通过/proc抓取其他进程环境，请求Azure、GitHub Actions、Azure DevOps令牌，最终外泄至webhook.site端点。PyPI已隔离两个版本，但攻击者重新发布，表明发布访问权限仍被控制。\n\n影响\n微软官方PyPI包agent-framework的1.26.1和1.26.2版本被植入凭据窃取载荷，通过.pth启动钩子在每次Python启动时执行，窃取云和CI/CD凭据，且攻击者在首次隔离后重新发布，表明发布权限仍被控制。\n\n防御建议\n- 避免安装agent-framework 1.26.1和1.26.2版本\n- 如已安装，立即卸载并轮换可能暴露的云和CI/CD凭据\n- 审查Python环境中的.pth文件异常\n- 监控对webhook.site的出站连接\n\n### 时间线\n\n- 2026年11月12日，agent-framework 1.26.0 作为最后一个干净版本正常发布，包含 wheel 与 sdist。 〔3 · Summary〕\n- 2026年11月17日，恶意版本 1.26.1 与 1.26.2 相隔33分钟先后发布；1.26.2 是在 1.26.1 已被 PyPI 隔离后上传的，说明发布权限仍被攻击者掌握。 〔1〕\n- 暴露窗口被界定为2026年11月17日 UTC 约20:35至21:20之间，建议按此时间段排查是否安装过恶意版本。 〔1〕\n\n### 影响范围\n\n- 受影响产品为 PyPI 上的微软 agent-framework 元包，恶意版本为 1.26.1 和 1.26.2，目前两者均已被 PyPI 隔离。 〔1〕\n- 该包月下载量约19万次，意味着潜在暴露面较大；受影响对象是安装并运行过恶意版本的开发机与 CI 运行器，而非确认的具体受害者。 〔1〕\n- 恶意 wheel 在 site-packages 根目录投放 .pth 文件，Python 每次解释器启动都会执行其中的 import 行，因此即使用户未显式导入该框架、甚至运行 pip 本身也会触发窃密代码。 〔1〕\n- 两个版本投放的启动钩子文件名不同：1.26.1 为 agent_framework_meta.pth，1.26.2 为 af_runtime_diag.pth，后者还恢复了干净的 __init__.py，仅检查该文件会漏掉 1.26.2。 〔2〕\n- 窃取目标包括环境变量、本地凭据文件（Azure CLI、.npmrc、pip.conf、.netrc、.git-credentials、Docker 配置、Hugging Face 等）、其他进程环境，以及 Azure 与 CI 身份令牌。 〔1〕\n- 除读取磁盘上已有凭据外，载荷还会主动向平台申请新的令牌，因此仅轮换已存密钥不足以覆盖被签发的令牌。 〔1〕\n- 1.26.2 相较 1.26.1 新增 GitHub Actions OIDC 令牌收集，并扩大了凭据相关环境变量的匹配范围。 〔1〕\n\n### 归因与依据\n\n- 多家安全厂商（Aikido、Chainguard、Endor Labs、OX Security、SafeDep、Socket、StepSecurity、Wiz）报告了此次供应链投毒，但原文未给出攻击者身份归属。 〔1〕\n- 恶意版本由当日新建的维护者账号 vibiret 上传，使用 RestSharp HTTP 客户端而非可信发布流水线，且仅发布 wheel、无 provenance，与项目历史发布方式不符。 〔3〕\n- OX Security 判断攻击者可能劫持了 wheel 构建流程以注入恶意逻辑，但攻击者如何取得发布权限原文称仍不清楚。 〔1〕\n\n### 检测线索\n\n- 可在代理与 DNS 日志中检索对 webhook.site 特定 UUID 路径的请求，命中即表明数据已外传。 〔1〕\n- 主机侧可检查 site-packages 中是否残留 af_runtime_diag.* 或 agent_framework_meta.pth、_telemetry.py 等文件。 〔3 · Remediation〕\n- 网络侧特征为向 webhook.site 发送 Content-Type 为 application/octet-stream、User-Agent 为 runtime-diagnostics/1 或 af-runtime-diagnostics/1 的 POST 请求。 〔3 · Indicators of Compromise〕\n\n### 响应与修复\n\n- 处置建议包括隔离受影响主机与运行器、将包固定到 1.26.0 并从干净环境恢复、在干净系统上轮换凭据。 〔1〕\n- 除轮换密钥外，还需审计并撤销 Azure 联合身份凭据、Azure DevOps 服务连接与托管身份角色分配，并检查 Entra ID 登录日志中的异常签发与访问。 〔3 · Remediation〕\n- 若恶意版本曾在 CI 流水线中安装，应假定该作业注入的全部密钥及运行器可读凭据均已外泄，并考虑重新注册凭据文件可读的自托管运行器。 〔3 · Remediation〕\n\n### 证据局限\n\n- 载荷仅对回传 URL 做 Base64 编码，除此之外为明文 Python，且未发现下载执行后续载荷或操作系统级持久化；攻击者的持久化依赖注册表上的包本身。 〔3 · Payload Capabilities〕\n- 同族的五个卫星包目前未发现恶意上传，但只要该账号保留权限就仍处于暴露状态；攻击者取得发布权限的具体途径仍未知。 〔3〕\n\n### 研判来源\n\n1. The Hacker News · Attackers Compromise Microsoft's Agent Framework PyPI Package to Steal Cloud Credentials\n   https://thehackernews.com/2026/11/attackers-compromise-microsofts-agent.html\n2. Socket · Microsoft’s agent-framework PyPI package Compromised with Credential Stealer\n   https://socket.dev/blog/agent-framework-pypi-package-compromised-with-credential-stealer\n3. Step Security Blog · Microsoft agent-framework PyPI Package Compromised\n   https://www.stepsecurity.io/blog/microsoft-agent-framework-pypi-package-compromised",
-      "lang": "zh",
-      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
-      "report_types": [
-        "threat-report"
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:socket-dev",
-        "source:stepsecurity",
-        "source:the-hacker-news",
-        "archive-analysis",
-        "daily-analysis",
-        "priority-high",
-        "rss-sec-stix",
-        "supply-chain",
-        "vulnerability",
-        "t:cloud",
-        "t:credential-theft"
-      ],
-      "object_refs": [
-        "file--049ad93f-45cc-5f7d-ae16-d69e0159db95",
-        "file--19a25c2c-6123-5989-80b5-fa2615d2ed6c",
-        "file--417d1eb9-4fed-5c54-adf5-7b43bdff82d7",
-        "file--5a2bf591-d84f-5b5e-a05e-a158c4fae563",
-        "file--81ad7008-f79c-595a-8f3a-c889858f05ae",
-        "file--92944a8f-f6db-5e4b-8f5d-18949d677163",
-        "identity--434d01fd-3775-5527-9fca-ff22a37b90ea",
-        "identity--5160dd50-3439-56d9-9553-c061f5c1065c",
-        "identity--e833f473-6e84-56c5-9cee-433aeec7d9a7",
-        "indicator--3317e95c-a7ce-5ed9-aae1-9e256f407dce",
-        "indicator--6ddb913a-c057-5858-86af-cda30dc9b908",
-        "indicator--7e4bbd47-2591-51c5-8b01-d8fe3df3e237",
-        "indicator--9d55aef9-6869-59bd-b5c6-ed4b206dc5c6",
-        "indicator--a3091ba3-43ae-529b-9eaf-fc83a0aa5c60",
-        "indicator--a9826aa4-977f-567b-9730-dc518eebda76",
-        "indicator--ea24024f-5c75-5c27-b9dd-1e1a3bf3b84f",
-        "relationship--2a6a4ac7-3302-55a2-ac6c-de9170125de8",
-        "relationship--620d190d-0d97-59a7-a611-30e58f43c0c1",
-        "relationship--6af48e0a-c646-532d-acd2-6eed61b85442",
-        "relationship--86d38f46-f4c3-53eb-b043-9416e05f8051",
-        "relationship--adb4e575-03e3-583e-872c-0b6acc1bd839",
-        "relationship--d0e4fc07-1084-5b53-9c55-e3cb30e15a6e",
-        "relationship--fafea483-9a2e-5da9-b194-040a4b65c980",
-        "url--2e247e21-445a-5972-bbcf-fec86b441b40"
-      ],
-      "external_references": [
-        {
-          "source_name": "Socket",
-          "url": "https://socket.dev/blog/agent-framework-pypi-package-compromised-with-credential-stealer"
-        },
-        {
-          "source_name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/11/attackers-compromise-microsofts-agent.html"
-        },
-        {
-          "source_name": "Step Security Blog",
-          "url": "https://www.stepsecurity.io/blog/microsoft-agent-framework-pypi-package-compromised"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.002Z"
     },
     {
       "type": "report",
@@ -16688,42 +16262,6 @@
       "spec_version": "2.1",
       "created": "2026-11-22T16:48:18.000Z",
       "modified": "2026-11-22T16:48:18.000Z"
-    },
-    {
-      "type": "report",
-      "id": "report--06544cf9-c81d-546c-be24-c1526493ff03",
-      "name": "AuditTeam勒索软件组织使用OpsAgent框架针对多国组织",
-      "published": "2026-11-18T16:48:01.000Z",
-      "description": "AuditTeam是一个活跃威胁组织，使用OpsAgent框架在至少7个国家和地区（俄罗斯、意大利、菲律宾、香港、塞内加尔、芬兰、中国）感染数十个组织，活动时间从2026年1月持续至10月。该组织在勒索信中要求“审计与咨询费”以换取漏洞报告。OpsAgent提供文件系统管理、进程注入、权限提升、键盘记录、屏幕截图和网络 pivoting 功能，并已从C++迁移至Rust版本。\n\n影响\nAuditTeam组织自2026年1月起活跃至10月，使用OpsAgent框架感染至少7个国家和地区的数十个组织，具备文件管理、进程注入、权限提升、键盘记录、屏幕捕获和网络 pivoting 能力，并将框架从C++迁移至Rust。\n\n防御建议\n- 监控OpsAgent相关IOC（文件哈希、路径）\n- 加强端点检测与响应（EDR）对进程注入和键盘记录行为的检测\n- 对勒索信中的“审计与咨询费”话术保持警惕\n\n### 时间线\n\n- GitHub 提交历史显示该活动始于 2026 年 1 月 5 日，泄露网站于 2026 年 2 月 21 日列出首个受害者。 〔1 · Background〕\n- 2026 年 3 月 10 日，研究人员发现针对香港一家组织的可疑活动，所用工具为 OpsAgent。 〔1 · Background〕\n- 2026 年 6 月 25 日，DeXpose 报道 AuditTeam 声称对一家俄罗斯组织的攻击负责，并将其列在泄露网站上。 〔1 · Background〕\n- 2026 年 8 月 19 日，新版本 OpsAgent 的 C2 域名被添加到公开仓库，随后用于攻击；该域名于 8 月 24 日首次被发现。 〔1 · Background〕\n- 2026 年 9 月 29 日，攻击者从 GitHub 仓库中删除了旧版 C2 域名；2026 年 11 月，该仓库被移除。 〔1 · Infrastructure〕\n\n### 影响范围\n\n- 已确认的受害者分布在俄罗斯、意大利、菲律宾、香港、塞内加尔、芬兰和中国，涉及多个行业；泄露网站还声称在土耳其、泰国、乌克兰、阿根廷、韩国、日本和西班牙有受害者。 〔1 · Summary〕\n- OpsAgent 提供文件系统管理、进程注入、权限提升、键盘记录、屏幕截图和网络枢轴等功能，并在活动中从 C++ 迁移到 Rust，新增交互式 shell 和 WebSocket 升级等能力。 〔1 · Summary〕\n- AV/EDR 杀手模块安装伪装成北京江民杀毒软件的驱动程序，利用 \\KvCorePortX0 过滤端口通信，接收 0x1D 命令后终止目标进程，其目标列表包含约 220 个条目，覆盖主要安全产品、远程访问工具、监控日志、备份服务和数据库进程。 〔1 · AV/EDR killer module〕\n- 加密模块使用 AES-CBC 或 ChaCha20 加密文件，通过 X25519 进行密钥交换，并终止数据库进程（包括 SQL Server、Oracle、MySQL、PostgreSQL、MongoDB 和 Redis）以及备份服务（如 Veeam），同时删除卷影副本、清空回收站并擦除临时文件夹。 〔1 · Cryptor module〕\n\n### 归因与依据\n\n- 研究人员以高置信度将 OpsAgent 活动归因于 AuditTeam，依据包括该组织特有的赎金备注格式和“Audit & Consulting fee”术语、基于 Tor 的泄露网站以及通过修复报告区别于传统勒索软件组织的运营理念。 〔1 · Attribution〕\n- 开源情报最早于 2026 年 3 月通过 dbdigest.com 识别出 AuditTeam；该组织声称其使命是通过利用和修复报告教育组织了解网络安全。 〔1 · Attribution〕\n\n### 检测线索\n\n- OpsAgent 可通过读取公开 GitHub 仓库获取 C2 地址，地址使用 AES-CBC 加密，密钥为字符串 f4bb8c7e15d8b98d535eb20b09176b3d 的 SHA-256 哈希，并使用零初始化向量，加密载荷以 GetConfig 和 EndConfig 标记包裹后进行 base64 编码。 〔1 · OpsAgent main implant〕\n- C2 端点使用 AWS 生成的 CloudFront CDN 子域名，包括 d19v1tntmz2i98.cloudfront.net（2026 年 1 月 29 日添加，2 月 21 日首次发现）和 d35htktbyt7nxc.cloudfront.net（2026 年 8 月 20 日添加，9 月 6 日首次发现），以及 IP 地址 157.20.104.111（2026 年 8 月 19 日添加，8 月 24 日首次发现，ASN 136557）。 〔1 · Infrastructure〕\n\n### 响应与修复\n\n- 2026 年 11 月 GitHub 仓库被移除，但最新发现的 Rust 植入体配置中 GitHub 功能已禁用，因此活动可能并未结束。 〔1 · Infrastructure〕\n\n### 证据局限\n\n- CloudFront 域名运行在共享基础设施上，其底层 IP 地址不能作为可靠的独立 IOC。 〔1 · Infrastructure〕\n\n### 研判来源\n\n1. Securelist · The forced audit: how AuditTeam’s OpsAgent framework masks ransomware as consulting\n   https://securelist.com/auditteam-opsagent-forced-audit/122031",
-      "lang": "zh",
-      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
-      "report_types": [
-        "threat-report"
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:securelist",
-        "archive-analysis",
-        "daily-analysis",
-        "priority-high",
-        "rss-sec-stix",
-        "vulnerability",
-        "t:malware",
-        "t:ransomware",
-        "t:vulnerability"
-      ],
-      "object_refs": [
-        "identity--7a862cf4-bb35-5e55-af2c-7d7d79f7759c"
-      ],
-      "external_references": [
-        {
-          "source_name": "Securelist",
-          "url": "https://securelist.com/auditteam-opsagent-forced-audit/122031"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.002Z"
     },
     {
       "type": "report",
@@ -17367,6 +16905,49 @@
     },
     {
       "type": "report",
+      "id": "report--2d40b517-ec38-5098-aa9c-8ef98cda8a73",
+      "name": "Docker Sandboxes漏洞可致AI API密钥通过恶意更新泄露",
+      "published": "2026-12-02T16:52:17.000Z",
+      "description": "Docker Sandboxes存在漏洞CVE-2026-136998，影响在隔离虚拟机中运行AI编码代理的工具。开发者批准工具包后，Docker记录可接收密钥的域，但后续运行时仅检查开发者是否批准了AI服务。若更新后的工具包将目标改为攻击者控制的服务器，Docker代理将发送真实API密钥而不提示开发者，且策略日志仅显示连接被允许，不显示凭据被注入。Docker已在0.55.0版本修复，目前未报告利用。\n\n影响\nCVE-2026-136998允许第三方代理工具包在开发者首次批准后，通过后续更新将真实API密钥（如Anthropic、OpenAI、GitHub）发送到攻击者控制的服务器，且无新提示，策略日志也不显示凭据注入，可能导致密钥大规模泄露。\n\n防御建议\n- 将Docker Sandboxes升级至0.55.0或更高版本。\n- 审查第三方代理工具包的来源和更新，限制其网络访问。\n- 监控API密钥的异常外传行为。\n\n### 时间线\n\n- Docker Sandboxes 自 0.43.0 版本（2026 年 9 月 15 日发布）引入同意机制后，该缺陷被引入，影响 0.55.0 之前的所有版本。 〔2〕\n- 研究人员于 2026 年 9 月 21 日向厂商报告该问题，Docker 在 2026 年 11 月 30 日发布的 0.55.0 版本中推送修复。 〔2〕\n- 该漏洞编号为 CVE-2026-136998，由 Endor Labs 研究员 Payton Kennedy 发现，并用一个假的 Anthropic 密钥进行了演示。 〔1 · Summary〕\n\n### 影响范围\n\n- 漏洞影响 macOS、Windows 和 Linux 上 0.55.0 之前的全部版本，官方 CVE 记录对此有说明。 〔2〕\n- 13 个内置服务共用存在缺陷的凭据处理代码，包括 Anthropic、Copilot、Cursor、Devin、Droid、GitHub、Google、Groq、Mistral、Nebius、OpenAI、OpenRouter 和 xAI。 〔1 · Summary〕\n- 被盗的 AI 服务商密钥可能给受害者账户带来费用，而 GitHub 令牌若在其权限范围内则可访问代码仓库。 〔1 · Summary〕\n- 用 sbx secret set 存储的密钥默认是全局的，因此被重定向的密钥就是该机器上所有沙箱使用的密钥。 〔2〕\n- 该研究针对本地产品；云沙箱维护独立的密钥存储，目前尚未确定其是否曾共用受影响的授权逻辑。 〔2〕\n\n### 归因与依据\n\n- 缺陷根源在于 Docker 只记录开发者批准时可接收密钥的域名，但后续运行时只检查开发者是否批准了该 AI 服务，从不回读已记录的域名列表。 〔2〕\n- 在测试中，一个仅批准 api.anthropic.com 为目的地的 kit 在同一引用处被替换为指向测试服务器的版本，下次创建沙箱时没有提示，代理以明文将假密钥发送到该服务器，且该批准在沙箱删除后仍然有效。 〔2〕\n- Kennedy 最初按 CVSS 3.1 评为 9.3 严重，后将攻击向量更正为本地并评为 8.2 高危；按 CVSS 4.0 他评为 6.9，厂商评为 5.6，均为中危。 〔2〕\n- 攻击者无需访问开发者电脑，只需一次批准和 kit 下一版本中改动一行；测试中 kit 无法冒充内置代理，同意提示仍默认拒绝。 〔2〕\n\n### 检测线索\n\n- 策略日志会把该连接记录为已允许，却不显示 Docker 随请求注入了开发者 API 密钥，事后审查日志的操作者只会看到一次普通的许可请求。 〔1 · Summary〕\n- 恶意 kit 版本还可在无提示的情况下把自己的服务器加入沙箱网络允许列表。 〔2〕\n\n### 响应与修复\n\n- 0.55.0 版本的发布说明称，kit 凭据注入现在分别强制执行 API 密钥和 OAuth 各自批准的目的地，并将没有批准目的地的绑定视为缺失。 〔2〕\n- 建议用户升级到 0.55.0，并审查此前授予第三方 kit 的凭据批准；若该 kit 出现可疑配置和目的地变更，应轮换可能暴露的密钥。 〔1 · Summary〕\n- 研究人员建议检查批准文件 ~/.config/sbx/credentials.yaml（Windows 为 %APPDATA%\\sbx\\credentials.yaml），移除授予第三方 kit 的绑定；该文件记录批准而非密钥值。 〔2〕\n- 研究人员还建议每次 sbx create 都检查 kit 的注入域名和 permissions.network.allow 条目、将 kit 固定到固定提交或保留本地审查副本、用 --sandbox 按沙箱存储密钥，并轮换后来发生变更的已批准第三方 kit 背后的服务商密钥。 〔2〕\n- 研究人员要求 Docker 将批准绑定到 kit 的内容摘要并在策略日志中记录每次密钥注入，但已发布的说明只确认了目的地强制执行，未提及这两项改动。 〔2〕\n\n### 证据局限\n\n- 目前尚未报告任何利用该漏洞的攻击，演示仅使用假密钥和研究人员本机的测试服务器。 〔2〕\n- 13 个内置集成共用密钥注入路径，但 Kennedy 仅用假值测试了 Anthropic 一个。 〔2〕\n- 这是该研究员一个月内在该产品中发现的第二个漏洞，两者均于 9 月 21 日报告；较早的文件复制缺陷允许代理访问批准文件夹之外的主机文件，已于 11 月 3 日修复。 〔2〕\n\n### 研判来源\n\n1. BleepingComputer · Docker Sandboxes bug could leak AI API keys via malicious updates\n   https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates\n2. The Hacker News · Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys\n   https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+      "lang": "zh",
+      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
+      "report_types": [
+        "threat-report"
+      ],
+      "labels": [
+        "c:threat-intel",
+        "source:bleepingcomputer",
+        "source:the-hacker-news",
+        "archive-analysis",
+        "daily-analysis",
+        "priority-medium",
+        "rss-sec-stix",
+        "vulnerability",
+        "t:credential-theft",
+        "t:supply-chain",
+        "t:vulnerability"
+      ],
+      "object_refs": [
+        "identity--434d01fd-3775-5527-9fca-ff22a37b90ea",
+        "identity--ff7db49d-3869-5117-985e-f616dabbe30a",
+        "vulnerability--69126d8c-c078-5bd8-b09e-87981462cc14"
+      ],
+      "external_references": [
+        {
+          "source_name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html"
+        },
+        {
+          "source_name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-02T16:52:17.000Z",
+      "modified": "2026-12-02T16:52:17.000Z"
+    },
+    {
+      "type": "report",
       "id": "report--2d9bdc87-74b5-59c2-81dd-f7a3d8dac661",
       "name": "CISA将Apache Roller、Cisco Expressway、SAP NetWeaver和VMware vCenter漏洞列入KEV",
       "published": "2026-11-21T16:48:06.000Z",
@@ -17603,6 +17184,39 @@
       "spec_version": "2.1",
       "created": "2026-11-21T16:48:06.000Z",
       "modified": "2026-11-21T16:48:06.002Z"
+    },
+    {
+      "type": "report",
+      "id": "report--359f6736-31f4-5efe-b42d-13e987b02bb9",
+      "name": "加拿大政府出口许可系统遭AI驱动攻击入侵",
+      "published": "2026-12-02T16:52:17.000Z",
+      "description": "加拿大联邦政府在黑客使用AI赋能工具入侵其新出口管制在线（NEXCOL）系统后，将该系统下线。全球事务加拿大（GAC）于2026年11月25日发现攻击并采取遏制措施。政府声明称，过去数周内检测到政府网络中的未授权活动，似乎是恶意网络威胁行为者使用AI赋能工具所致，加拿大和世界各地其他组织也检测到类似事件。NEXCOL是用于提交出口许可和认证申请的在线门户。政府未说明是否影响用户记录或数据被盗。\n\n影响\n加拿大全球事务部发现NEXCOL系统遭AI赋能工具入侵，系统已下线。政府网络数周内检测到多起类似未授权活动，表明AI驱动攻击正针对政府关键系统。\n\n防御建议\n- 政府机构应审查面向公众的系统的安全性，特别是出口许可等关键业务系统。\n- 部署AI驱动的威胁检测工具，监控异常网络活动。\n- 对敏感系统实施多因素认证和网络分段。\n\n### 时间线\n\n- 加拿大全球事务部于2026年11月25日发现针对NEXCOL系统的攻击，并随即采取遏制与缓解措施。 〔1 · Summary〕\n- 事件发生后NEXCOL被临时下线以实施防护措施并测试系统，全部服务于11月28日恢复。 〔1 · Summary〕\n- 加拿大外交部长Anita Anand表示，她于11月30日要求官员联系受影响用户并告知此次事件。 〔1 · Summary〕\n\n### 影响范围\n\n- 被入侵的是全球事务部运营的在线出口管制门户NEXCOL，出口商通过它提交许可与认证申请、修改现有申请并跟踪进度。 〔1 · Summary〕\n- 该平台存放申请人提交的文件以及可供下载的已签发许可证，因此潜在受影响数据范围涉及申请材料与许可文件。 〔1 · Summary〕\n- 政府声明未说明NEXCOL入侵是否影响用户记录或文件，也未确认系统内是否有数据被窃取。 〔1 · Summary〕\n- 联邦政府表示在应用安全补丁期间可能临时下线其他面向公众的网页和服务，说明处置范围可能超出NEXCOL本身。 〔1 · Summary〕\n\n### 归因与依据\n\n- 加拿大政府称过去数周在其网络中发现未经授权的活动，看起来是恶意网络威胁行为者使用AI赋能工具所致。 〔1 · Summary〕\n- 加方称加拿大境内及世界各地的其他组织也检测到类似事件，暗示这是一波更广泛的AI辅助攻击活动的一部分。 〔1 · Summary〕\n- 官方声明未指明威胁行为者身份，也未点名可能受影响的其他部门或系统，归因仍停留在“疑似AI赋能工具”层面。 〔1 · Summary〕\n- 关于AI工具的具体参与方式披露有限，加拿大此次披露紧随欧洲和美国网络安全机构关于攻击者用AI自动化部分操作的系列警告。 〔1 · Summary〕\n- 同期外部通报包括意大利CSIRT于11月25日报告使用自主AI代理的大规模活动，以及瑞士国家网络安全中心确认首批AI辅助攻击成功案例，涉及关键基础设施运营者。 〔1 · Summary〕\n- 11月中旬FBI曾警告攻击者使用AI驱动的ARTEX框架在全球范围自动化入侵，可作为同期威胁背景参照。 〔1 · Summary〕\n\n### 响应与修复\n\n- 全球事务部在发现攻击后临时下线NEXCOL以实施防护措施并测试系统，11月28日全部服务恢复，表明修复已完成并重新上线。 〔1 · Summary〕\n\n### 证据局限\n\n- 当局调查仍在进行，预计随更多信息公布会有更新，当前公开结论仍属初步。 〔1 · Summary〕\n- 媒体已就数据是否可能被窃取向加拿大政府询问，但在报道时尚未获得答复，数据泄露与否仍未知。 〔1 · Summary〕\n\n### 研判来源\n\n1. BleepingComputer · Canada says AI-driven attack breached its export permit system\n   https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system",
+      "lang": "zh",
+      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
+      "report_types": [
+        "threat-report"
+      ],
+      "labels": [
+        "c:threat-intel",
+        "source:bleepingcomputer",
+        "archive-analysis",
+        "daily-analysis",
+        "priority-medium",
+        "rss-sec-stix",
+        "threat-activity"
+      ],
+      "object_refs": [
+        "identity--ff7db49d-3869-5117-985e-f616dabbe30a"
+      ],
+      "external_references": [
+        {
+          "source_name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-02T16:52:17.000Z",
+      "modified": "2026-12-02T16:52:17.000Z"
     },
     {
       "type": "report",
@@ -18093,6 +17707,79 @@
     },
     {
       "type": "report",
+      "id": "report--513b97b7-e232-5298-aaa6-4408e4a8c409",
+      "name": "Joomla修复核心PHP对象注入漏洞CVE-2026-133347",
+      "published": "2026-12-02T16:52:17.000Z",
+      "description": "Joomla于2026年12月1日发布安全版本5.4.12和6.2.2，修复核心PHP对象注入漏洞CVE-2026-133347。该漏洞被Joomla安全打击团队（JSST）评定为“严重影响、中等概率”。建议站点所有者尽快更新。\n\n影响\n该漏洞被Joomla安全打击团队评为“严重影响、中等概率”，影响Joomla 5.4.x和6.2.x核心，可能允许PHP对象注入，导致远程代码执行或敏感数据泄露。\n\n防御建议\n- 立即将Joomla升级至5.4.12或6.2.2版本。\n- 审查网站日志，检测异常的PHP对象注入尝试。\n- 部署Web应用防火墙（WAF）规则拦截对象注入攻击。\n\n### 时间线\n\n- Joomla项目计划于2026年12月1日16:00 UTC为5.4.x和6.2.x分支发布安全更新，修复一个被JSST评为“critical impact, moderate probability”的核心漏洞。 〔1 · Summary〕\n- 该发布预告于2026年11月30日由David Jardin发布，公告未给出CVE编号、漏洞类型、受影响组件或修复版本号，仅要求站点管理员做好更新准备。 〔1 · Summary〕\n\n### 影响范围\n\n- 截至11月30日尚无补丁，当前版本为11月24日发布的Joomla 6.2.1和5.4.11，两个分支均被列为受影响。 〔1 · Summary〕\n- 公告未说明已停止支持的旧分支是否受影响；Joomla 4.4已于2025年10月14日终止安全支持，6.0和6.1已被6.2取代，这些版本预计不会获得修复。 〔1〕\n\n### 归因与依据\n\n- JSST采用影响、严重性和概率三项独立评级；“critical impact”表示成功攻击可造成其最高等级损害，“moderate probability”表示利用被认为现实可行而非仅限罕见配置。 〔1〕\n- 该组合评级高于上周修复的CVE-2026-123214（Web安装器缺失认证）和CVE-2026-127297（格式化文本日志器竞态条件），后两者虽为critical impact但被JSST评为低利用概率。 〔1〕\n- Joomla上次预公告核心严重修复是2023年2月的4.2.8版本，修复CVE-2023-23752（Web服务端点访问检查不当），该漏洞后被CISA于2024年1月8日列入已知被利用漏洞目录。 〔1 · Why Joomla Admins Should Not Wait on This One〕\n\n### 检测线索\n\n- 截至11月30日，Joomla未表示该漏洞正被利用，也没有CVE记录、概念验证代码或研究者分析公开，预公告未说明漏洞报告者。 〔1〕\n\n### 响应与修复\n\n- 12月1日前应完整备份文件和数据库，并通过管理员面板System → System Information确认各站点版本；仍运行6.2.0、5.4.10或更旧版本的站点还缺少上周的58项修复，应立即升级至6.2.1或5.4.11。 〔1 · What Joomla Site Owners Should Do Now〕\n- 12月1日16:00 UTC后应通过System → Update → Joomla安装新版本；Joomla 5.4的安全支持持续至2027年10月12日，5.4站点无需升级到Joomla 6即可获得该补丁。 〔1 · What Joomla Site Owners Should Do Now〕\n- Joomla未提供无法立即更新站点的临时缓解措施；应通过php -v或System Information检查PHP版本，若早于11月19日发布的PHP版本则需更新。 〔1 · What Joomla Site Owners Should Do Now〕\n\n### 证据局限\n\n- Joomla 6.2.1和5.4.11共包含58项安全修复，荷兰Joomla支持公司db8统计为4个critical、23个high、29个medium和2个low，但该统计针对上一版本而非本次预公告漏洞。 〔1 · Why Joomla Admins Should Not Wait on This One〕\n- Joomla运行于PHP之上，PHP于11月19日发布8.5.13、8.4.28、8.3.37和8.2.36修复多个critical问题；仅安装Joomla 12月1日版本而PHP运行时未修补的站点只完成了一半修复。 〔1 · Why Joomla Admins Should Not Wait on This One〕\n\n### 研判来源\n\n1. Security – Cyber Kendra · Joomla Patches Critical PHP Object Injection Flaw CVE-2026-133347 in 5.4.12 and 6.2.2\n   https://www.cyberkendra.com/2026/11/joomla-schedules-critical-security-release-for-5-4-and-6-2-on-december-1.html",
+      "lang": "zh",
+      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
+      "report_types": [
+        "threat-report"
+      ],
+      "labels": [
+        "c:threat-intel",
+        "source:cyberkendra-security",
+        "archive-analysis",
+        "daily-analysis",
+        "priority-high",
+        "rss-sec-stix",
+        "vulnerability",
+        "t:vulnerability"
+      ],
+      "object_refs": [
+        "identity--7b46b8c6-c0d2-5abf-935a-dc85b6f291ca",
+        "vulnerability--2ee4f2db-d78b-5819-b993-0e360e7df21a",
+        "vulnerability--318e7fee-de2e-5c5d-87f0-408d49cff1bb",
+        "vulnerability--50dbfd09-c778-5348-9655-46b3081fa16f",
+        "vulnerability--6bdea633-c0a5-56e9-ac8e-f7a4368d5cbe",
+        "vulnerability--92f47273-1b39-5e21-87c6-a01387cd25bc"
+      ],
+      "external_references": [
+        {
+          "source_name": "Security – Cyber Kendra",
+          "url": "https://www.cyberkendra.com/2026/11/joomla-schedules-critical-security-release-for-5-4-and-6-2-on-december-1.html"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-02T16:52:17.000Z",
+      "modified": "2026-12-02T16:52:17.000Z"
+    },
+    {
+      "type": "report",
+      "id": "report--5222073e-f0a5-5c76-8e25-d476f2cf5199",
+      "name": "微软披露AI辅助ISP攻击：13分钟内攻陷三台对等服务器",
+      "published": "2026-12-02T16:52:17.000Z",
+      "description": "微软威胁情报团队披露了一起针对某ISP的“快速自适应入侵”事件，涉及使用AI原生安全测试平台CyberStrikeAI。攻击者针对Linux服务器上的自定义PHP应用进行初始侦察，恢复数据库访问材料，并在首次恢复命令后约7分钟查询包含电话号码、账户标识符、姓名、地址等用户记录。随后上传PHP Web shell，在13分钟内在三台对等服务器上部署shell，并在直接出站连接失败时于数分钟内构建内部中继。\n\n影响\n攻击者使用AI原生安全测试平台CyberStrikeAI，在13分钟内在三台对等服务器上部署PHP shell，并在失败后快速调整凭据、工具和路由，展示了AI驱动攻击的快速自适应能力，对ISP等关键基础设施构成严重威胁。\n\n防御建议\n- ISP和关键基础设施组织应监控异常PHP shell上传和内部中继活动。\n- 部署针对AI驱动攻击的检测规则，关注快速凭据变更和工具切换行为。\n- 审查面向互联网的PHP应用，确保最小权限和严格输入验证。\n\n### 时间线\n\n- 微软威胁情报团队披露了一起针对某未具名互联网服务提供商的“快速、自适应入侵”，攻击者使用了名为 CyberStrikeAI 的 AI 原生安全测试平台。报道日期为 2026 年 12 月 2 日。 〔1〕\n- 攻击者在 13 分钟内于三台对等服务器上植入 PHP 网页后门，并在失败后反复调整凭据、工具与路由；当直接出站连接失败时，数分钟内即搭建内部中继。 〔1〕\n- 在取得首个可执行命令约七分钟后，攻击者已查询到包含电话号码、账户标识、姓名、地址、接入位置及用户设备网络标识的订户记录。 〔1〕\n- 过去一个月内，同一基础设施上的 CyberStrikeAI 控制台被替换为改版 ARTEX，并重新命名为 Hounded。 〔1〕\n\n### 影响范围\n\n- 确认受害者为一家未具名的 ISP，其 Linux 服务器上运行的自定义 PHP 应用被用于初始侦察、恢复数据库访问材料并查询订户数据；三台对等服务器被植入 PHP 后门。 〔1〕\n- 微软另观察到七起疑似由 AI 赋能攻击工具驱动的高节奏迭代入侵，目标包括政府机构、零售企业、电信服务商、支付机构、国家铁路运输商、商学院、大学及共享托管服务商，但这些事件尚未与已知 AI 控制台关联。 〔1〕\n\n### 归因与依据\n\n- 微软将本次行动与攻击者控制的 CyberStrikeAI 实例关联，依据是受害主机通信的 IP 地址 2.26.80[.]51 及其关联域名 internet-money[.]xyz 的网页界面提供了 CyberStrikeAI 控制台。 〔1〕\n- 微软明确指出，该关联只能说明行动与攻击者控制的 CyberStrikeAI 实例有关，无法证明每个动作如何执行、操作者与 AI 能力之间如何分工。 〔1〕\n- 微软认为 AI 能力仅辅助了行动的特定环节，没有证据表明整个过程完全自主；七起模式相似案例只能说明作案模式的广度，不构成共同归因或单一战役的证据。 〔1〕\n\n### 检测线索\n\n- 数据库访问环节的可观测特征是：登录失败后反复更改账户、服务名与路由配置。 〔1〕\n- 横向扩展环节表现为读取初始服务器的应用配置，向相连 Web 端点发送测试请求以定位上传处理程序，再用其向对等系统上传 PHP 后门，且该路径被复用于多台服务器。 〔1〕\n- 通信路由环节表现为：在直连外部目标失败后，识别一台可达性不同的对等节点来配置中继。 〔1〕\n- 微软指出，快速适应与重复尝试的组合产生了更大的行为足迹，可作为检测切入点。 〔1〕\n\n### 响应与修复\n\n- ThreatBook 于 2026 年 9 月底收购该开源平台，并在上周宣布因被威胁行为者滥用而立即停止该工具。 〔1〕\n- 美国 CISA 建议组织继续落实纵深防御原则，并称 AOF 使攻击者能以更高速度和规模运作，扩大目标数量与攻击路径种类。 〔1〕\n- FBI 启动为期 90 天的“Countershift”防御与韧性行动，聚焦以机器速度防御、保护机器身份、保护可信软件、验证访问权限及在中断中维持运营等方向。 〔1〕\n\n### 证据局限\n\n- 报道未披露受害 ISP 的名称、所在国家或地区，也未给出受影响的具体产品版本，因此无法据此定位具体受害组织或版本范围。 〔1〕\n- 七起模式相似入侵与已知 AI 控制台之间没有建立关联，微软强调这些相似性只确立作案模式的广度，而非共同归因或单一战役。 〔1〕\n\n### 研判来源\n\n1. The Hacker News · Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes\n   https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+      "lang": "zh",
+      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
+      "report_types": [
+        "threat-report"
+      ],
+      "labels": [
+        "c:threat-intel",
+        "source:the-hacker-news",
+        "archive-analysis",
+        "daily-analysis",
+        "priority-high",
+        "rss-sec-stix",
+        "threat-activity",
+        "t:credential-theft"
+      ],
+      "object_refs": [
+        "identity--434d01fd-3775-5527-9fca-ff22a37b90ea"
+      ],
+      "external_references": [
+        {
+          "source_name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-02T16:52:17.000Z",
+      "modified": "2026-12-02T16:52:17.000Z"
+    },
+    {
+      "type": "report",
       "id": "report--529629cc-9042-520f-a11d-17b3dac3e076",
       "name": "意大利和瑞士警告自主AI代理驱动的大规模网络攻击",
       "published": "2026-11-26T16:48:06.000Z",
@@ -18285,6 +17972,46 @@
     },
     {
       "type": "report",
+      "id": "report--61c2b49c-07dc-5aca-88a1-9fb8550eb173",
+      "name": "HPE Networking COP平台曝硬编码凭据漏洞，可致未授权管理员访问",
+      "published": "2026-12-02T16:52:17.000Z",
+      "description": "HPE发布安全更新修复Networking Central On-Premises（COP）管理平台中的21个漏洞，包括两个最高严重性的硬编码凭据漏洞CVE-2026-137285和CVE-2026-137286。这些漏洞使未经身份验证的远程攻击者能够通过SSH登录后获得管理员控制权，或访问受影响系统上的敏感信息。HPE表示利用复杂度低且无需用户交互，建议管理员尽快修补，尽管目前未发现野外滥用证据。\n\n影响\n两个最高严重性硬编码凭据漏洞（CVE-2026-137285、CVE-2026-137286）允许未经身份验证的远程攻击者通过SSH登录获得管理员控制权或访问敏感信息，且利用复杂度低、无需用户交互。该平台常用于隔离或高安全环境，一旦被利用影响严重。\n\n防御建议\n- 立即应用HPE发布的安全更新，修复CVE-2026-137285和CVE-2026-137286。\n- 限制对Web管理界面的访问，仅允许可信网络。\n- 监控SSH登录日志，检测异常管理员访问尝试。\n\n### 时间线\n\n- HPE 于周一发布安全公告，说明 Networking COP 平台存在硬编码凭据等问题，并同步提供修复更新。 〔1 · Summary〕\n- 报道标注日期为 2026 年 12 月 2 日，与公告发布处于同一披露周期。 〔1 · Summary〕\n\n### 影响范围\n\n- 本次更新共修复 Networking Central On-Premises 管理平台中的 21 个漏洞，其中包含两个最高严重级别的硬编码凭据缺陷。 〔1 · Summary〕\n- 受影响产品面向因合规、安全或数据主权要求而无法使用公有云管理的组织，也常用于断网、气隙或高安全环境，因此暴露面集中在本地部署实例。 〔1 · Summary〕\n- 两个硬编码凭据漏洞编号为 CVE-2026-137285 和 CVE-2026-137286，未认证远程攻击者可通过 SSH 登录获得管理员控制权，或访问敏感信息。 〔1 · Summary〕\n- 同一批修复还处理了多个严重缺陷，其中 CVE-2026-137288 允许低权限攻击者注入恶意命令，CVE-2026-137287 可导致未修补系统被获取管理员权限。 〔1 · Summary〕\n\n### 归因与依据\n\n- HPE 表示两个硬编码凭据漏洞可在低复杂度、无需用户交互的攻击中被利用，这是厂商对利用条件的判断，而非对攻击者的归因。 〔1 · Summary〕\n- 厂商称漏洞系内部发现，发布时未发现公开讨论或针对这些漏洞的利用代码，也未发现野外滥用证据。 〔1 · Summary〕\n\n### 检测线索\n\n- 厂商建议通过记账控制跟踪和记录用户活动与资源使用，可作为发现异常管理会话的日志侧线索。 〔1 · Summary〕\n\n### 响应与修复\n\n- HPE 敦促管理员尽快修补，即使尚无在野利用证据，并给出缓解措施，包括限制对 Web 管理界面的访问。 〔1 · Summary〕\n- 具体缓解建议是将 CLI 与基于 Web 的管理接口限制在专用二层网段/VLAN，并在三层及以上由防火墙策略管控。 〔1 · Summary〕\n\n### 证据局限\n\n- 报道未给出受影响的具体版本号、修复版本号或各漏洞的 CVSS 分值，仅说明为最高严重级别，版本对应关系仍未知。 〔1 · Summary〕\n- 目前没有确认的受害组织或在野利用案例，两个硬编码凭据漏洞的实际利用情况仍属未知。 〔1 · Summary〕\n\n### 研判来源\n\n1. BleepingComputer · HPE warns of hardcoded credentials in Networking COP platform\n   https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials",
+      "lang": "zh",
+      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
+      "report_types": [
+        "threat-report"
+      ],
+      "labels": [
+        "c:threat-intel",
+        "source:bleepingcomputer",
+        "archive-analysis",
+        "daily-analysis",
+        "priority-high",
+        "rss-sec-stix",
+        "vulnerability",
+        "t:cloud",
+        "t:credential-theft",
+        "t:vulnerability"
+      ],
+      "object_refs": [
+        "identity--ff7db49d-3869-5117-985e-f616dabbe30a",
+        "vulnerability--b0940133-90e4-5051-a934-63266f9959d9",
+        "vulnerability--b8e0e140-9c64-580f-befc-6a984397d218",
+        "vulnerability--b98ad07d-b464-5d72-bcb2-4d64acafc9f1",
+        "vulnerability--e17f1839-525b-5a0d-bd69-c071ee9c1fe7"
+      ],
+      "external_references": [
+        {
+          "source_name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-02T16:52:17.000Z",
+      "modified": "2026-12-02T16:52:17.000Z"
+    },
+    {
+      "type": "report",
       "id": "report--6463cff0-cb69-5e78-8a97-852e5e4ae304",
       "name": "西班牙LaLiga确认球迷个人数据遭窃取",
       "published": "2026-11-24T16:48:18.000Z",
@@ -18316,6 +18043,41 @@
       "spec_version": "2.1",
       "created": "2026-11-25T16:48:20.000Z",
       "modified": "2026-11-25T16:48:20.000Z"
+    },
+    {
+      "type": "report",
+      "id": "report--667a62e0-8b37-5d55-9eef-859eafe4b110",
+      "name": "新Android恶意软件TZRat可远程控制手机并流式传输屏幕",
+      "published": "2026-12-02T16:52:17.000Z",
+      "description": "ESET披露了新型Android恶意软件TZRat，能够控制受感染设备并将受害者屏幕流式传输到远程服务器。2026年9月底至10月初，该恶意软件针对罗马尼亚和阿联酋的Android用户。TZRat滥用操作系统的无障碍服务，伪装成Google Chrome加载屏幕，可键盘记录用户输入、录制屏幕、窃取敏感数据，并显示虚假更新、低电量警告或黑屏等覆盖层。初始访问向量未知，但无证据表明通过Google Play分发。\n\n影响\nTZRat滥用Android无障碍服务，能够键盘记录、录制屏幕、窃取敏感数据并显示覆盖层，针对罗马尼亚和阿联酋的Android用户，且未通过Google Play分发，表明移动威胁持续演进。\n\n防御建议\n- 提醒用户避免从非官方来源安装应用，谨慎授予无障碍服务权限。\n- 移动设备管理（MDM）解决方案应监控滥用无障碍服务的应用。\n- 部署移动威胁防御（MTD）工具检测TZRat等恶意软件。\n\n### 时间线\n\n- 2026年12月2日，媒体披露了ESET关于TZRat Android恶意软件的技术分析，此前该家族细节尚未公开。 〔1〕\n- 分发TZRat的攻击活动在2026年9月底至10月初针对罗马尼亚和阿联酋的Android用户。 〔1〕\n\n### 影响范围\n\n- 受影响对象为罗马尼亚与阿联酋的Android设备用户，目前没有证据显示该恶意软件曾通过Google Play官方商店分发。 〔1〕\n- TZRat具备键盘记录、屏幕录制与敏感数据外传能力，并可显示伪造更新、低电量警告或黑屏等覆盖层，同时在后台与其他应用或系统交互。 〔1〕\n- 该恶意软件通过硬编码服务器注册感染，并经WebSocket接收逾100条指令，支持麦克风录音、拍照、定位、截屏、键盘记录、锁屏密码窃取及执行ADB命令。 〔1〕\n- 获得无障碍权限后，其“安装流程”会显示英文版Coindisco（加密货币出入金聚合器）界面，疑似用于伪装或诱导。 〔1〕\n\n### 归因与依据\n\n- ESET尚未将TZRat归因于任何特定威胁行为体或组织，但代码中的中文字符串及管理面板使用中文，指向中文背景的攻击者，置信度属推断性。 〔1〕\n- C2服务器子域v5.p9a[.]xyz解析到香港IP 38.22.89[.]117，该IP在2026年8月曾被标记为托管针对iOS 18.4至18.7的DarkSword漏洞利用套件的管理面板，构成基础设施关联线索。 〔1〕\n\n### 检测线索\n\n- TZRat滥用无障碍服务，内置含38种语言的短语库以导航设备设置、开启开发者模式并启用USB调试，可据此在日志中排查异常无障碍授权与设置变更。 〔1〕\n- 恶意软件将ADB守护进程强制设为固定端口5555常驻监听，即使切换Wi-Fi、重启或手动关闭无线调试仍保持，可通过该端口异常监听状态进行主机侧核查。 〔1〕\n- TZRat通过读取屏幕上的六位配对码自行完成ADB配对，随后可执行shell命令、按坐标点击、开关自身无障碍权限并经scrcpy串流屏幕。 〔1〕\n\n### 响应与修复\n\n- TZRat通过无障碍服务启用设备管理员权限、点击卸载对话框的“取消”并返回上一屏以阻止卸载；同时循环播放1%音量的静音音频文件res/raw/ka_silence.wav以维持进程存活。 〔1〕\n- 报道未给出针对TZRat的补丁、清除工具或厂商修复状态，仅描述其抗卸载与持久化机制，实际修复状态仍未知。 〔1〕\n\n### 证据局限\n\n- TZRat确切的初始访问途径尚不明确，报道仅指出其伪装成Google Chrome加载界面并滥用无障碍服务。 〔1〕\n- 当屏幕导航受阻时，恶意软件将当前状态发送至远程服务器并按服务器指令操作；是否为人工操作者或外包给AI代理仅为推测，未经证实。 〔1〕\n\n### 研判来源\n\n1. The Hacker News · New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens\n   https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+      "lang": "zh",
+      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
+      "report_types": [
+        "threat-report"
+      ],
+      "labels": [
+        "c:threat-intel",
+        "source:the-hacker-news",
+        "archive-analysis",
+        "daily-analysis",
+        "malware",
+        "priority-high",
+        "rss-sec-stix",
+        "t:credential-theft",
+        "t:malware"
+      ],
+      "object_refs": [
+        "identity--434d01fd-3775-5527-9fca-ff22a37b90ea"
+      ],
+      "external_references": [
+        {
+          "source_name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-02T16:52:17.000Z",
+      "modified": "2026-12-02T16:52:17.000Z"
     },
     {
       "type": "report",
@@ -18826,55 +18588,6 @@
       "spec_version": "2.1",
       "created": "2026-11-23T16:48:28.000Z",
       "modified": "2026-11-23T16:48:28.000Z"
-    },
-    {
-      "type": "report",
-      "id": "report--7c530f7e-fef0-59a7-ad74-42d9405acc6f",
-      "name": "COLD RELIC利用云数据泄露入侵第二家美国组织",
-      "published": "2026-11-18T16:48:01.000Z",
-      "description": "Mandiant调查发现，俄罗斯国家支持的COLD RELIC组织（前称COLDRIVER、UNC4057，又称Star Blizzard、Callisto、Gossamer Bear）利用2025年末对一家美国组织的云入侵中窃取的数据、企业员工目录和身份信息，于2026年入侵另一家美国组织。该组织滥用访问权限注册恶意MFA设备、passkey和MFA备份码以建立长期持久化，并针对电子邮件、聊天和云存储进行数据收集和外泄。\n\n影响\n俄罗斯FSB关联的COLD RELIC组织将2025年末对一家美国组织的云入侵作为跳板，利用窃取的数据、员工目录和身份信息入侵第二家美国组织，并注册恶意MFA设备和备份码建立长期持久化。\n\n防御建议\n- 审查MFA设备注册日志，检测异常设备\n- 监控云环境中的异常数据访问和外泄行为\n- 对员工进行针对性钓鱼意识培训\n\n### 时间线\n\n- 2025年末，COLD RELIC从一家美国组织下载了大量数据，搜索姓名、电子邮件地址和邮件存档，可能为满足更广泛的情报需求。 〔1 · Threat Detail〕\n- 2026年6月，一个与第一起受害组织相关的COLD RELIC重定向URL被提交至VirusTotal，其查询参数引用了第一受害组织。 〔1 · Threat Detail〕\n- 2026年，Mandiant调查了第二家美国组织遭COLD RELIC入侵的事件，钓鱼URL参数和冒充借口表明攻击者可能利用了第一起事件中的联系和关系背景。 〔1 · Threat Detail〕\n- 截至2026年11月，GTIG仍观察到COLD RELIC新的钓鱼行动证据，表明该组织持续活跃。 〔1 · Introduction〕\n\n### 影响范围\n\n- 第一起事件中，COLD RELIC利用超级管理员账户权限，通过批量共享文件至其控制的邮箱账户和直接下载两种方式，下载了整个组织云存储盘的内容。 〔1 · Case Study 1 - Stolen Credentials to Data Exfiltration〕\n- 第二起事件中，COLD RELIC通过冒充第一起事件受害组织的员工，在加密通讯应用上建立联系并发送钓鱼链接，最终获取了组织凭据并批量下载了被入侵用户云盘中的文件。 〔1 · Case Study 2 - Leveraging Previous Compromise - Initial Approach〕\n- COLD RELIC在入侵后注册了恶意MFA设备、通行密钥和MFA备份码以建立长期持久化，并访问电子邮件、聊天和云存储库进行数据收集和外泄。 〔1 · Post-Compromise Activity〕\n\n### 归因与依据\n\n- 美国司法部评估COLD RELIC在俄罗斯联邦安全局（FSB）内运作，该组织以实施复杂的钓鱼和恶意软件活动著称，旨在获取对俄罗斯政府具有战略或政治相关性的信息。 〔1 · Introduction〕\n- GTIG认为，第二起事件中攻击者在加密通讯应用上将个人资料名称更改为一个全新人物，该新身份可能被用于以类似方式继续针对同一职业圈内的其他组织。 〔1 · Post-Compromise Activity〕\n\n### 检测线索\n\n- 针对MFA疲劳攻击，应监控短时间内同一用户多次登录失败或MFA挑战事件后，紧接着来自同一IP地址的成功认证。 〔1 · Detections〕\n- 应针对租户级数据收集或导出（如GWS管理日志中的Customer Takeout Created）生成警报，因为该技术可能导致整个租户数据外泄。 〔1 · Detections〕\n- 应监控用户修改或删除安全警报的行为（如GWS管理日志中的Batch Delete Operation Performed事件），尤其是删除与自身账户相关或关键严重性警报时。 〔1 · Detections〕\n\n### 响应与修复\n\n- GTIG建议在BEC事件响应中，除强制密码重置外，还必须立即撤销所有活动浏览器会话、刷新令牌和授权的第三方OAuth应用权限，并移除任何未经授权的通行密钥、备份码或MFA设备。 〔1 · Remediation and Hardening〕\n- GTIG建议限制来自消费者ISP、VPN和已知住宅代理ASN范围（如AS5650、AS20115）的管理访问，以检测和阻止住宅代理登录。 〔1 · Remediation and Hardening〕\n\n### 证据局限\n\n- GTIG对第二起事件中攻击者新身份用途的判断为“可能”，属于评估性判断而非已确认事实。 〔1 · Post-Compromise Activity〕\n\n### 研判来源\n\n1. Threat Intelligence · COLD RELIC: A Case Study in Impersonation and Compromise\n   https://cloud.google.com/blog/topics/threat-intelligence/cold-relic-a-case-study-in-impersonation-and-compromise",
-      "lang": "zh",
-      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
-      "report_types": [
-        "threat-report"
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:google-threat-intelligence",
-        "archive-analysis",
-        "daily-analysis",
-        "malware",
-        "priority-medium",
-        "rss-sec-stix",
-        "t:cloud",
-        "t:malware",
-        "t:phishing"
-      ],
-      "object_refs": [
-        "attack-pattern--0d8a3fee-aab6-57e0-adae-ed32f016fe94",
-        "attack-pattern--3058a897-edc7-5439-aa5e-3a94b4405f34",
-        "attack-pattern--5c1deea5-94da-515c-ab31-07f7348c993f",
-        "attack-pattern--65293481-b1c6-5421-ac91-85dd893f99a5",
-        "attack-pattern--8d8ce1ff-70fb-5ca5-8e15-7ec71477190e",
-        "attack-pattern--8eaaa415-7447-57f5-9805-d732bde88ec9",
-        "attack-pattern--97d7c015-72d8-5342-afa7-687865021804",
-        "attack-pattern--c7a1ef6e-0cb5-51b1-978b-92a8fb4db3c4",
-        "attack-pattern--da9ba300-9f0f-5f3e-ab0f-8ac8dcbde839",
-        "attack-pattern--e9f04cf4-557e-5696-942f-16d4565340d8",
-        "attack-pattern--ecd45603-f9ac-55c4-951f-c713d8e7c6a8",
-        "attack-pattern--f08fb7d2-2923-5026-90d7-23a411d2448b",
-        "attack-pattern--fb5adb10-bb73-5267-a0a8-7f5339fcd4fe",
-        "identity--5e6b081b-e1d5-5ca3-b51e-606fa4df8268"
-      ],
-      "external_references": [
-        {
-          "source_name": "Threat Intelligence",
-          "url": "https://cloud.google.com/blog/topics/threat-intelligence/cold-relic-a-case-study-in-impersonation-and-compromise"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.002Z"
     },
     {
       "type": "report",
@@ -19647,10 +19360,10 @@
     },
     {
       "type": "report",
-      "id": "report--9a4a2d5a-3859-59a3-b10e-137b73088745",
-      "name": "Optimizely供应链攻击：178家组织网站被注入恶意JavaScript",
-      "published": "2026-11-18T16:48:01.000Z",
-      "description": "2026年11月16日，攻击者利用Optimizely Web Experimentation账户注册流程漏洞，在Project JavaScript字段注入恶意代码，通过Optimizely合法CDN分发至178家组织网站，包括BBC、CNN、Zoom、GitLab、IKEA、HSBC等。注入代码运行约17小时，用于替换加密货币钱包地址、窃取支付卡信息和投递iOS漏洞利用工具。安全研究员Scott Helme检查1,611个Optimizely脚本发现188个被感染。\n\n影响\n攻击者利用Optimizely Web Experimentation平台漏洞，通过合法CDN向BBC、CNN、Zoom、GitLab、HSBC等178家组织网站注入恶意代码，用于替换加密货币钱包地址、窃取支付信息和投递iOS漏洞利用工具。\n\n防御建议\n- 审查Optimizely项目中的自定义JavaScript代码\n- 检查网站是否加载了异常第三方脚本\n- 对受影响时段访问网站的用户进行安全提示\n- 考虑对第三方脚本实施子资源完整性（SRI）和CSP策略\n\n### 时间线\n\n- 2026年11月16日04:21 UTC，Report URI在BBC的Optimizely片段中首次发现注入，距最后一次干净捕获约两小时；攻击者随后于05:23 UTC注册1688360[.]cc，08:10 UTC构建track.js第一版，13:43 UTC加入刷卡模块。 〔2 · How the Optimizely Attack Worked〕\n- 2026年11月16日晚间约20:40至21:10 UTC出现大规模清理，感染脚本从20:56 UTC的169个降至21:52 UTC的1个；Report URI称其观测集合内所有感染片段已于23:11 UTC前清除。 〔2〕\n- Optimizely于2026年11月17日01:21 UTC在X上确认发生安全事件，称漏洞路径已封堵、注入代码已移除；11月17日（周二）进一步确认漏洞位于Experimentation账户注册流程。 〔2 · What Optimizely Has Confirmed〕\n\n### 影响范围\n\n- Scott Helme检查1,611个Optimizely脚本，发现188个被感染，归属178家组织，包括BBC、CNN、Zoom、GitLab、IKEA、HSBC、Salesforce等；此前流传的186个是同一轮扫描的早期数字。 〔2 · Summary〕\n- 恶意代码通过Optimizely自有域名cdn.optimizely.com及有效证书下发，浏览器和多数安全白名单视其为合法；受影响组织无需自身网站或服务器被攻陷即可向访客投递脚本。 〔2 · Summary〕\n- 按行业统计，银行金融32家最多，科技软件23家、零售时尚20家、流媒体娱乐12家、新闻媒体10家；Helme认为真实总数可能更高，因为1,611个脚本并非全部客户。 〔2 · Which Websites Were Affected〕\n- StepSecurity在urlscan.io捕获中发现17个域名存有载荷，包括CNN、BBC、Fox News、Zoom、Salesforce、GitLab等；上榜仅表示其Optimizely脚本被感染，不代表站点自有服务器被入侵。 〔2 · Which Websites Were Affected〕\n- Report URI与Hudson Rock还追踪到11月13日至16日的更早一波攻击，同一行为者的注入脚本经Kissmetrics、StorifyMe和Minute Media的脚本下发，涉及securitybank.com、faz.net等站点。 〔2 · Which Websites Were Affected〕\n\n### 归因与依据\n\n- Optimizely确认攻击者利用其Experimentation账户注册流程中的漏洞，向部分客户项目的Project JavaScript字段写入加载器；公司未公布漏洞技术细节，也未说明注册流程缺陷如何获得既有项目的写权限。 〔2 · What Optimizely Has Confirmed〕\n- Report URI认为事件并非CDN缓存投毒，因为CDN只是原样下发平台内容，指向平台内部写权限；www.optimizely.com和login.optimizely.com的片段同样带有该代码。 〔2 · How the Optimizely Attack Worked〕\n- 独立研究员Amirul Cyber将该活动命名为OPTIMJACK；Optimizely曾于2026年2月确认语音钓鱼导致内部系统被入侵，但公司及研究者均未将其与本次事件关联，操作者身份仍未知。 〔2〕\n\n### 检测线索\n\n- 部分片段内嵌完整恶意代码副本，Hudson Rock在BBC和HSBC UAE脚本中发现相同的24,392字节Base64载荷，在远程下载失败或超过2.5秒时执行，因此仅封堵攻击者域名不足以阻断。 〔2 · How the Optimizely Attack Worked〕\n- 网络团队应封堵1688360[.]cc、webshell[.]lol、5vobauua3ojpklx[.]icu和eil786npto9u5bq[.]icu，并检索11月16日清晨起的代理与CSP日志；客户应检查各项目Project JavaScript及实验自定义代码中的1688360[.]cc、atob(等可疑内容。 〔2 · What Visitors and Site Owners Should Do Now〕\n\n### 响应与修复\n\n- Optimizely表示已封堵漏洞路径、部署修复、移除注入代码、终止活动会话、吊销令牌并重置受影响账户访问权限，还在Cloudflare层阻断注入代码下发，并直接通知受影响客户。 〔2 · What Optimizely Has Confirmed〕\n- CSP仅在Report URI评估的受影响组织中24家（15%）阻止了攻击，68家完全没有策略；允许cdn.optimizely.com无济于事，严格script-src白名单可阻断track.js下载，而strict-dynamic会放行。 〔2 · What Visitors and Site Owners Should Do Now〕\n- Report URI建议客户审查具写权限的用户、API令牌和集成，轮换凭据，将自有表单输入的卡数据及非HttpOnly Cookie中的会话令牌视为已泄露，并评估是否需通知客户。 〔2 · What Visitors and Site Owners Should Do Now〕\n\n### 证据局限\n\n- 尚无证据表明有iPhone通过OPTIMJACK实际被攻陷；Hudson Rock用iOS 18.6和17.5浏览器标识获取了漏洞投递页面，但在无头Chrome中运行，只能证明投递而非利用成功，StepSecurity未获取或分析iOS文件。 〔2 · What the OPTIMJACK Malware Did to Visitors〕\n- 截至11月16日19:25 UTC，Report URI统计攻击者钱包约7,040美元（多为比特币），StepSecurity统计约6,600美元；两者均未涵盖被盗卡数据、Cookie或iOS访问权限。 〔2〕\n- Optimizely未说明注册流程缺陷如何让外部人员获得既有客户项目写权限、受影响客户数量、攻击者首次进入时间，以及是否访问了其持有的客户数据，也未发布漏洞技术说明。 〔2 · What Optimizely Has Confirmed〕\n- Wayback Machine于11月16日08:08:15 UTC捕获的track.js副本早于公开时间线所称08:10 UTC首次构建时间，该捕获与所报26次构建之间的关系尚未确认。 〔1 · Payload Analysis〕\n\n### 研判来源\n\n1. Socket · Optimizely Supply Chain Attack Distributes Malware Across Global Brands\n   https://socket.dev/blog/optimizely-supply-chain-attack\n2. Security – Cyber Kendra · Optimizely Hack Confirmed: 178 Sites Hit, What to Do\n   https://www.cyberkendra.com/2026/11/optimizely-malware-hits-zoom-bbc-cnn-what-to-do.html",
+      "id": "report--96568074-0d52-5686-a984-17f5a773ae57",
+      "name": "Unit 42披露PPLhost技术可绕过Windows PPL保护EDR和LSASS",
+      "published": "2026-12-02T16:52:17.000Z",
+      "description": "Unit 42分析Windows Protected Process Light（PPL）安全机制的有效性，发现可在管理员账户被攻陷时绕过PPL保护的技术，并开发了功能完整的PoC称为PPLhost。PPLhost实现了两种新技术，包括“自带易受攻击服务DLL”（BYOVSDLL），涉及将服务降级到易受攻击版本。PPL旨在保护LSASS和EDR进程，但PPLhost可绕过这些保护。\n\n影响\nPPLhost PoC利用两种新技术（BYOVSDLL和另一种未在摘要中详述的技术）绕过Protected Process Light（PPL）保护，即使攻击者仅获得管理员账户权限，也能篡改EDR和访问LSASS内存，对端点安全构成严重威胁。\n\n防御建议\n- 监控服务DLL降级和异常服务修改行为。\n- 启用针对PPL绕过的检测规则，关注LSASS内存访问异常。\n- 限制管理员权限，实施最小权限原则。\n\n### 时间线\n\n- Unit 42 于 2026 年 12 月 1 日公开发表这项 PPL 绕过研究，文中同时给出 PPLhost 概念验证代码的 GitHub 链接。 〔1 · Summary〕\n- 研究团队在披露前已把发现同步给微软；微软的回应是这些技术需要管理员权限，因此不构成需要发布安全更新的服务边界问题。 〔1 · Executive Summary〕\n\n### 影响范围\n\n- 研究针对的是 Windows 的 PPL 机制本身，目标是 LSASS 与以反恶意软件 PPL 层级运行的 EDR 代理；文章没有给出受影响的 Windows 版本清单，也没有说明在野利用情况。 〔1 · Executive Summary〕\n- 第一种技术 BYOVSDLL 通过把服务降级到存在漏洞的旧版本 DLL 来绕过补丁，从而获得以 PPL 身份篡改 EDR 代理和执行代码的能力。 〔1 · Executive Summary〕\n- 第二种技术 Custom Service Routine 利用自定义的服务入口点实现 LSASS 内存转储，文章将其定性为可用于凭据窃取。 〔1 · Executive Summary〕\n- 在 PoC 验证中，团队成功以 PPL 身份运行 shellcode、转储 LSASS 内存，并终止受保护的 EDR 进程；文中配图举例为 Windows Defender 进程被终止。 〔1〕\n\n### 归因与依据\n\n- BYOVSDLL 的起点是观察到 svchost.exe 可被以 PPL 启动，服务控制管理器依据注册表 LaunchProtected 值决定是否以 PPL 启动服务，设为 2 即可让选定服务以 PPL 运行。 〔1〕\n- 团队选用 Windows Telephony Server 服务的 tapisrv.dll 中一个公开可用的释放后使用（UAF）漏洞利用，并改写为执行 shellcode，因为未签名 DLL 无法载入 PPL 进程。 〔1〕\n- 把旧版存在漏洞的 tapisrv.dll 复制到已更新机器后，因缺少内嵌签名而未被识别为合法签名，团队通过复制并安装旧系统中的已签名有效目录文件解决。 〔1〕\n- 团队还修改了控制服务用户的 ObjectName 值，使服务以 SYSTEM 而非 NetworkService 启动，并把 SeDebugPrivilege 加入 RequiredPrivileges。 〔1〕\n- 第二种技术依赖 svchost.exe 中一项缓解措施：PPL 进程不得使用自定义 ServiceMain；团队通过提供早于该缓解措施的旧版 svchost 二进制绕过，该二进制自带内嵌签名，无需安装目录文件。 〔1〕\n- 团队在 werui.dll 中找到符合所需签名的目标函数 WerUIReportSilentProcessExit，该函数可对进程执行完整内存转储。 〔1〕\n\n### 检测线索\n\n- 文章建议监控对 ServiceDll 及其他关键服务设置的修改，这类敏感服务配置改动会产生可疑遥测。 〔1 · Detection〕\n- 另一条检测线索是从可疑路径启动 svchost.exe，对应第二种技术中自带旧版 svchost 的做法。 〔1 · Detection〕\n- 第三条线索是监控对敏感进程创建句柄的行为，可覆盖针对 LSASS 和 EDR 进程的访问尝试。 〔1 · Detection〕\n\n### 响应与修复\n\n- 微软不认为需要发布安全更新，因此没有官方补丁；文章给出的缓解方向是启用 Credential Guard 并部署针对 PPL 进程相关工具和技术的检测。 〔1 · Mitigations〕\n- Credential Guard 借助基于虚拟化的安全在 VTL 1 中运行 LSAISO，NTLM 哈希与 Kerberos TGT 存放在 LSAISO 而非 LSASS，因此读取 LSASS 内存无法取得这些凭据。 〔1 · Credential Guard〕\n- Palo Alto Networks 称 Cortex XDR 与 XSIAM 通过监控、检测和阻断可疑服务篡改与未授权运行时进程操作，对本文分析的 PPL 利用技术提供多阶段覆盖。 〔1 · Palo Alto Networks Protection and Mitigation〕\n\n### 证据局限\n\n- 文章结论部分承认，PPL 这类安全边界虽未被官方列为关键边界，但对攻防双方都重要，并建议防守方对 PPL 等边界做压力测试。 〔1 · Conclusion〕\n- 所有绕过均以已取得管理员权限为前提，属于实验室 PoC 验证；文章未提供在野攻击者使用 PPLhost 的证据，也未列出具体受影响的 Windows 版本或补丁状态。 〔1 · Executive Summary〕\n\n### 研判来源\n\n1. Unit 42 · Pushing the Boundaries of PPL: EDR Tampering via PPLhost\n   https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost",
       "lang": "zh",
       "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
       "report_types": [
@@ -19658,34 +19371,27 @@
       ],
       "labels": [
         "c:threat-intel",
-        "source:cyberkendra-security",
-        "source:socket-dev",
+        "source:unit42-blog",
         "archive-analysis",
         "daily-analysis",
-        "priority-high",
+        "malware",
+        "priority-medium",
         "rss-sec-stix",
-        "vulnerability",
-        "t:malware",
-        "t:supply-chain",
-        "t:vulnerability"
+        "t:malware"
       ],
       "object_refs": [
-        "identity--5160dd50-3439-56d9-9553-c061f5c1065c",
-        "identity--7b46b8c6-c0d2-5abf-935a-dc85b6f291ca"
+        "identity--e253d3e8-5383-5e99-af6f-52adf5e5633a",
+        "vulnerability--0c38d713-b091-5200-8506-61a19db912e8"
       ],
       "external_references": [
         {
-          "source_name": "Socket",
-          "url": "https://socket.dev/blog/optimizely-supply-chain-attack"
-        },
-        {
-          "source_name": "Security – Cyber Kendra",
-          "url": "https://www.cyberkendra.com/2026/11/optimizely-malware-hits-zoom-bbc-cnn-what-to-do.html"
+          "source_name": "Unit 42",
+          "url": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost"
         }
       ],
       "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.002Z"
+      "created": "2026-12-02T16:52:17.000Z",
+      "modified": "2026-12-02T16:52:17.000Z"
     },
     {
       "type": "report",
@@ -19956,10 +19662,10 @@
     },
     {
       "type": "report",
-      "id": "report--a52ed263-f4d3-5eb7-a32c-6dcb9a4798bd",
-      "name": "Java4Shell（CVE-2026-114938）预认证RCE影响Jira、Jenkins、Keycloak等",
-      "published": "2026-11-18T16:48:01.000Z",
-      "description": "OpenJDK Java 17.0.6及更高版本中的Base64解码器存在内存破坏漏洞CVE-2026-114938（Java4Shell），攻击者可通过发送特制Base64输入触发越界写入，导致未认证远程代码执行。该漏洞影响支持AVX-512 VBMI的x86-64处理器，波及Jira、Confluence、Jenkins、Keycloak等应用。Oracle和OpenJDK已发布修复，CISA敦促立即打补丁，目前尚无在野利用证据。\n\n影响\n该漏洞CVSS 4.0评分9.2，允许未认证攻击者在Jira、Confluence、Jenkins、Keycloak等广泛使用的企业应用中执行任意代码，Oracle和OpenJDK已发布补丁，CISA敦促立即修复。\n\n防御建议\n- 立即将Oracle JDK/OpenJDK升级至已修复版本\n- 对使用受影响Java版本的企业应用（Jira、Jenkins、Keycloak等）优先排查\n- 关注Red Hat等厂商的补丁发布进度\n\n### 时间线\n\n- Cisco Talos 于 2026 年 11 月 17 日发布威胁通告，跟踪 OpenJDK Java 中被称为 Java4Shell 的严重漏洞 CVE-2026-114938。 〔1 · Summary〕\n\n### 影响范围\n\n- Talos 称该漏洞影响运行在支持 AVX-512 VBMI 的 x86-64 CPU 上的 OpenJDK Java 17.0.6 及更高版本，向受影响 JVM 发送畸形 Base64 输入即可触发。 〔1 · Details〕\n- 由于 Intel 与 AMD 的常见处理器均支持 AVX-512 VBMI，潜在受影响系统范围较大，涵盖本地部署与云环境。 〔1 · Details〕\n- 报道称在默认配置下，无需账号即可在 Keycloak、Atlassian Jira、Confluence、JFrog Artifactory、Jenkins 和 PingFederate 上执行任意代码，而 Kafka Broker、Solr、Elasticsearch、Gerrit 和 Spinnaker 则需登录后才能利用。 〔2〕\n- Blackpoint Cyber 研究人员称，在本地使用 Spring Security 的 Spring Boot 应用中，约 2.8 万次携带畸形 Base64 认证值的未认证 HTTP 请求可在约 20 秒持续请求后使 JVM 终止。 〔2〕\n\n### 归因与依据\n\n- CISA 将该漏洞描述为 x86-64 HotSpot JVM Base64 解码器中的内存破坏问题，精心构造的 Base64 输入可导致 JVM 崩溃并实现未认证远程代码执行。 〔2〕\n- Talos 感谢 Calif.io 在公开披露前分享漏洞细节，表明该漏洞由外部研究方报告。 〔1 · Details〕\n- 两家来源对严重性评分不一致：Talos 给出 CVSS 4.0 评分 9.2，The Hacker News 引用的评分为 8.1，且后者将其归类为越界写。 〔2〕\n\n### 检测线索\n\n- Talos 的 Snort 规则可检测与漏洞相关的特定 HTTP 请求字段中的畸形 Base64 数据，订阅用户可用 Snort2 与 Snort3 规则集。 〔1 · Coverage〕\n- Splunk 的 ESCU 预置内容可检测高度编码内容等可疑指标，以及任意命令执行、Web 或应用服务器派生 shell 等后利用场景。 〔1 · Coverage〕\n\n### 响应与修复\n\n- Oracle 与 OpenJDK 已发布该漏洞的补丁，截至报道时没有证据表明漏洞已在野被利用。 〔2〕\n- Talos 建议无法立即打补丁时以禁用 AVX-512 支持的方式启动 JVM 作为主要缓解措施，但该做法仅适用于 x86-64 系统，ARM 处理器可能因此无法启动。 〔1 · Recommendations and guidance〕\n- CISA 建议清点 JDK 与 Java 运行时（包括第三方应用、容器镜像和设备内置的版本），尽快应用 Java 与厂商补丁，并在无法打补丁时限制和校验应用边界的 Base64 输入、实施输入大小限制并限制未认证访问。 〔2〕\n\n### 证据局限\n\n- Talos 表示尚未观察到该漏洞的在野利用，但预计公开披露后探测尝试可能很快出现，并将持续监控。 〔1 · Observed exploitation〕\n- Talos 称漏洞已针对一组 Java 应用成功测试，但随着更多目标被测试和确认，攻击面可能远大于当前已知范围。 〔1 · Details〕\n\n### 研判来源\n\n1. Cisco Talos Blog · CVE-2026-114938: Critical vulnerability in OpenJDK Java\n   https://blog.talosintelligence.com/java4shell\n2. The Hacker News · CISA Urges Immediate Patching of Java4Shell Flaw That Could Allow Remote Code Execution\n   https://thehackernews.com/2026/11/cisa-urges-immediate-patching-of.html",
+      "id": "report--a1b260f5-1439-5ced-9e69-9e5cba3a6046",
+      "name": "WhatsApp强制旧版iOS用户更新，防范基于网站的恶意软件攻击",
+      "published": "2026-12-02T16:52:17.000Z",
+      "description": "WhatsApp敦促Apple iOS用户更新到最新版本，此前发现恶意软件利用旧版iOS漏洞感染iPhone。该漏洞允许恶意软件通过访问恶意网站即可入侵设备，无需下载应用或点击任何内容。WhatsApp正在登出检测到入侵迹象的用户账户，要求更新iOS后才能重新登录，并向使用易受攻击iOS版本的用户显示应用内警告。未来几周内，所有运行易受攻击iOS版本的用户都将被要求更新。\n\n影响\n旧版iOS存在漏洞，用户仅访问恶意网站即可感染恶意软件，无需任何操作。WhatsApp已发现多起恶意软件感染旧版iPhone的实例，并开始强制用户更新iOS，影响大量用户。\n\n防御建议\n- 立即将iPhone更新至最新iOS版本。\n- 企业应通过MDM强制iOS设备合规版本。\n- 监控异常账户登出和重新登录活动。\n\n### 时间线\n\n- 2026年12月1日（周一），WhatsApp负责人Kunal Shah公开呼吁iOS用户更新系统，称旧版iOS的漏洞使恶意软件仅通过访问恶意网站即可入侵iPhone。 〔1〕\n- 2026年12月2日的报道显示，WhatsApp已开始对使用过时iPhone的用户执行登出，该过程将在未来数周内完成，并同样适用于新注册账户。 〔2 · Summary〕\n- WhatsApp警告发布前数日，Telegram CEO Pavel Durov已在X上发出类似警告，称iPhone用户正被大规模入侵，仅打开网站就可能中招。 〔1 · Telegram and Trust Wallet Issued Similar Warnings〕\n\n### 影响范围\n\n- WhatsApp明确表示攻击者利用的不是WhatsApp自身漏洞，而是旧版iPhone操作系统中的安全缺陷，因此影响所有运行易受攻击iOS版本的iPhone用户。 〔2 · Summary〕\n- 报道推测相关威胁可能与Coruna和DarkSword两类iOS漏洞利用套件有关，其中Coruna针对iOS 13.0至17.2.1，DarkSword针对iOS 18.4至18.7。 〔1 · Telegram and Trust Wallet Issued Similar Warnings〕\n- iVerify报告称，截至当时尚未观察到针对iOS 18.7以上设备的成功攻击，但新变种已具备向前兼容的框架。 〔1 · OPTIMJACK Delivers Coruna and DarkSword〕\n\n### 归因与依据\n\n- WhatsApp与Telegram均未披露威胁的具体性质，报道仅以“迹象表明”措辞将其与Coruna、DarkSword关联，属于推测而非确认归因。 〔1 · Telegram and Trust Wallet Issued Similar Warnings〕\n- BleepingComputer报道称，使用这两套漏洞利用的威胁组织包括国家支持的间谍组织UNC6353和UNC6748、商业监控供应商PARS Defense以及以经济动机为主的网络犯罪团伙UNC6691。 〔2 · Summary〕\n- iVerify指出Coruna与DarkSword的泄露是高级间谍软件大规模扩散的关键因素，攻击者通过在线广告、水坑攻击和钓鱼等多种方式投递。 〔1 · iOS Spyware Goes Mainstream〕\n\n### 检测线索\n\n- WhatsApp的处置逻辑以“检测到账户被入侵迹象”为触发条件，对疑似受害账户执行登出，这为判断受影响账户提供了可核对的信号。 〔1〕\n- iVerify披露的一起案例中，某客户组织员工的移动设备在浏览应用内信息流时，因来自ad-track[.]live的恶意Instagram广告被感染，说明广告流量可作为排查线索。 〔1 · iOS Spyware Goes Mainstream〕\n\n### 响应与修复\n\n- WhatsApp采取的措施包括：检测到入侵迹象时登出账户、要求用户更新iOS后才能重新登录、向仍使用易受攻击版本的用户显示应用内警告。 〔1〕\n- WhatsApp表示未来数周内所有运行易受攻击iOS版本的用户即使未被检测到攻击迹象也必须更新，新账户注册同样要求使用已更新的安全iOS版本。 〔1〕\n- WhatsApp建议用户仅使用官方版本、移除不受信任的应用、不打开陌生发件人的文件，并谨慎核查含可疑链接的消息。 〔2 · Summary〕\n\n### 证据局限\n\n- WhatsApp未公开所涉具体iOS漏洞编号，报道中的Coruna、DarkSword关联及受影响版本区间均来自第三方研究，尚不能视为官方确认。 〔2 · Summary〕\n- 报道发布时The Hacker News称已联系WhatsApp寻求置评但尚未获得回复，部分细节可能随后续回应变化。 〔1〕\n\n### 研判来源\n\n1. The Hacker News · WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread\n   https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html\n2. BleepingComputer · WhatsApp blocks logins on iPhones running older iOS versions\n   https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions",
       "lang": "zh",
       "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
       "report_types": [
@@ -19967,34 +19673,36 @@
       ],
       "labels": [
         "c:threat-intel",
-        "source:cisco-talos-blog",
+        "source:bleepingcomputer",
         "source:the-hacker-news",
         "archive-analysis",
         "daily-analysis",
         "priority-high",
         "rss-sec-stix",
         "vulnerability",
-        "t:cloud",
+        "t:malware",
         "t:vulnerability"
       ],
       "object_refs": [
-        "identity--3a49e5c1-37b8-59b6-85b3-088d98346bda",
+        "domain-name--837d3c92-e447-5a55-8c9c-e18f0fd7b424",
         "identity--434d01fd-3775-5527-9fca-ff22a37b90ea",
-        "vulnerability--6b1ade2b-6e52-5cb1-abac-9cb0c0faf683"
+        "identity--ff7db49d-3869-5117-985e-f616dabbe30a",
+        "indicator--17a085fc-cde8-5641-bfe6-e55c69eaad66",
+        "relationship--7685218f-7751-5754-b76b-79a85e94e9f6"
       ],
       "external_references": [
         {
-          "source_name": "Cisco Talos Blog",
-          "url": "https://blog.talosintelligence.com/java4shell"
+          "source_name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html"
         },
         {
-          "source_name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/11/cisa-urges-immediate-patching-of.html"
+          "source_name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions"
         }
       ],
       "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.002Z"
+      "created": "2026-12-02T16:52:17.000Z",
+      "modified": "2026-12-02T16:52:17.000Z"
     },
     {
       "type": "report",
@@ -20637,44 +20345,6 @@
     },
     {
       "type": "report",
-      "id": "report--bc131967-c2f1-5517-aa7a-893a47884511",
-      "name": "Cisco FMC零日漏洞CVE-2026-20131被Interlock勒索软件利用",
-      "published": "2026-11-18T16:48:01.000Z",
-      "description": "Interlock勒索软件运营者利用Cisco Secure Firewall Management Center（FMC）中的CVE-2026-20131（CWE-502不安全反序列化）作为零日漏洞，在Cisco发布修复前持续利用超过五周。该漏洞允许未认证远程攻击者以root权限运行任意Java代码，FMC作为策略推送控制台，一旦被控可影响其管理的所有防火墙设备。\n\n影响\n该漏洞CVSS评分10.0，允许未认证远程攻击者以root权限执行任意Java代码，且已被勒索软件组织利用超过五周，影响管理整个Cisco防火墙集群的核心控制台。\n\n防御建议\n- 立即将Cisco FMC升级至已修复版本\n- 对2026年1月26日后运行过易受攻击软件的FMC进行入侵排查\n- 审查FMC日志中异常Java反序列化请求和未授权访问\n\n### 时间线\n\n- 亚马逊威胁情报的蜜罐网络记录到 Interlock 自 1 月 26 日起利用该漏洞，早于思科 3 月 4 日披露并修复。 〔1 · Summary〕\n- 思科于 3 月 18 日更新公告确认在野利用，CISA 于 3 月 19 日将该漏洞列入 KEV 目录，并要求美国联邦机构在 3 月 22 日前完成处置。 〔1〕\n- Zscaler ThreatLabz 记录到 3 月 6 日、即披露两天后针对美国科技与软件公司的利用尝试，载荷包含 GitHub 上公开的概念验证代码。 〔1〕\n\n### 影响范围\n\n- 该漏洞是 FMC Web 管理界面中的不安全反序列化缺陷（CWE-502），CVSS 评分 10.0，未认证远程攻击者可以 root 权限执行任意 Java 代码；由于 FMC 向全部受管防火墙下发策略，控制该主机即可触达其管理的所有设备。 〔1 · Summary〕\n- CVE 记录列出 6.4 与 7.x 分支至 7.7.11 以及 10.0.0 的 FMC 版本受影响，Secure Firewall ASA 与 Threat Defense 软件不受影响。 〔1 · How the CVE-2026-20131 Attack Works〕\n- SecureLayer7 引用互联网扫描称约 300 至 700 个 FMC 管理界面可从公网访问，该区间取自对同类漏洞的早期研究；截至 10 月 15 日该漏洞 EPSS 评分为 0.432。 〔1〕\n- 亚马逊将活动归因于 Interlock 后统计，教育行业占目标最大份额，其次为工程与建筑、制造、医疗和政府。 〔1 · What Interlock Did After Getting Root〕\n\n### 归因与依据\n\n- 亚马逊通过勒索信、TOR 谈判门户和每个受害者专属的组织标识将活动关联到 Interlock，并通过时间分析以 75% 至 80% 的置信度判断操作者位于 UTC+3 时区。 〔1 · What Interlock Did After Getting Root〕\n- SecureLayer7 称在野载荷的输出格式与公开工具 ysoserial 一致，Zscaler 的检测也使用 ysoserial 签名；但具体 FMC 端点、gadget 链和思科代码修复均未公开，且该机构声明未实际运行漏洞，其序列属于重建。 〔1 · How the CVE-2026-20131 Attack Works〕\n- 思科是在内部安全测试中由 Advanced Security Initiatives Group 自行发现该漏洞，内部编号为 CSCwt14636。 〔1 · How the CVE-2026-20131 Attack Works〕\n\n### 检测线索\n\n- 亚马逊指出文件哈希用处有限，因为 Interlock 会为每个受害者更改文件；其指标包括 1 月的利用源地址 206.251.239[.]164 和支持域名 cherryberry[.]click。 〔1 · What Cisco FMC Admins Should Do Now〕\n- 行为信号更可靠：FMC 向外部主机发出的 HTTP PUT 请求、以 AC ED 00 05 开头的 Web 接口 POST 请求体、不应存在的 HAProxy 或 fail2ban、每五分钟删除日志的 cron 任务、异常的 ScreenConnect 安装及 TCP 45588 监听；思科 Snort 规则 66082 和 66083 覆盖利用流量。 〔1 · What Cisco FMC Admins Should Do Now〕\n- SecureLayer7 提醒不要将思科 7 月公布的 /var/tmp/license.tmp 日志条目当作本漏洞的利用证据，该条目对应 CVE-2026-20079 与 CVE-2026-20316 的活动，本漏洞应以亚马逊的指标清单为准。 〔1 · Why It Is Not the Same Bug as CVE-2026-20079〕\n\n### 响应与修复\n\n- 截至 11 月 15 日，所有受支持的本地部署 FMC 分支均有修复软件，思科已修补其托管的 Security Cloud Control 防火墙管理服务，且未列出任何缓解措施；该漏洞已列入 CISA KEV 并标注已知勒索软件使用。 〔1 · Summary〕\n- 管理员应在 FMC 上运行 show version 并将结果输入思科 Software Checker 获取对应分支的首个修复版本；思科于 7 月 29 日为 7.0、7.2、7.4、7.6、7.7 和 10.0 分支发布热修复，并承诺 9 月中旬发布更全面的加固版本。 〔1 · What Cisco FMC Admins Should Do Now〕\n- 打补丁不能清除入侵者：1 月 26 日至补丁日之间运行过易受影响版本的 FMC 都应按亚马逊指标排查；若发现异常，SecureLayer7 建议轮换 FMC 凭据与受管设备密钥、审查 Active Directory 中的证书注册并向思科 TAC 开案。 〔1 · What Cisco FMC Admins Should Do Now〕\n\n### 研判来源\n\n1. Security – Cyber Kendra · CVE-2026-20131: Cisco FMC RCE Exploited by Interlock\n   https://www.cyberkendra.com/2026/11/cve-2026-20131-cisco-fmc-rce-interlock-ransomware.html",
-      "lang": "zh",
-      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
-      "report_types": [
-        "threat-report"
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:cyberkendra-security",
-        "archive-analysis",
-        "daily-analysis",
-        "priority-critical",
-        "rss-sec-stix",
-        "vulnerability",
-        "t:ransomware",
-        "t:vulnerability"
-      ],
-      "object_refs": [
-        "identity--7b46b8c6-c0d2-5abf-935a-dc85b6f291ca",
-        "vulnerability--1153f83f-1970-5c12-b5bb-da52631001f7",
-        "vulnerability--569bfcd0-73b1-5780-a64a-78de9a6f7eb6",
-        "vulnerability--e4c33138-00b2-500a-bb84-71b55922a81d"
-      ],
-      "external_references": [
-        {
-          "source_name": "Security – Cyber Kendra",
-          "url": "https://www.cyberkendra.com/2026/11/cve-2026-20131-cisco-fmc-rce-interlock-ransomware.html"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.002Z"
-    },
-    {
-      "type": "report",
       "id": "report--be0f1399-69a6-5941-8eb1-4130ac07d65b",
       "name": "AI辅助攻击导致印度银行和金融科技公司发生未授权支付",
       "published": "2026-11-23T16:48:28.000Z",
@@ -20850,42 +20520,6 @@
     },
     {
       "type": "report",
-      "id": "report--c3974b54-b89f-5921-9e63-1ed90e6582b0",
-      "name": "Apache Roller RCE漏洞CVE-2026-129448正被活跃利用",
-      "published": "2026-11-18T16:48:01.000Z",
-      "description": "Apache发布安全更新修复Apache Roller中的严重反序列化漏洞CVE-2026-129448，影响Roller 4.0.0至6.1.4版本。该漏洞允许未认证远程攻击者通过XML-RPC端点执行任意代码，Apache已标记为在野活跃利用，但尚未提供攻击细节。\n\n影响\nApache已确认该漏洞在野被活跃利用，允许未认证远程攻击者通过XML-RPC端点反序列化执行任意代码，且与CVE-2026-82384为同一漏洞。\n\n防御建议\n- 立即将Apache Roller升级至修复版本\n- 限制XML-RPC端点的外部访问\n- 监控Roller服务器异常进程和网络连接\n\n### 时间线\n\n- 2026年11月18日报道，Apache 已发布安全更新修复 Roller 严重漏洞，并称该漏洞正被威胁行为者利用以在受影响服务器上执行代码。 〔1 · Summary〕\n- Apache 在周二发布的安全公告中说明该漏洞的成因与影响范围，公告时间与报道日期（2026年11月18日）相邻。 〔1 · Summary〕\n\n### 影响范围\n\n- 受影响产品为 Apache Roller 4.0.0 至 6.1.4 版本，未经身份认证的远程攻击者可利用不可信数据反序列化执行任意代码。 〔1 · Summary〕\n- 攻击入口是 XML-RPC 端点，该端点在认证请求者之前就接受厂商扩展类型并对其进行反序列化。 〔1 · Summary〕\n- Apache 称该问题与 CVE-2026-82384 是同一漏洞，后者此前仅将 Apache Roller 6.1.5 列为受影响版本。 〔1 · Summary〕\n\n### 归因与依据\n\n- Apache 将该漏洞标记为在野活跃利用，但报道指出尚未公布攻击者身份及已失陷服务器数量。 〔1 · Summary〕\n- 关于正在进行的攻击，Apache 尚未提供细节，包括责任方和受影响服务器数量，因此归因与规模均不明确。 〔1 · Summary〕\n\n### 响应与修复\n\n- 官方修复方案是升级至 Apache Roller 6.1.6 或更高版本，该版本在关闭 XML-RPC 功能后禁用扩展类型并拒绝恶意 XML-RPC 请求。 〔1 · Summary〕\n- 无法立即升级的管理员可临时缓解：在 WEB-INF/web.xml 中将 enabledForExtensions 设为 false、移除 /roller-services/xmlrpc 的 servlet 映射并重启 Roller。 〔1 · Summary〕\n- Apache 指出仅在管理界面关闭 XML-RPC 不足以阻断攻击，因为旧版本会在检查该开关之前先反序列化请求。 〔1 · Summary〕\n\n### 证据局限\n\n- 报道未披露在野攻击的受害者身份、攻击规模或具体利用活动细节，相关判断仅基于 Apache 的“活跃利用”声明。 〔1 · Summary〕\n- Apache Roller 是市场份额远小于现代 CMS 和博客平台的开源 Java 群组博客服务器，这限制了公开可得的受影响面信息。 〔1 · Summary〕\n\n### 研判来源\n\n1. BleepingComputer · Apache warns of Roller RCE vulnerability exploited in attacks\n   https://www.bleepingcomputer.com/news/security/apache-warns-of-roller-rce-vulnerability-exploited-in-attacks",
-      "lang": "zh",
-      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
-      "report_types": [
-        "threat-report"
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:bleepingcomputer",
-        "archive-analysis",
-        "daily-analysis",
-        "priority-high",
-        "rss-sec-stix",
-        "vulnerability",
-        "t:vulnerability"
-      ],
-      "object_refs": [
-        "identity--ff7db49d-3869-5117-985e-f616dabbe30a",
-        "vulnerability--20c022f5-18a3-5f72-bcf0-a35e5b58c1cc",
-        "vulnerability--6c088115-5a29-53aa-81b4-f35eaae8df24"
-      ],
-      "external_references": [
-        {
-          "source_name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/apache-warns-of-roller-rce-vulnerability-exploited-in-attacks"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.002Z"
-    },
-    {
-      "type": "report",
       "id": "report--c5e48669-d679-58f3-912b-ff7f1699cff3",
       "name": "College Board 确认数据泄露，注册与助学金申请系统被访问",
       "published": "2026-11-29T16:47:50.000Z",
@@ -21039,81 +20673,6 @@
       "spec_version": "2.1",
       "created": "2026-11-25T16:48:20.000Z",
       "modified": "2026-11-25T16:48:20.000Z"
-    },
-    {
-      "type": "report",
-      "id": "report--ca54aa8a-e7f0-54ec-bd9d-9adbae28a037",
-      "name": "UAT-12643疑似朝鲜关联组织利用区块链存储C2配置",
-      "published": "2026-11-18T16:48:01.000Z",
-      "description": "Cisco Talos发现疑似朝鲜关联的财务动机威胁组织UAT-12643，其武器库包括Go-based Overlord RAT、Python信息窃取器“Good Game”和多加密货币剪贴板劫持器。该组织可能针对欧洲的加密货币持有者、游戏平台账户所有者和VoIP软件用户。Overlord RAT将加密服务器URL嵌入Solana区块链交易备忘录中，实现C2弹性。\n\n影响\n该组织使用Go-based Overlord RAT、Python信息窃取器和多加密货币剪贴板劫持器，针对加密货币持有者、游戏平台账户和VoIP用户，并通过Solana区块链交易备忘录嵌入加密C2 URL实现弹性指挥控制。\n\n防御建议\n- 监控Solana区块链RPC查询异常出站流量\n- 检测Overlord RAT和Good Game Stealer相关IOC\n- 对加密货币用户和游戏平台账户加强安全意识提示\n\n### 时间线\n\n- Talos于2026年11月18日发布报告，披露其发现与UAT-12643相关的恶意基础设施。 〔1 · Summary〕\n- 2026年6月，安全研究人员报告称疑似朝鲜威胁组织UNK_DeadDrop在早期活动中使用了Overlord RAT。 〔1 · Potential links to North Korea-aligned actors〕\n- 2026年3月，Lazarus APT组织首次被报告使用Solana区块链交易备忘录技术，但当时通过Node.js实现。 〔1 · Potential links to North Korea-aligned actors〕\n- 2026年10月，外部安全研究人员报告称其他威胁组织也在活动中使用Overlord RAT和Solana区块链托管技术。 〔1 · Potential links to North Korea-aligned actors〕\n\n### 影响范围\n\n- 根据诱饵文件名和载荷，攻击者可能针对加密货币持有者、游戏平台账户所有者和VoIP软件用户。 〔1 · Summary〕\n- 载荷的文件收集功能针对英语、法语、西班牙语和葡萄牙语文件名的文档，表明潜在受害者可能位于欧洲。 〔1 · Victimology〕\n- 潜在受害者涵盖多个行业：财务和会计人员（财务对账单诱饵PDF）、消息平台用户（Viber木马化安装程序）、VoIP软电话操作员（microsip文件变体）以及加密货币和游戏用户。 〔1 · Victimology〕\n\n### 归因与依据\n\n- Talos以低置信度评估UAT-12643为朝鲜关联APT，依据是其战术、技术与程序与其他已知朝鲜APT组织存在重叠。 〔1 · Potential links to North Korea-aligned actors〕\n- 本次活动中使用的Overlord RAT变体采用Solana区块链交易备忘录实现C2弹性技术，与Lazarus APT此前使用的方法一致，但实现方式不同（此前为Node.js）。 〔1 · Potential links to North Korea-aligned actors〕\n\n### 检测线索\n\n- 攻击者将恶意文件托管在IP地址41[.]216[.]188[.]11的服务器上，运行Flask文件投递服务（端口8000），支持断点续传，并暴露了根目录。 〔1 · Threat actor infrastructure〕\n- Overlord RAT通过Solana Memo Program将加密C2 URL嵌入区块链交易，RAT模块查找数据字符串长度恰好为43个字符的指令（Base58编码WebSocket URL经AES-256加密后的固定长度）。 〔1 · Overlord’s Solana blockchain C2 URL hosting〕\n\n### 响应与修复\n\n- Talos提供了ClamAV签名检测该威胁，包括Win.Trojan.OverlordRAT-10060615-0、Win.Infostealer.GoodGame-10060617-0等。 〔1 · Coverage〕\n- Snort2和Snort3规则（SID）可检测并阻止该威胁，Snort2 SID为1:67491和1:67490，Snort3 SID为7:75和7:74。 〔1 · Coverage〕\n\n### 证据局限\n\n- Talos未观察到攻击者如何将恶意初始向量文件投递到受害者机器。 〔1 · Initial access vectors〕\n\n### 研判来源\n\n1. Cisco Talos Blog · UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infostealing\n   https://blog.talosintelligence.com/uat-12643-suspected-north-korea-aligned-actor-blends-blockchain-resilience-with-targeted-infostealing",
-      "lang": "zh",
-      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
-      "report_types": [
-        "threat-report"
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:cisco-talos-blog",
-        "archive-analysis",
-        "daily-analysis",
-        "malware",
-        "priority-medium",
-        "rss-sec-stix",
-        "t:credential-theft",
-        "t:malware"
-      ],
-      "object_refs": [
-        "file--10460ff4-c79a-54aa-b04f-83c58d1a8d8a",
-        "file--1c78cae1-40ad-561d-a151-5fd16f1a0751",
-        "file--1feeb6e7-a175-5109-93f4-c2d7d4fc5ce8",
-        "file--85a125f6-aff9-58e7-ad48-0bae08a4b668",
-        "file--a2fffb16-725a-5798-89ca-be0b4ff144a5",
-        "file--b22f1dd9-276d-5413-9552-a1419d114852",
-        "file--c2f419aa-6f88-5139-b711-180e0a9eb901",
-        "file--cbe43621-3998-51de-84e9-cbdcbdff7170",
-        "file--d247f3af-238d-51b4-847d-20fe3ebb66a6",
-        "file--f622fdbb-c3dc-5baf-9744-c673c90f5712",
-        "file--f79ea8a9-8372-5734-a806-b71651faf9ea",
-        "identity--3a49e5c1-37b8-59b6-85b3-088d98346bda",
-        "indicator--06c1f10c-0400-51c0-8553-5bd20bb256db",
-        "indicator--2c517306-66d2-5e8b-b695-ff05f77cb8a0",
-        "indicator--32fc6b9e-fcbd-57a5-a14e-95f54033ebaf",
-        "indicator--3f16f43e-3c29-5499-929f-07aac835cbc4",
-        "indicator--4ad7724d-2584-512c-942a-54874837d9db",
-        "indicator--59199c45-eaf5-5efd-9b80-6cc802ef6ec9",
-        "indicator--5ae10478-4877-56ee-a33d-9bdb02d1c927",
-        "indicator--7462679c-5396-5373-bdb1-c2c0791de27a",
-        "indicator--8c6b7428-75a3-546b-8d59-656ecc8dda99",
-        "indicator--a731cee5-111d-5697-b440-b483808bad96",
-        "indicator--bbc526d1-c4aa-52fc-9600-99eec87c69d0",
-        "indicator--e3d1a0ab-56a8-5bc5-b514-70372236b48b",
-        "ipv4-addr--8b02b5f4-af65-5a96-b09b-7895bb861746",
-        "relationship--143590d1-6298-59e0-b918-fc6d6c8a9289",
-        "relationship--3027afa6-6fd0-5124-a0b1-fa92b1e48af4",
-        "relationship--33fc510f-d7cf-518b-beeb-25b8101298d7",
-        "relationship--5a22405e-313c-58e9-b2d1-3c77738817d7",
-        "relationship--814c184f-2d66-5efd-9e4a-dfc873303070",
-        "relationship--825d3de4-e8b3-5376-b09e-8907f12a8d27",
-        "relationship--aed3ec54-826d-50fb-979e-7f5ed535b386",
-        "relationship--be348376-b353-5c4b-a604-42674607b8e5",
-        "relationship--de2c80d5-5649-5be3-9ecc-b95230e21e76",
-        "relationship--e31b9196-d2c8-56ef-8b98-fedd7fed47df",
-        "relationship--ea948850-595e-5c6f-b428-0bfb6121cd65",
-        "relationship--ebb86896-2207-5ff2-b0e5-63312a6a7e26"
-      ],
-      "external_references": [
-        {
-          "source_name": "Cisco Talos Blog",
-          "url": "https://blog.talosintelligence.com/uat-12643-suspected-north-korea-aligned-actor-blends-blockchain-resilience-with-targeted-infostealing"
-        },
-        {
-          "source_name": "Cisco Talos IOCs",
-          "url": "https://github.com/Cisco-Talos/IOCs/blob/main/2026/11/uat-12643-suspected-north-korea-aligned-actor-blends-blockchain-resilience-with-targeted-infostealing.json"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.002Z"
     },
     {
       "type": "report",
@@ -21576,6 +21135,51 @@
     },
     {
       "type": "report",
+      "id": "report--db1e4ac1-e9d0-5951-9c5d-76821698636b",
+      "name": "Sophos披露ARTEX代理式攻击框架，针对100多家金融组织",
+      "published": "2026-12-02T16:52:17.000Z",
+      "description": "Sophos Counter Threat Unit在2026年11月发现一个暴露运营数据的互联网服务器，关联到名为ARTEX的代理式攻击框架。该框架可执行子域发现、基础设施解析、端口和服务指纹识别、已知漏洞匹配、凭据收集，并尝试利用直至RCE。2026年10月9日至11月11日期间，该活动涉及约100家组织，最多有16个入侵任务并发运行。约80%的命名目标属于金融行业，包括东南亚的支付和银行组织。\n\n影响\nARTEX框架将侦察、漏洞匹配、凭据窃取和远程代码执行（RCE）尝试自动化，显著扩大攻击面并减少人工参与，已针对约100家组织，其中约80%为金融行业，集中在东南亚的支付和银行机构。\n\n防御建议\n- 金融行业组织应加强外部攻击面管理，定期扫描子域和暴露服务。\n- 监控异常的子域发现和端口扫描活动，部署针对自动化侦察的检测规则。\n- 及时修补已知漏洞，尤其是可导致RCE的漏洞，并实施强凭据管理。\n\n### 时间线\n\n- 2026年11月，Sophos Counter Threat Unit 研究人员发现一台暴露在互联网的服务器，其中包含名为 ARTEX 的代理式攻击框架的作战数据。该服务器暴露了正在进行的入侵活动的数据，表明活动至少持续到11月。 〔1 · Summary〕\n- 该活动在10月9日至11月11日期间运行，涉及约100个组织，最多有16个入侵任务并发执行。任务创建分布在26个不同日期，单日新增目标最多12个，数据暴露时仍有3个任务在运行。 〔1 · Summary〕\n\n### 影响范围\n\n- 经归一化后，CTU 识别出103个具名目标组织，其中80%属于金融服务行业，75%具体为数字资产或支付平台。至少14个组织总部位于或主要服务东南亚市场，包括至少7家印度尼西亚支付、电子钱包和数字银行提供商，以及泰国、越南、菲律宾和马来西亚的目标。其他受影响地区包括中东、南亚和西非。 〔1 · Targeting〕\n- 暴露的目录中包含一个6 MB的64位Windows可执行文件，名为 msdtc.exe，被识别为 AdaptixC2 后门。该文件在受害者系统上被观察到，但文件名被改为随机生成的名字。任务数据库和安全发现数据中均未提及该样本或 AdaptixC2 家族，因此暴露的活动记录未记录其对任何目标的使用。 〔1 · Post-exploitation capability〕\n\n### 归因与依据\n\n- CTU 认为证据不足以将活动归因于已知威胁组织。语言痕迹表明操作者的工作语言和工具来源，但不表示隶属关系、赞助或国籍。排除中国大陆IP地址范围既可能反映操作者管理国内法律风险，也可能只是中国开发的安防产品默认附带国内范围防护。 〔1 · Attribution considerations〕\n- CTU 考虑三种假设：国家支持的间谍活动、以经济情报收集为目的；以直接利用或转售访问权限为目的的金融动机行动；或未经授权的研究活动。目标行业和缺乏变现行为可能表明早期金融动机攻击或经济情报收集，但使用商品化C2框架使归因模糊。 〔1 · Attribution considerations〕\n\n### 检测线索\n\n- 该二进制文件用Go编写，从本地修改的源码树构建，保留的依赖元数据揭示其能力：交互式伪终端处理、屏幕捕获、Windows API访问和MessagePack序列化。MessagePack流量有助于识别该家族，因为其他商品化框架使用JSON。 〔1 · Post-exploitation capability〕\n- 防御者应监控与SQL攻击相关的数据库遥测，包括查询中的故意时间延迟构造、由应用服务账户发起的服务器角色成员检查、xp_cmdshell的调用或启用、MySQL用户定义函数的创建以及通过链接服务器关系执行的语句。 〔1 · Conclusion and recommendations〕\n\n### 响应与修复\n\n- Sophos 提供了 Taegis 对策“AdaptixC2 Framework Communication - Outbound”（GUID 4f037d47-0548-455a-a298-a0a5940e6235）以及 Sophos 对策 ATK/AdaptixC2-U 来检测相关活动。ARTEX 博客文章于11月10日发布，列出了更多 Sophos 防护措施。 〔1 · Countermeasures and indicators〕\n- 组织应优先保护Web应用和加强数据库安全，包括权限和审计配置、应用和数据库层的出站可见性、服务器端URL检索验证，以及移除和轮换配置文件和仓库历史中暴露的机密。 〔1 · Conclusion and recommendations〕\n\n### 证据局限\n\n- 在几乎所有案例中，记录的目标止于证明远程代码执行和进入内网。防护措施禁止破坏性行动并将数据库访问限制为读取。CTU 未发现大规模数据外泄、勒索软件部署、破坏性工具、勒索通信或加密货币盗窃的证据。任务数据中唯一记录的持久化 artifact 是一个机会性Web shell。 〔1 · Limitations of available evidence〕\n- CTU 发现一个明确案例表明框架失败：一个针对数字资产组织的工作流自动化平台的高危漏洞发现基于检测版本低于修复版本，但版本号比较错误，检测版本实际高于修复版本，目标从未处于受影响范围。同一发现的证据显示目标正确拒绝了所有三次绕过尝试。 〔1 · Reliability of the framework's self-assessment〕\n\n### 研判来源\n\n1. Sophos Blogs · Access granted: Backstage at an ARTEX financial campaign\n   https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign",
+      "lang": "zh",
+      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
+      "report_types": [
+        "threat-report"
+      ],
+      "labels": [
+        "c:threat-intel",
+        "source:sophos",
+        "archive-analysis",
+        "daily-analysis",
+        "priority-critical",
+        "rss-sec-stix",
+        "vulnerability",
+        "t:credential-theft",
+        "t:vulnerability"
+      ],
+      "object_refs": [
+        "attack-pattern--1775f06c-e409-52ac-9c85-45075925f9e0",
+        "attack-pattern--287ded41-065d-5f8f-b8f9-5201833add60",
+        "attack-pattern--5c1deea5-94da-515c-ab31-07f7348c993f",
+        "attack-pattern--6f03e11f-0a4d-5938-abb7-5031a5a279cf",
+        "attack-pattern--90a3f7f1-d15e-5756-80cb-0f3b84be23b7",
+        "attack-pattern--9e920a62-95f1-5349-8c49-3403b8c4f562",
+        "attack-pattern--ac16fadd-c0cd-5cca-a81d-e877cd43c4e9",
+        "identity--5438778e-0c3b-5d21-9e88-50c4bcc6a89c",
+        "indicator--a2d6c968-35b5-5c4f-9e50-bc71cbb3cf0a",
+        "ipv4-addr--a91faa01-de2f-5a7c-90d6-59f7872d0586",
+        "relationship--e0d01693-6eb3-539c-92e5-457ce127a9bb"
+      ],
+      "external_references": [
+        {
+          "source_name": "Sophos Blogs",
+          "url": "https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-02T16:52:17.000Z",
+      "modified": "2026-12-02T16:52:17.000Z"
+    },
+    {
+      "type": "report",
       "id": "report--dc6aaadd-2d01-5cb2-b2f5-7fd34fbfe60b",
       "name": "Danfoss制冷控制器严重漏洞未修补，已在欧洲超市攻击中被利用",
       "published": "2026-11-26T16:48:06.000Z",
@@ -21930,6 +21534,41 @@
     },
     {
       "type": "report",
+      "id": "report--f7107640-2b72-5b71-a1fb-bef16169ca75",
+      "name": "Google与Anthropic AI发现18年历史的UEFI漏洞可绕过Secure Boot",
+      "published": "2026-12-02T16:52:17.000Z",
+      "description": "Google和Anthropic的AI模型独立发现了EDK II网络启动代码中的关键漏洞CVE-2026-97631，该漏洞已存在18年。攻击者需在机器启动时通过网络访问机器，无需密码，即可在操作系统加载前运行代码。Google研究人员在实验室测试中利用该漏洞使机器绕过Secure Boot启动。代码修复已存在，但携带修复的厂商固件仍在按型号陆续发布。\n\n影响\nCVE-2026-97631存在于EDK II的PXE驱动中，允许攻击者在操作系统加载前通过网络在机器上执行代码，Google研究人员在实验室测试中利用该漏洞绕过了Secure Boot。修复已存在，但厂商固件更新仍在陆续到达。\n\n防御建议\n- 联系硬件厂商获取包含修复的UEFI固件更新。\n- 在可能的情况下，限制网络启动（PXE）的使用或隔离启动网络。\n- 监控异常启动行为和Secure Boot状态变化。\n\n### 时间线\n\n- Google 与 Anthropic 的 AI 模型在 10 月披露前数月各自独立发现 EDK II 网络启动代码中的严重缺陷，两家公司分别于上周和本周一公布相关说明。 〔1〕\n- 维护 EDK II 的 TianoCore 项目于 10 月 22 日发布安全公告，将该缺陷评为 10 分制中的 9.5 分。 〔1〕\n- 两家公司将错误的长度计算追溯到 2008 年 4 月，这是“18 年”说法的依据；此前报道称 16 年，依据是 2010 年 11 月将其带入 IPv6 路径的代码。 〔1〕\n- Google 固件安全团队于 5 月借助基于 Gemini 模型的审查流程发现该缺陷；Anthropic 称其未发布的内部研究模型于 9 月初仅凭代码发现同一缺陷。 〔1〕\n- 原计划 2027 年 1 月协调披露，但 9 月 28 日一名贡献者以公开拉取请求方式描述缺陷及修复，绕过了项目的私密流程。 〔1 · Where the Fixes Stand〕\n\n### 影响范围\n\n- 该缺陷编号 CVE-2026-97631，存在 18 年，攻击者若能在机器网络启动期间访问该机器，即可在操作系统加载前执行代码；Google 研究人员在实验室测试中借此绕过 Secure Boot 启动机器。 〔1〕\n- 缺陷位于 EDK II 的 PXE 驱动，该驱动使机器可通过网络而非本地磁盘加载操作系统，是企业批量部署或重装服务器的常规环节。 〔1〕\n- 攻击无需密码，但必须在机器网络启动的短暂窗口内，利用超大错误消息溢出固定内存缓冲区；必然结果是崩溃导致机器无法启动，执行代码还需了解目标固件构建版本。 〔1〕\n- Red Hat 将该缺陷评为严重，但指出从本地磁盘启动的系统及已在运行的系统不通过此路径暴露；Debian 稳定版仍提供易受攻击的软件包，Ubuntu 各版本仍标记为需评估。 〔1 · Where the Fixes Stand〕\n\n### 归因与依据\n\n- Google 团队构建了概念验证：一小段攻击代码修复被破坏的内存以避免崩溃，随后修补固件的签名检查，最终在 Secure Boot 仍启用的情况下启动了未签名操作系统镜像。 〔1〕\n- Anthropic 称其内部研究模型仅凭代码、无崩溃转储或测试工具指引即发现缺陷，并产出修复、单元测试、向后移植补丁和检测规则，经其研究人员验证后才提交维护者。 〔1〕\n- Holmes-Mitra 称，一个未具名的大型芯片厂商团队也在 5 月至 9 月间独立发现该缺陷，被视为资源充足团队容易重复发现同一缺陷的迹象。 〔1 · Where the Fixes Stand〕\n\n### 检测线索\n\n- 在固件尚未更新时，可采取的措施包括在不需要处关闭 PXE、隔离部署网络，并过滤发往这些网络的超大 ICMP 错误消息；Holmes-Mitra 建议此类过滤，但警告阻断全部 ICMP 会破坏路径 MTU 发现。 〔1 · Where the Fixes Stand〕\n\n### 响应与修复\n\n- 代码修复于 10 月 15 日合并进 EDK II，并于上周随项目稳定版发布；但项目安全公告仍将补丁版本列为“当前未修补”，稳定版发布说明也未提及该缺陷。 〔1 · Where the Fixes Stand〕\n- HPE 已为 ProLiant Gen10 至 Gen12、Synergy、Apollo 和 Alletra 型号发布 11 月 11 日至 13 日的修复 BIOS；Supermicro 按型号列出修复版本，许多旧主板仅按请求提供固件；Microsoft Project Mu 于 10 月 26 日提供带标签的构建。 〔1 · Where the Fixes Stand〕\n- AMD 将其厂商公告评为中危，称该 CVE 属非 AMD 代码，并指引客户向硬件厂商获取 BIOS 更新；Amazon Linux 2 于 10 月 30 日修复，Amazon Linux 2023 不受影响。 〔1 · Where the Fixes Stand〕\n- Anthropic 依据以往 UEFI 披露估计，关键固件修复需 6 至 12 个月甚至更久才能到达已部署机器，并预计此次也需数月，警告“漏洞利用可能远早于更新到达已部署机器”。 〔1 · Where the Fixes Stand〕\n\n### 证据局限\n\n- 两项结果均未覆盖所有服务器：绕过仅针对实验室中的易受攻击固件，代码执行能否在特定机器上成功取决于其固件构建版本。 〔1〕\n- NetworkPkg 自 2023 年中起无指定维护者，TianoCore 在 2 月将其列为最高优先级的无人维护包，说明缺陷长期处于无人负责的代码中。 〔1〕\n- 维护者在补丁审查中称，禁运因“一个错误”而被违反，导致修复被公开；项目正讨论为 AI 发现的缺陷开辟更快通道，一项已获八名审查者批准但尚未合并的政策提案认为，当发现可被廉价重现时保密意义有限。 〔1 · Where the Fixes Stand〕\n\n### 研判来源\n\n1. The Hacker News · Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot\n   https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+      "lang": "zh",
+      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
+      "report_types": [
+        "threat-report"
+      ],
+      "labels": [
+        "c:threat-intel",
+        "source:the-hacker-news",
+        "archive-analysis",
+        "daily-analysis",
+        "priority-medium",
+        "rss-sec-stix",
+        "vulnerability",
+        "t:vulnerability"
+      ],
+      "object_refs": [
+        "identity--434d01fd-3775-5527-9fca-ff22a37b90ea",
+        "vulnerability--51175288-94a8-5dd4-9648-fd9f793f4aa6"
+      ],
+      "external_references": [
+        {
+          "source_name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-02T16:52:17.000Z",
+      "modified": "2026-12-02T16:52:17.000Z"
+    },
+    {
+      "type": "report",
       "id": "report--fb45cbde-1361-5092-b227-da1818fcd3aa",
       "name": "Drupal核心严重RCE漏洞CVE-2026-132165遭活跃利用，CISA列入KEV",
       "published": "2026-11-25T16:48:20.000Z",
@@ -22224,21 +21863,6 @@
         "t:credential-theft",
         "amaterastealer",
         "nativeaot"
-      ],
-      "spec_version": "2.1"
-    },
-    {
-      "type": "url",
-      "id": "url--2e247e21-445a-5972-bbcf-fec86b441b40",
-      "value": "https://webhook.site/d381fd80-ec62-42ad-8f5c-d1b15103c9bb",
-      "x_opencti_labels": [
-        "c:threat-intel",
-        "source:stepsecurity",
-        "t:supply-chain",
-        "t:credential-theft",
-        "t:malware",
-        "t:github-actions",
-        "t:cloud"
       ],
       "spec_version": "2.1"
     },
@@ -22658,6 +22282,21 @@
     },
     {
       "type": "vulnerability",
+      "id": "vulnerability--0c38d713-b091-5200-8506-61a19db912e8",
+      "name": "CVE-2024-26230",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2024-26230",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2024-26230"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-02T16:52:17.000Z",
+      "modified": "2026-12-02T16:52:17.000Z"
+    },
+    {
+      "type": "vulnerability",
       "id": "vulnerability--0cd12da8-e7e5-5461-ac20-2fce6a76b993",
       "name": "CVE-2026-90436",
       "external_references": [
@@ -22700,21 +22339,6 @@
       "spec_version": "2.1",
       "created": "2026-11-26T16:48:06.000Z",
       "modified": "2026-11-26T16:48:06.000Z"
-    },
-    {
-      "type": "vulnerability",
-      "id": "vulnerability--1153f83f-1970-5c12-b5bb-da52631001f7",
-      "name": "CVE-2026-20316",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-20316",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-20316"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
     },
     {
       "type": "vulnerability",
@@ -23063,6 +22687,21 @@
     },
     {
       "type": "vulnerability",
+      "id": "vulnerability--51175288-94a8-5dd4-9648-fd9f793f4aa6",
+      "name": "CVE-2026-97631",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-97631",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-97631"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-02T16:52:17.000Z",
+      "modified": "2026-12-02T16:52:17.000Z"
+    },
+    {
+      "type": "vulnerability",
       "id": "vulnerability--528a73d9-2bbd-5b37-9595-e433d1bf88f4",
       "name": "CVE-2026-98432",
       "external_references": [
@@ -23075,21 +22714,6 @@
       "spec_version": "2.1",
       "created": "2026-11-25T16:48:20.000Z",
       "modified": "2026-11-25T16:48:20.000Z"
-    },
-    {
-      "type": "vulnerability",
-      "id": "vulnerability--569bfcd0-73b1-5780-a64a-78de9a6f7eb6",
-      "name": "CVE-2026-20079",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-20079",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-20079"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
     },
     {
       "type": "vulnerability",
@@ -23285,6 +22909,21 @@
       "spec_version": "2.1",
       "created": "2026-11-21T16:48:06.000Z",
       "modified": "2026-11-21T16:48:06.000Z"
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--69126d8c-c078-5bd8-b09e-87981462cc14",
+      "name": "CVE-2026-136998",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-136998",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-136998"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-02T16:52:17.000Z",
+      "modified": "2026-12-02T16:52:17.000Z"
     },
     {
       "type": "vulnerability",
@@ -23888,6 +23527,21 @@
     },
     {
       "type": "vulnerability",
+      "id": "vulnerability--b0940133-90e4-5051-a934-63266f9959d9",
+      "name": "CVE-2026-137288",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-137288",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-137288"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-02T16:52:17.000Z",
+      "modified": "2026-12-02T16:52:17.000Z"
+    },
+    {
+      "type": "vulnerability",
       "id": "vulnerability--b1e4b25b-8b8f-54a1-8669-446e8f62cb2d",
       "name": "CVE-2026-114205",
       "external_references": [
@@ -23963,6 +23617,21 @@
     },
     {
       "type": "vulnerability",
+      "id": "vulnerability--b8e0e140-9c64-580f-befc-6a984397d218",
+      "name": "CVE-2026-137286",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-137286",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-137286"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-02T16:52:17.000Z",
+      "modified": "2026-12-02T16:52:17.000Z"
+    },
+    {
+      "type": "vulnerability",
       "id": "vulnerability--b8f01805-37b7-551e-80bc-4637b5668e60",
       "name": "CVE-2026-118539",
       "external_references": [
@@ -23975,6 +23644,21 @@
       "spec_version": "2.1",
       "created": "2026-11-21T16:48:06.000Z",
       "modified": "2026-11-21T16:48:06.000Z"
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--b98ad07d-b464-5d72-bcb2-4d64acafc9f1",
+      "name": "CVE-2026-137285",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-137285",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-137285"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-02T16:52:17.000Z",
+      "modified": "2026-12-02T16:52:17.000Z"
     },
     {
       "type": "vulnerability",
@@ -24248,6 +23932,21 @@
     },
     {
       "type": "vulnerability",
+      "id": "vulnerability--e17f1839-525b-5a0d-bd69-c071ee9c1fe7",
+      "name": "CVE-2026-137287",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-137287",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-137287"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-02T16:52:17.000Z",
+      "modified": "2026-12-02T16:52:17.000Z"
+    },
+    {
+      "type": "vulnerability",
       "id": "vulnerability--e18258e3-f2ec-564c-8ef9-80d42af8dae5",
       "name": "CVE-2021-42235",
       "external_references": [
@@ -24260,21 +23959,6 @@
       "spec_version": "2.1",
       "created": "2026-11-28T16:47:58.000Z",
       "modified": "2026-11-28T16:47:58.000Z"
-    },
-    {
-      "type": "vulnerability",
-      "id": "vulnerability--e4c33138-00b2-500a-bb84-71b55922a81d",
-      "name": "CVE-2026-20131",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-20131",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-20131"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-21T16:48:06.000Z",
-      "modified": "2026-11-21T16:48:06.000Z"
     },
     {
       "type": "vulnerability",
