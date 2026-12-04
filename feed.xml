@@ -6,6 +6,151 @@
     <language>zh-CN</language>
     <description>公开来源的中文威胁情报报告、检测线索与厂商指标。</description>
     <item>
+      <guid isPermaLink="false">report--fa1f92c6-6a56-5343-ba70-5cf96bbf4cb7</guid>
+      <title>英国拟禁止医院、学校与关键基础设施支付勒索赎金</title>
+      <link>https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html</link>
+      <pubDate>Fri, 04 Dec 2026 16:48:21 GMT</pubDate>
+      <category>c:threat-intel</category>
+      <category>source:the-hacker-news</category>
+      <category>archive-analysis</category>
+      <category>daily-analysis</category>
+      <category>priority-medium</category>
+      <category>ransomware</category>
+      <category>rss-sec-stix</category>
+      <category>t:ransomware</category>
+      <description>&lt;p&gt;英国政府宣布计划禁止公共部门实体与关键国家基础设施提供者支付勒索赎金，医院、议会与学校将被禁止支付。中型与大型私营组织须在发现攻击后 72 小时内报告，并在 28 天后提交详细报告；其他组织支付赎金后须在 24 小时内通知政府。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;政策变化将影响公共部门与关键基础设施的勒索应对与报告流程。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 更新勒索事件响应与报告流程以匹配时限&lt;br/&gt;- 对公共部门与 CNI 客户开展政策宣导&lt;br/&gt;- 准备赎金支付决策与合规记录机制&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 英国政府于2026年12月4日对外公布该计划，拟禁止公共部门实体和关键国家基础设施提供者向勒索软件团伙支付赎金。报道称相关措施将纳入本月晚些时候公布的国家网络行动计划。 〔1〕&lt;br/&gt;- 报道指出，医院、地方议会和学校将在勒索软件攻击后被禁止支付赎金，同时中大型私营机构将被要求报告攻击事件。这些内容属于尚待正式公布的国家网络行动计划的一部分。 〔1〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 受支付禁令覆盖的实体须在发现勒索软件攻击后72小时内报告，并在28天后提交详细报告；不受禁令覆盖的其他组织则应在支付赎金后24小时内通知政府。 〔1〕&lt;br/&gt;- 报道称，未被强制报告要求覆盖的企业将被鼓励自愿报告事件；过去一年估计有超过300个组织通过其Report Fraud机制报告了此类攻击。 〔1〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- 英国内阁办公室称，针对性禁令将削弱支撑犯罪的牟利商业模式，使关键部门成为吸引力更低的目标；对中大型企业的强制报告要求则旨在为政府、执法和情报机构提供追踪与调查所需信息。 〔1〕&lt;br/&gt;- 英国政府称自2024年以来已制裁63名讲俄语的勒索软件犯罪分子，这些人对英国组织造成数百万美元损失；报道同时称网络攻击每年给英国组织造成近150亿英镑（约194亿美元）损失。 〔1〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- 报道援引数据称，2026年11月记录到超过1100起勒索软件攻击，高于10月的1040起，绝大多数针对企业、政府实体、医疗公司和教育机构。 〔1〕&lt;br/&gt;- 同一时期最活跃的勒索软件团伙被列为N0n（124起）、The Gentlemen（116起）、INC（82起）、Qilin（78起）和PixelLeaks（43起）；美国是受攻击最多的国家（543起），其后为加拿大（60起）、德国（49起）、英国（35起）和印度（31起）。 〔1〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 英国政府表示，支付禁令将配套9000万英镑（约1.165亿美元）投资，用于支持中小企业，使其能够获得国家网络安全中心（NCSC）的专家服务以防御威胁和处置事件。 〔1〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 报道未说明禁令的具体立法形式、生效日期、违规处罚，也未提供任何已确认受害组织或具体事件的细节；上述攻击统计与团伙排名来自报道引用的数据，未在文中给出可独立核验的来源。 〔1〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. The Hacker News · U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs&lt;br/&gt;   https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html&lt;/p&gt;</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">report--dcddbf21-2ff6-57f8-b34d-57fd09933649</guid>
+      <title>Woolworths 数据泄露影响最多 1400 万澳大利亚人</title>
+      <link>https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians</link>
+      <pubDate>Fri, 04 Dec 2026 16:48:21 GMT</pubDate>
+      <category>c:threat-intel</category>
+      <category>source:bleepingcomputer</category>
+      <category>archive-analysis</category>
+      <category>daily-analysis</category>
+      <category>data-breach</category>
+      <category>priority-high</category>
+      <category>rss-sec-stix</category>
+      <description>&lt;p&gt;Woolworths 表示攻击者访问了包含约 1400 万澳大利亚会员与客户记录的数据库，暴露姓名、出生日期、地址、邮箱、电话与 Everyday Rewards 卡号。公司称信用卡信息、银行信息与密码未受影响，新西兰客户未受影响，门店与线上业务正常。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;大规模客户个人信息泄露，涉及姓名、出生日期、地址、联系方式与会员卡号。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 通知并提醒受影响客户防范钓鱼与身份盗用&lt;br/&gt;- 评估会员卡号等标识的滥用风险&lt;br/&gt;- 复核数据库访问控制与监测能力&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 报道日期为 2026 年 12 月 4 日，Woolworths 于当日（文中称“今天”）披露攻击者访问了含最多 1400 万澳大利亚人个人信息的客户数据库。 〔1 · Summary〕&lt;br/&gt;- Woolworths 未说明何时发现此次入侵，也未说明攻击者是否提出赎金要求；记者联系时其发言人未能立即置评。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 泄露数据涉及客户的名、姓、出生日期、地址、电子邮箱、电话号码和 Everyday Rewards 卡号。 〔1 · Summary〕&lt;br/&gt;- 相关数据库约含 1400 万条澳大利亚会员与客户记录，但实际受影响人数仍在评估中，公司称该事件会令客户担忧。 〔1 · Summary〕&lt;br/&gt;- 公司称信用卡信息、银行信息与密码未受影响，新西兰客户不受影响，门店与线上购物可照常进行，也可继续刷卡积分。 〔1 · Summary〕&lt;br/&gt;- 公司表示入侵未影响其运营，门店和网店对客户开放。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- 原文未给出任何攻击者身份、归因证据或置信度，仅称攻击者访问了客户数据库。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 为保护客户数据与积分余额，Woolworths 临时限制了网站和 Everyday Rewards 应用的访问。 〔1 · Summary〕&lt;br/&gt;- 公司称已控制住相关系统，该系统在问题完全解决前保持离线。 〔1 · Summary〕&lt;br/&gt;- Woolworths 已通知澳大利亚网络安全中心（ACSC）和澳大利亚信息专员办公室（OAIC），并与它们及网络安全专家合作调查入侵的完整影响与范围。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 受影响客户的确切数量尚未确定，1400 万是数据库记录数而非已确认受害人数。 〔1 · Summary〕&lt;br/&gt;- Woolworths 未披露发现入侵的时间与是否存在赎金要求，相关关键事实仍未知。 〔1 · Summary〕&lt;br/&gt;- 此次事件发生在澳大利亚第二大零售商 Coles 的另一网络安全事件之后，但两者是否关联尚不清楚。 〔1 · Summary〕&lt;br/&gt;- Woolworths 此前无其他重大公开披露事件，但其子公司 MyDeal 四年前曾发生影响 220 万客户的数据泄露，与本次事件无直接关联证据。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. BleepingComputer · Woolworths discloses data breach affecting up to 14 million Australians&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians&lt;/p&gt;</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">report--c151603c-f5cd-5304-ac67-fc583efa4131</guid>
+      <title>CODESYS Control 严重漏洞可无密码接管工业控制器</title>
+      <link>https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html</link>
+      <pubDate>Fri, 04 Dec 2026 16:48:21 GMT</pubDate>
+      <category>c:threat-intel</category>
+      <category>source:the-hacker-news</category>
+      <category>archive-analysis</category>
+      <category>daily-analysis</category>
+      <category>priority-high</category>
+      <category>rss-sec-stix</category>
+      <category>vulnerability</category>
+      <category>t:vulnerability</category>
+      <description>&lt;p&gt;CVE-2026-127148 为 CODESYS Control 在线服务流量处理组件中的越界写入，攻击者只需网络访问控制器在线服务即可无密码执行代码。26 个受影响产品中 13 个已有 3.5.22.50 修复版本，其余（含 Linux 运行时）等待 4.24.0.0。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;CVSS 9.8，影响多厂商 PLC 运行时，无需用户交互即可在控制器上执行代码。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 对已提供修复的产品升级至 3.5.22.50&lt;br/&gt;- 隔离工业控制器在线服务网络访问&lt;br/&gt;- 跟踪 4.24.0.0 发布并安排剩余产品升级&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 2026年12月3日报道称，CODESYS GmbH 于本周早些时候通过 CERT@VDE 披露该漏洞，CERT@VDE 给出的 CVSS 评分为 9.8。 〔1〕&lt;br/&gt;- 研究方于2026年7月通过 CERT@VDE 将相关发现提交给厂商，目前仍有约30项处于协调披露流程中，完整演讲计划在明年的一次会议上进行。 〔1〕&lt;br/&gt;- CODESYS Visualization 的四个漏洞已在上一周发布的 4.11.0.0 版本中修复，依据是另一份可视化安全公告。 〔1〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 该严重漏洞编号为 CVE-2026-127148，属于处理在线服务流量的两个组件中的越界写入，攻击者无需密码、无需用户交互即可在控制器上执行代码。 〔1〕&lt;br/&gt;- 唯一前提是攻击者能通过网络访问控制器的在线服务接口，即用于编程和管理控制器的接口。 〔1〕&lt;br/&gt;- 受影响产品共26个，分为两组：第一组13个产品（含 Control RTE (SL)、Control Win (SL)、Runtime Toolkit、Gateway、HMI (SL)、Safety SIL2 和 Development System 3）影响版本为 3.0.0.0 至 3.5.22.50 之前。 〔1〕&lt;br/&gt;- 第二组13个产品（含 Control for Linux SL、Linux ARM SL、Raspberry Pi SL、PFC100/PFC200 SL、PLCnext SL、WAGO Touch Panels 600 SL、Virtual Control SL 和 Edge Gateway for Linux）影响版本为 3.5.0.0 至 4.24.0.0 之前。 〔1〕&lt;br/&gt;- 第一组包含安全运行时 CODESYS Safety SIL2 以及开发系统内的仿真运行时，因此工程工作站也在范围内；但该漏洞能否突破已部署且经认证的安全功能尚未得到验证。 〔1〕&lt;br/&gt;- CODESYS Control 被多家设备厂商集成进自有硬件，受影响清单覆盖 Beckhoff CX 控制器、WAGO 触摸屏、PLCnext 平台和树莓派；厂商生态数据称全球有超过1000万台兼容控制器在用，但该数字描述的是生态规模而非易受攻击设备数量。 〔1〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- 该漏洞是 OT 安全公司 Limes Security 公开的 PLC2SHELL 研究项目中最严重的发现，该项目在 CODESYS Control、CODESYS Visualization 和工程组件中发现约40个漏洞，其中11个已获得 CVE 编号。 〔1〕&lt;br/&gt;- 研究人员在 Windows、Linux 和 VxWorks 运行时以及一台实体 Schneider Electric Modicon M241 控制器上演示了代码执行，但全部为实验室工作，且在补丁广泛部署前不公开利用细节。 〔1〕&lt;br/&gt;- CVE 记录同时将 Nozomi Networks 的 Luca Borzacchiello 列为该严重漏洞的发现者之一，与项目研究者 Felix Eberstaller 并列。 〔1〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- CISA 在本周早些时候评估该漏洞时未发现已知利用活动，其漏洞记录将利用状态列为无，并将该漏洞评为可自动化利用。 〔1〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 26个受影响产品中已有13个获得修复版本 3.5.22.50，其余13个（包括基于 Linux 的运行时）需等待计划于本月发布的 4.24.0.0。 〔1〕&lt;br/&gt;- 现有修复（运行时产品 3.5.22.50、Visualization 4.11.0.0）可通过 CODESYS Installer 或厂商下载区安装；Linux 产品运营方本月只能关注 4.24.0.0 的发布。 〔1〕&lt;br/&gt;- 在更新到位前，公告建议用防火墙和网络分段限制在线服务仅对可信系统开放，远程访问使用强认证 VPN，并明确要求不要将 CODESYS 运行时暴露于不可信网络或互联网。 〔1〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 多数受影响运行时随设备厂商固件分发，修复版本需等制造商发布自己的更新才能到达运营方，受监管工厂可能还需重新测试后才能安装。 〔1〕&lt;br/&gt;- 其余10个已公开 CVE 对攻击者要求更高：其中4个与严重漏洞同属一份公告，评分在 4.3 至 7.1 之间，均需已认证账户。 〔1〕&lt;br/&gt;- 另有4个漏洞影响 4.11.0.0 之前的 CODESYS Visualization，其中3个评分 8.8 的漏洞可在工程工作站上执行代码，但需已登录用户操作在线可视化，且攻击者控制工作站信任的运行时或篡改二者连接；第4个为低危本地问题。 〔1〕&lt;br/&gt;- 最后两个漏洞见另一份 Linux 公告，仅影响 Linux 和 QNX 构建的运行时，且需要已认证账户，其中可执行代码的漏洞需要高权限账户。 〔1〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. The Hacker News · Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password&lt;br/&gt;   https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html&lt;/p&gt;</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">report--aeef4875-db47-5ef9-b67b-c5dae828d234</guid>
+      <title>Acronis cPanel/WHM 备份插件漏洞在野利用并进入 CISA KEV</title>
+      <link>https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html</link>
+      <pubDate>Fri, 04 Dec 2026 16:48:21 GMT</pubDate>
+      <category>c:threat-intel</category>
+      <category>source:bleepingcomputer</category>
+      <category>source:the-hacker-news</category>
+      <category>archive-analysis</category>
+      <category>daily-analysis</category>
+      <category>priority-critical</category>
+      <category>rss-sec-stix</category>
+      <category>vulnerability</category>
+      <category>t:cloud</category>
+      <category>t:vulnerability</category>
+      <description>&lt;p&gt;CVE-2026-87887 为 Acronis Backup 插件（cPanel/WHM 与 Plesk）中的不正确授权漏洞，可导致敏感信息泄露。Acronis 称已在有限定向攻击中检测到利用；CISA 将其加入 KEV。受影响版本包括 cPanel/WHM 1.9.3.1031 之前版本与 Plesk 1.8.12.659 之前版本，1.9.4 用户被建议降级至 1.9.3 以应用热修复。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;CISA 已将其列入 KEV，确认存在活跃利用，涉及托管控制面板备份插件，影响面广。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 按厂商指引升级或降级至已修复构建&lt;br/&gt;- 检查备份插件相关敏感信息访问日志&lt;br/&gt;- 关注 CISA KEV 修复时限要求&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 2026年12月4日，CISA将影响cPanel/WHM备份插件及Plesk备份扩展的高危漏洞加入已知被利用漏洞目录，理由是存在在野利用证据。 〔2〕&lt;br/&gt;- Acronis于周四发布公告，称攻击者正在针对cPanel与WHM备份插件利用该安全问题；报道日期为2026年12月4日。 〔1 · Summary〕&lt;br/&gt;- CISA要求联邦文职行政部门机构在2026年12月17日前完成修复，依据为约束性操作指令BOD 26-04。 〔2〕&lt;br/&gt;- 同一产品此前的CVE-2026-87886（CVSS 7.8）也已被实际利用，并于2026年9月16日被加入CISA KEV目录，说明该产品线短期内第二次遭在野攻击。 〔2〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 漏洞编号为CVE-2026-87887，CVSS评分7.5，属高危，成因是授权校验不当，可导致敏感信息泄露。 〔2〕&lt;br/&gt;- 受影响产品为Linux版cPanel与WHM的Acronis Backup插件（低于build 1.9.3.1031）以及Linux版Plesk的Acronis Backup扩展（低于build 1.8.12.659）。 〔2〕&lt;br/&gt;- Plesk扩展的受影响版本为低于build 1.8.12.659，Acronis建议Plesk用户尽快升级到该构建版本。 〔2〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- CISA将此类漏洞描述为恶意网络行为者常用的攻击向量，对联邦企业构成重大风险，但材料未给出具体攻击者归属或置信度评估。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- Acronis建议客户检查保护计划的意外变更以及备份选项中配置的未知pre/post命令，作为潜在失陷迹象。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- Acronis已为cPanel与WHM的Acronis Backup 1.9.3发布热修复；使用1.9.4的用户被建议先降级到1.9.3，再升级到1.9.3.1031，等待1.9.4的修复构建。 〔1 · Summary〕&lt;br/&gt;- CISA虽仅对联邦机构设定强制修复期限，但呼吁包括私营部门在内的所有安全团队修补该漏洞，以抵御持续攻击。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 材料未披露攻击者身份、具体受害目标、利用时间线或入侵指标，也未说明Plesk扩展是否出现实际利用，相关判断只能依赖厂商与CISA的有限表述。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. BleepingComputer · Hackers exploit new Acronis Backup vulnerability in the wild&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks&lt;br/&gt;2. The Hacker News · Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign&lt;br/&gt;   https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html&lt;/p&gt;</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">report--a21a9d53-3ae5-53b6-8d61-98a19c99ffe5</guid>
+      <title>TeamCity On-Premises 认证绕过漏洞遭探测利用</title>
+      <link>https://www.cyberkendra.com/2026/12/cve-2026-136858-teamcity-agent-auth-bypass.html</link>
+      <pubDate>Fri, 04 Dec 2026 16:48:21 GMT</pubDate>
+      <category>c:threat-intel</category>
+      <category>source:cyberkendra-security</category>
+      <category>archive-analysis</category>
+      <category>daily-analysis</category>
+      <category>priority-high</category>
+      <category>rss-sec-stix</category>
+      <category>vulnerability</category>
+      <category>t:credential-theft</category>
+      <category>t:vulnerability</category>
+      <description>&lt;p&gt;CVE-2026-136858 为 TeamCity On-Premises 构建代理注册流程中的严重认证绕过，CVSS 9.1，影响修复版本之前的所有本地部署版本。攻击者只需 HTTP(S) 访问与有效代理 ID 即可冒充代理并收集传入构建的机密；watchTowr 称已见探测。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;无需用户账户即可冒充构建代理并窃取构建机密，watchTowr 已观察到利用尝试。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 升级至 2026.3 或厂商修复版本&lt;br/&gt;- 审计构建代理注册与机密访问日志&lt;br/&gt;- 限制 TeamCity 服务器网络暴露&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- JetBrains 于 2026 年 12 月 2 日（周三）披露 CVE-2026-136858，CVSS v3.1 评分为 9.1。 〔1 · Summary〕&lt;br/&gt;- 安全研究员 Jiawei Guo 于 2026 年 11 月 24 日（周二）私下向 JetBrains 报告该漏洞，距公开披露八天。 〔1 · How the TeamCity Agent Impersonation Flaw Works〕&lt;br/&gt;- 2026 年 12 月 3 日，watchTowr 公开报告称观察到 CVE-2026-136858 的在野利用尝试。 〔1〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 该漏洞影响所有修复版本之前的 TeamCity On-Premises 版本，利用无需 TeamCity 用户账户，仅需 HTTP(S) 访问服务器和有效的 agent ID。 〔1 · Summary〕&lt;br/&gt;- 截至 2026 年 12 月 4 日，修复版本为 TeamCity 2026.1.7、2026.2.3 和 2026.3，并为 2021.2 及以后版本提供独立安全补丁插件；TeamCity Cloud 已由 JetBrains 修复。 〔1 · Summary〕&lt;br/&gt;- TeamCity 2021.2 至 2025.11 版本仍存在漏洞且无固定版本，需升级或安装安全补丁插件；2021.2 之前的版本无插件支持，只能升级。 〔1 · Which TeamCity Versions Fix CVE-2026-136858〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- CVE 记录将该弱点归类为 CWE-639，即通过用户控制键的授权绕过。 〔1 · How the TeamCity Agent Impersonation Flaw Works〕&lt;br/&gt;- Ostorlab 分析补丁后称，修复前服务器会记录不匹配的 agent 授权令牌但不阻止连接；修复增加了 servlet 过滤器，以恒定时间比较存储的令牌并拒绝缺失或不匹配的令牌，但 JetBrains 未确认该描述。 〔1 · How the TeamCity Agent Impersonation Flaw Works〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- JetBrains 建议在 teamcity-server.log（包括容器内日志）中搜索现有 agent 但授权令牌不同的警告，非空令牌值可能表明接管尝试，空令牌为正常行为。 〔1 · What TeamCity Admins Should Do Now〕&lt;br/&gt;- 日志匹配仅为线索而非证据，失败尝试可能不留痕迹；应将命中与 agent 连接历史、源 IP、主机名及其运行的构建关联。 〔1 · What TeamCity Admins Should Do Now〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 无法立即升级时，可在 TeamCity 2021.2 或更高版本安装安全补丁插件；2021.2 之前的服务器无插件选项，需完整升级。 〔1 · What TeamCity Admins Should Do Now〕&lt;br/&gt;- JetBrains 列出网络缓解措施：配置反向代理或其他路径感知访问控制，仅接受来自已知构建 agent IP 地址（包括云 agent 出站地址和 NAT 网关）对 /app/agents 及其子路径的请求；Ostorlab 指出这减少暴露但不修复漏洞。 〔1 · What TeamCity Admins Should Do Now〕&lt;br/&gt;- 安全补丁插件仅修复 CVE-2026-136858，可从管理界面安装而无需重启服务器；2026.2.2 或更高版本设置为自动安装安全补丁的服务器可无需管理员操作接收。 〔1 · Which TeamCity Versions Fix CVE-2026-136858〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- watchTowr 未说明被针对的服务器数量、是否有尝试成功或流量幕后黑手；Cyber Kendra 未发现公开 PoC，且 CVE-2026-136858 在撰写时未列入 CISA 的已知被利用漏洞目录。 〔1〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. Security – Cyber Kendra · CVE-2026-136858: TeamCity Auth Bypass Now Under Attack&lt;br/&gt;   https://www.cyberkendra.com/2026/12/cve-2026-136858-teamcity-agent-auth-bypass.html&lt;/p&gt;</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">report--8236e8a0-067e-514d-b211-b0891275e52f</guid>
+      <title>Veeam Service Provider Console 两个严重漏洞遭活跃利用</title>
+      <link>https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august</link>
+      <pubDate>Fri, 04 Dec 2026 16:48:21 GMT</pubDate>
+      <category>c:threat-intel</category>
+      <category>source:bleepingcomputer</category>
+      <category>archive-analysis</category>
+      <category>daily-analysis</category>
+      <category>priority-critical</category>
+      <category>rss-sec-stix</category>
+      <category>vulnerability</category>
+      <category>t:cloud</category>
+      <category>t:credential-theft</category>
+      <category>t:vulnerability</category>
+      <description>&lt;p&gt;加拿大网络安全中心称，8 月修补的 CVE-2026-58072 与 CVE-2026-58073 正被活跃利用。前者允许低权限攻击者写入任意文件以获得远程代码执行，后者允许未认证攻击者冒充受管代理并获取其凭据；影响 9.2.1.33875 及更早 9 版本，建议升级至 9.3.0.35057。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;已修补漏洞出现活跃利用迹象，且可导致远程代码执行或凭据窃取，影响 MSP 集中管理平台。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 将 Veeam Service Provider Console 升级至 9.3.0.35057&lt;br/&gt;- 排查管理服务器异常文件写入与代理凭据滥用迹象&lt;br/&gt;- 限制管理控制台暴露面并加强访问审计&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- Veeam 于八月发布安全更新，修复 Veeam Service Provider Console 中的两个严重漏洞，并建议升级到 9.3.0.35057 版本。 〔1 · Summary〕&lt;br/&gt;- 加拿大网络安全中心在本周早些时候警告称，攻击者已开始积极利用这两个漏洞；该披露晚于 Veeam 八月的补丁发布。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 受影响产品为基于 Windows 的 Veeam Service Provider Console，这是托管服务提供商用于集中管理和监控 Veeam 备份与灾难恢复操作的平台。 〔1 · Summary〕&lt;br/&gt;- 受影响版本为 9.2.1.33875 及所有更早的 9 系列版本，修复版本为 9.3.0.35057。 〔1 · Summary〕&lt;br/&gt;- 第一个漏洞允许低权限攻击者在管理服务器上写入任意文件，从而实现远程代码执行。 〔1 · Summary〕&lt;br/&gt;- 第二个漏洞允许未认证攻击者冒充受管代理并获取该代理的凭据。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- 两个漏洞编号为 CVE-2026-58072 和 CVE-2026-58073，通过 HackerOne 报告。 〔1 · Summary〕&lt;br/&gt;- 加拿大网络安全中心援引开源报告称这两个漏洞正在野利用，但未给出具体攻击者归属；Veeam 八月公告当时尚未将其标记为在野利用。 〔1 · Summary〕&lt;br/&gt;- Veeam 漏洞常被勒索软件团伙利用，Akira、Fog 和 Frag 等团伙曾武器化 VBR 的 CVE-2024-40711 远程代码执行漏洞。 〔1 · Often targeted by ransomware gangs〕&lt;br/&gt;- Cuba 勒索团伙和以经济动机为主的 FIN7 组织也曾被关联到针对 VBR 安全漏洞的攻击。 〔1 · Often targeted by ransomware gangs〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- Veeam 建议客户将 Service Provider Console 部署升级到 9.3.0.35057 版本以修复这两个漏洞。 〔1 · Summary〕&lt;br/&gt;- 加拿大网络安全中心敦促管理员加固系统以应对在野利用。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 报道未提供具体受害组织、攻击者身份、利用时间线或可验证的日志与主机检测线索，在野利用结论仅基于开源报告。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. BleepingComputer · Hackers now exploiting critical Veeam flaws patched in August&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august&lt;/p&gt;</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">report--7b8dc094-f58c-5251-a8bb-17bf53b6a7cf</guid>
+      <title>vBulletin 严重反序列化漏洞可未认证执行命令</title>
+      <link>https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in</link>
+      <pubDate>Fri, 04 Dec 2026 16:48:21 GMT</pubDate>
+      <category>c:threat-intel</category>
+      <category>source:bleepingcomputer</category>
+      <category>archive-analysis</category>
+      <category>daily-analysis</category>
+      <category>priority-high</category>
+      <category>rss-sec-stix</category>
+      <category>vulnerability</category>
+      <category>t:cloud</category>
+      <category>t:vulnerability</category>
+      <description>&lt;p&gt;CVE-2026-137330（vBulletin2Shell）源于不安全 PHP 反序列化，影响 6.2.2/6.2.3/6.2.4 Patch Level 1 之前版本。修复已于 11 月 19 日随 Patch Level 1 发布；研究者演示了以 Web 服务器账户权限执行命令并回显结果。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;CVSS 9.3，未认证单请求即可执行 PHP 函数或系统命令，论坛软件部署广泛。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 升级至 6.2.2/6.2.3/6.2.4 Patch Level 1&lt;br/&gt;- 排查论坛服务器异常 PHP 进程与命令执行痕迹&lt;br/&gt;- 在边界设备上检测针对 vBulletin 的可疑请求&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 2026年11月19日，vBulletin 6.2.4、6.2.3、6.2.2 的安全版本（Patch Level 1）已部署修复，比公开披露早两周。 〔1 · Summary〕&lt;br/&gt;- 该漏洞于2026年12月3日公开披露。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 漏洞被命名为 vBulletin2Shell，影响 6.2.2 Patch Level 1、6.2.3 Patch Level 1 和 6.2.4 Patch Level 1 之前的 vBulletin 版本。 〔1 · Summary〕&lt;br/&gt;- 该漏洞为未认证远程代码执行，攻击者只需向存在漏洞的服务器发送单个请求即可运行 PHP 函数或操作系统命令。 〔1 · Summary〕&lt;br/&gt;- 研究者演示了以 Web 服务器账户权限执行命令并在响应中返回命令输出，这意味着攻击者可读取论坛配置文件，进而获取私信、邮箱地址和密码哈希等数据库记录。 〔1 · Summary〕&lt;br/&gt;- vBulletin 是用于搭建自托管或云托管在线论坛的商业软件，尽管热度下降，仍支撑数万个在线论坛。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- 漏洞由安全研究员 Duarte Santos 发现，编号 CVE-2026-137330，严重性评分 9.3。 〔1 · Summary〕&lt;br/&gt;- Santos 说明漏洞源于不安全的 PHP 反序列化，vBulletin 处理未认证攻击者提交的数据时未限制可创建的 PHP 对象类型。 〔1 · Summary〕&lt;br/&gt;- Santos 还公开了 CVE-2026-137330 的概念验证利用代码；截至文章撰写时，尚无在野主动利用的报告。 〔1 · Summary〕&lt;br/&gt;- 研究者还私下报告了另外六个影响 vBulletin 的漏洞，其中仅两个被认定为涉及私信的未认证数据泄露问题，编号 CVE-2026-137328 和 CVE-2026-137329。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- CVE-2026-137328 和 CVE-2026-137329 均在 11 月 19 日安全更新中修复，但其余四个修复的状态不明。 〔1 · Summary〕&lt;br/&gt;- 论坛管理员应尽快应用安全更新。 〔1 · Summary〕&lt;br/&gt;- 无法立即安装补丁的管理员被建议使用 Web 应用防火墙拦截对 /ajax/render/contententry_editor 的 POST 请求。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 材料未提供可验证的日志或主机检测线索，也未说明 CVE-2026-137330 的在野利用情况，仅称截至撰写时无相关报告。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. BleepingComputer · Critical vBulletin flaw lets attackers run commands without logging in&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in&lt;/p&gt;</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">report--674365be-49c8-5ac8-a8ac-1261f451a648</guid>
+      <title>YouTube 传播 Roblox 主题恶意扩展窃取会话与凭据</title>
+      <link>https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players</link>
+      <pubDate>Fri, 04 Dec 2026 16:48:21 GMT</pubDate>
+      <category>c:threat-intel</category>
+      <category>source:bleepingcomputer</category>
+      <category>source:checkpoint-research</category>
+      <category>archive-analysis</category>
+      <category>daily-analysis</category>
+      <category>priority-high</category>
+      <category>ransomware</category>
+      <category>rss-sec-stix</category>
+      <category>vulnerability</category>
+      <category>t:cloud</category>
+      <category>t:credential-theft</category>
+      <category>t:malware</category>
+      <description>&lt;p&gt;Check Point 发现超过一千个 YouTube 视频（另一报道称 820 个视频、253 个频道）推广恶意 Roblox 相关 Chrome 扩展，部分视频发布在被劫持频道上。扩展可窃取邮件、消息、社交与 AI 服务的会话 Cookie 及表单数据，并可在浏览器内执行 C2 指令。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;活动规模大、技术信息充分，恶意扩展可窃取多类服务会话 Cookie 并执行 C2 指令。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 排查并移除相关恶意 Chrome 扩展&lt;br/&gt;- 重置可能暴露的会话与账户凭据&lt;br/&gt;- 对终端浏览器扩展实施白名单与审计&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 研究方统计到1075个引流视频，来自334个频道，截至2026年11月23日累计约357万次观看；首批视频出现在2026年1月，数量自2026年5月起随新域名出现而快速增长。 〔1〕&lt;br/&gt;- 另一家媒体在报道中给出的规模为820个视频、253个频道、至少300万次观看，与原始研究数字不一致，公开引用时应以原始报告口径为准并注明差异。 〔2 · Summary〕&lt;br/&gt;- 单个频道在2026年6月27日至9月19日不到三个月内发布12个视频，先后推广同一扩展家族的五个不同域名，说明域名轮换是持续行为。 〔1〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 视频以“多开Roblox账号”为主，兼有着色器、复制游戏与角色服装等诱饵；分析的所有扩展均窃取数据，多数为完整的信息窃取器。 〔1 · Introduction〕&lt;br/&gt;- 62个分析样本中14个（22.6%）仅收集Roblox Cookie（含.ROBLOSECURITY），其余样本收集邮件、社交、金融、AI 服务等更广范围的 Cookie，部分直接导出全部可访问 Cookie。 〔1〕&lt;br/&gt;- 多个样本明确针对 AI 服务会话，包括 ChatGPT、Claude、Gemini、DeepSeek、Kimi；Rbxnity 2.5.0 的域名列表含34个 AI 相关条目，并覆盖 API 管理后台。 〔1〕&lt;br/&gt;- 部分扩展还具备表单抓取能力，可读取用户名、密码、支付卡号、有效期、CVV、持卡人姓名及 OTP 字段，并监控复制、剪切、粘贴事件。 〔1 · From Session Theft to Form Grabbing〕&lt;br/&gt;- 注入脚本按 BIP39 词表检查12/15/18/21/24词序列，搜索网页文本、输入框与存储中的助记词，候选短语连同来源 URL 写入外传压缩包。 〔1 · From Session Theft to Form Grabbing〕&lt;br/&gt;- Windows 启动器组件把收集范围扩展到其他浏览器与配置文件：本地服务用 csc.exe 编译 CookieDump.cs，读取 Chromium 系与 Firefox 的 Cookie 数据库并通过 localhost:17391/cookies 暴露。 〔1〕&lt;br/&gt;- 安装器还会从 multiroblox[.]cc/runtime 下载额外载荷，分析确认其为独立信息窃取器，拥有自己的 C2（rbxroblox[.]net），可截屏并替换剪贴板中的加密货币地址。 〔1〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- 1075个视频中392个（超过三分之一）发布在原本与游戏无关的频道上，如音乐人、汽修店乃至官方警务频道，主题突变是频道被接管的强信号。 〔1〕&lt;br/&gt;- 一名频道主确认账号被劫持：收到付费装备评测的合作邮件后被要求“用 Google 登录”，随后失去整个 Google 账号控制权，显示针对内容创作者的钓鱼是获取频道的手段之一。 〔1〕&lt;br/&gt;- 部分样本界面与功能相似但代码和通信协议差异明显，研究方判断可能存在多个运营者互相复制；打包的 AGENTS.md 与网站代码注释提示开发环节使用了 AI 辅助。 〔1 · Multiple Operators and Signs of AI-Assisted Development〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- Multi Roblox Manager 2.3.0 通过 wss://rbxmulti[.]guru/ws 建立 WebSocket，在 TLS 之上再用 AES-256 加密，密钥以硬编码 RSA 公钥封装，使流量与浏览器开发者工具中内容均不可读。 〔1〕&lt;br/&gt;- C2 可下发 cookies.get/set、history.get（最多1000条 URL）、discord.token.get、http.fetch、storage.sync.merge 及多步链式操作，扩展实际充当受害者浏览器内的远程 HTTP 客户端。 〔1 · Server-Defined Data Collection〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 研究方已将识别出的全部视频举报给 Google，以尝试切断该传播渠道；原文未说明 Google 的处理结果或下架数量。 〔1 · Conclusion〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 研究方明确表示未直接观察到通过窃取 YouTube 会话进一步扩散活动的场景，该推断仅为可能性，不应作为已确认事实引用。 〔1 · Conclusion〕&lt;br/&gt;- 扩展通过开发者模式侧载安装，绕过 Chrome 应用商店审核，且多数样本未被杀毒产品检出，意味着基于商店审核或传统 AV 的防护对此无效。 〔1 · Introduction〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. Check Point Research · Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players&lt;br/&gt;   https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players&lt;br/&gt;2. BleepingComputer · Hackers use 820 YouTube videos to spread Roblox-themed malware&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware&lt;/p&gt;</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">report--47ab953a-6da3-5fac-9f75-2fde87ecd1df</guid>
+      <title>OpenEMR 多个漏洞披露后 24 小时内遭利用</title>
+      <link>https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft</link>
+      <pubDate>Fri, 04 Dec 2026 16:48:21 GMT</pubDate>
+      <category>c:threat-intel</category>
+      <category>source:bleepingcomputer</category>
+      <category>archive-analysis</category>
+      <category>daily-analysis</category>
+      <category>priority-high</category>
+      <category>rss-sec-stix</category>
+      <category>vulnerability</category>
+      <category>t:credential-theft</category>
+      <category>t:vulnerability</category>
+      <description>&lt;p&gt;VulnCheck 蜜罐在 11 月 9 日至 27 日记录 1,053 次针对 OpenEMR 的攻击，来自 7 个国家 14 个 IP，共利用 8 个漏洞，其中 5 个于 11 月 8 日分配编号。首次攻击出现在首批 CVE 发布后一天。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;医疗记录系统漏洞在公开披露后迅速被利用，蜜罐记录超过 1000 次攻击。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 尽快修补 OpenEMR 相关漏洞&lt;br/&gt;- 对暴露的 OpenEMR 实例加强访问控制与日志监控&lt;br/&gt;- 关注凭据窃取与异常登录迹象&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 2026年11月8日，五个漏洞获得编号；其余三个漏洞在当年更早时候已披露。 〔1 · Summary〕&lt;br/&gt;- VulnCheck 记录的首批攻击发生在2026年11月9日，即首批 CVE 发布仅一天后。 〔1 · Summary〕&lt;br/&gt;- 2026年11月9日至11月27日期间，VulnCheck 的蜜罐网络共捕获1053次针对 OpenEMR 的攻击。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 攻击来自7个国家的14个 IP 地址，说明利用活动并非单一来源。 〔1 · Summary〕&lt;br/&gt;- VulnCheck 观察到共8个漏洞被利用，其中5个于11月8日获编号，另3个此前已披露。 〔1 · Summary〕&lt;br/&gt;- 被利用漏洞中攻击次数最多的是 CVE-2026-124469（费用表 SQL 注入），达594次；其余依次为 CVE-2026-124450（168次）、CVE-2026-124490（105次）、CVE-2026-124446（87次）、CVE-2026-24849（56次）、CVE-2026-126443（36次）、CVE-2026-32238（6次）和 CVE-2026-124488（1次）。 〔1 · Summary〕&lt;br/&gt;- OpenEMR 被全球超过10万家医疗机构使用，服务约2亿患者，因此这些漏洞影响的是医疗行业的关键业务系统。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- VulnCheck 称攻击者利用 CVE-2026-124469 和 CVE-2026-32238 投递多架构植入程序，并在权限允许时植入 SSH 后门；该判断来自其蜜罐观测，但报告未给出攻击者身份归属。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- 攻击后的活动主要是窃取凭据和部署 PHP webshell，整个过程耗时不到4分钟，可作为主机侧快速排查的时间窗口参考。 〔1 · Summary〕&lt;br/&gt;- 对于漏洞暴露期间可被公网访问的实例，管理员应检查 VulnCheck 报告中共享的入侵指标，尤其是 webshell 和 SSH 密钥。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 建议升级到当前最新稳定版8.5.0，该版本修复全部8个被利用漏洞，其中5个已在8.3.0中修复。 〔1 · Summary〕&lt;br/&gt;- 若无法立即打补丁，建议管理员限制受影响系统的直接互联网访问作为临时缓解措施。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 尽管攻击针对关键行业且利用持续近一个月，这些漏洞尚未被加入 CISA 的已知被利用漏洞（KEV）目录，官方认定状态仍缺失。 〔1 · Summary〕&lt;br/&gt;- 现有利用证据来自 VulnCheck 的蜜罐观测，报告未说明是否有确认的受害机构或在野失陷案例，因此实验室/蜜罐影响与真实受害者影响需区分。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. BleepingComputer · OpenEMR healthcare software bugs exploited for credential theft&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft&lt;/p&gt;</description>
+    </item>
+    <item>
       <guid isPermaLink="false">report--ddf55ccb-5f13-5d4b-93dd-dcfc84a661d1</guid>
       <title>自主AI代理攻击Perplexity未遂，暴露服务器显示另两家公司被入侵</title>
       <link>https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html</link>
@@ -1668,149 +1813,6 @@
       <category>vulnerability</category>
       <category>t:vulnerability</category>
       <description>&lt;p&gt;Amazon Threat Intelligence披露，疑似中国关联攻击者使用自主AI代理平台Cairn，指示其“获取shell访问”，AI代理独立发现并利用了MONAI Label（0.8.5及更早版本）的路径遍历零日漏洞，获得大学服务器root权限。攻击发生在2026年9月8日至10日，主要针对中国以外东亚教育机构。维护者已在源码中合并修复，但尚无固定版本发布。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;展示了AI代理被用于自动化漏洞发现与利用的新模式，目标为MONAI Label医疗影像服务器，且目前尚无已修复版本可安装。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 排查MONAI Label 0.8.5及更早版本的部署，尤其是默认无登录配置&lt;br/&gt;- 限制医疗影像服务器的网络暴露面并加强访问控制&lt;br/&gt;- 关注MONAI Label修复版本发布并及时升级&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 2026年9月8日至10日，疑似中国关联的攻击者发动了这轮攻击，主要目标是中国境外的东亚教育机构。 〔1 · Summary〕&lt;br/&gt;- 在约48小时的行动中，AI代理用大约11分钟就从梳理应用接口推进到能够向服务器写入文件。 〔2〕&lt;br/&gt;- 维护方于2026年10月19日确认漏洞并在源码中合并修复，但当时没有可安装的修复版本。 〔2〕&lt;br/&gt;- 亚马逊称维护方于11月18日发布安全更新，但另一处报道指出安全公告仍无已修复版本，最新发布版本仍为2024年的0.8.5。 〔1 · Finding and using a zero-day〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 漏洞影响MONAI Label 0.8.5及更早版本，在默认无登录配置下，任何能通过网络访问该服务器的客户端都可触发写入。 〔2〕&lt;br/&gt;- 已确认的受害者为一家大学的服务器，攻击者在该服务器上取得root权限；第二所大学网络被怀疑以同样方式入侵，但未获确认。 〔2〕&lt;br/&gt;- 报告未显示患者影像或记录被窃取、临床系统被触及，也未显示攻击者超出所述大学目标范围。 〔2 · What to Do Now〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- 亚马逊以中等置信度将行动归因于中国关联行为者，依据是简体中文提示词、中国标准时间设置和可能符合中国兴趣的目标选择，但未关联到具名组织或证实政府背景。 〔2〕&lt;br/&gt;- 攻击者仅向AI代理下达“获取shell访问”的目标并选定目标，具体方法由代理自行选择，显示自主代理在漏洞发现与利用中的作用。 〔2〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- 调查线索来自攻击者暴露在互联网上且无密码的Cairn控制面板，其中可见代理的任务设置、提示词和运行历史。 〔2〕&lt;br/&gt;- 建议对曾可达的服务器检查异常的Python启动文件和异常训练任务，这是报告所述攻击路径。 〔2 · What to Do Now〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 由于暂无修复版本，实际措施包括用防火墙和路由规则阻断对MONAI Label服务器的不可信网络访问，而非仅依赖难以猜测的URL。 〔2 · What to Do Now〕&lt;br/&gt;- 应启用默认关闭的认证，并以受限账户而非root运行服务器，同时限制其可写目录。 〔2 · What to Do Now〕&lt;br/&gt;- 不应假定源码构建即安全，需确认其包含10月的修复；源码合并修复不等于可安装的软件包。 〔2 · What to Do Now〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 亚马逊的叙述基于其自身重建，未获独立确认；且行动包含失败案例，单台服务器取得root不应视为所有部署的结果。 〔2 · What to Do Now〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. BleepingComputer · Hackers use autonomous AI tool Cairn to find zero-day, take over server&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/hackers-use-autonomous-ai-tool-cairn-to-find-zero-day-take-over-server&lt;br/&gt;2. The Hacker News · Attackers&amp;#x27; AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access&lt;br/&gt;   https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">report--e4efb268-1826-5584-9078-08febf8c5375</guid>
-      <title>F5发布BIG-IP紧急补丁修复五个严重RCE漏洞</title>
-      <link>https://www.bleepingcomputer.com/news/security/f5-releases-emergency-patches-for-critical-big-ip-rce-flaws</link>
-      <pubDate>Fri, 20 Nov 2026 16:48:05 GMT</pubDate>
-      <category>c:threat-intel</category>
-      <category>source:bleepingcomputer</category>
-      <category>archive-analysis</category>
-      <category>daily-analysis</category>
-      <category>priority-high</category>
-      <category>rss-sec-stix</category>
-      <category>vulnerability</category>
-      <category>t:cloud</category>
-      <category>t:vulnerability</category>
-      <description>&lt;p&gt;F5警告客户修补CVE-2026-121805、CVE-2026-120292、CVE-2026-120285、CVE-2026-116953和CVE-2026-123637，这些栈缓冲区溢出漏洞影响BIG-IP APM和iRules，未认证攻击者可利用其远程执行代码或造成DoS。此外还发布了针对CVE-2026-126822（SAML整数下溢）的高危热修复。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;五个栈缓冲区溢出漏洞均评为严重，未认证攻击者可远程执行任意代码或终止TMM进程，影响BIG-IP APM和iRules等广泛部署的组件。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 立即应用F5发布的安全补丁或工程热修复&lt;br/&gt;- 审查BIG-IP设备配置，限制不必要的网络暴露&lt;br/&gt;- 监控TMM进程异常重启或异常流量&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- F5于周三发布带外热修复，用于修复五个BIG-IP严重漏洞；报道日期为2026年11月20日。 〔1 · Summary〕&lt;br/&gt;- 2026年9月，F5曾修复一个正被在野利用于零日远程代码执行攻击的BIG-IP APM严重漏洞（CVE-2026-94127）。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 五个漏洞编号为CVE-2026-121805、CVE-2026-120292、CVE-2026-120285、CVE-2026-116953和CVE-2026-123637，均为基于栈的缓冲区溢出。 〔1 · Summary〕&lt;br/&gt;- 受影响产品为BIG-IP Access Policy Manager（APM）集中访问管理代理方案和BIG-IP iRules可编程脚本功能。 〔1 · Summary〕&lt;br/&gt;- 五个漏洞均评为严重级别，未认证攻击者可利用其在存在脆弱配置的系统上终止TMM进程并远程执行任意代码。 〔1 · Summary〕&lt;br/&gt;- F5同时为BIG-IP APM SAML高危漏洞CVE-2026-126822发布工程热修复，该漏洞源于整数下溢，可被远程未认证攻击者用于拒绝服务攻击。 〔1 · Summary〕&lt;br/&gt;- F5说明该问题仅涉及数据平面，无控制平面暴露；TMM进程重启期间流量会中断。 〔1 · Summary〕&lt;br/&gt;- Shadowserver目前跟踪超过177,000个BIG-IP实例和逾14,600个带BIG-IP APM指纹的IP地址在线暴露，但不知其中蜜罐或已修补的比例。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- F5未将这些漏洞标记为已被利用，但报道指出网络犯罪和国家背景组织近年常滥用F5漏洞。 〔1 · Summary〕&lt;br/&gt;- CISA自2021年11月以来已将七个F5漏洞标记为在野利用，其中四个还被勒索软件团伙使用。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- F5表示这些漏洞没有缓解措施，建议安全团队在受影响设备上安装周三发布的带外热修复。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 报道未说明暴露实例中多少为蜜罐或已完成修补，暴露数量不等于确认受害。 〔1 · Summary〕&lt;br/&gt;- 五个新漏洞尚无在野利用报告，与既往F5漏洞被利用的情况需区分。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. BleepingComputer · F5 releases emergency patches for critical BIG-IP RCE flaws&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/f5-releases-emergency-patches-for-critical-big-ip-rce-flaws&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">report--d7dca4dc-82ac-5249-9fdd-558b21990895</guid>
-      <title>ARMORY CASTLE利用VMware vCenter零日漏洞CVE-2026-123890</title>
-      <link>https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere</link>
-      <pubDate>Fri, 20 Nov 2026 16:48:05 GMT</pubDate>
-      <category>c:threat-intel</category>
-      <category>source:bleepingcomputer</category>
-      <category>source:cyberkendra-security</category>
-      <category>source:google-threat-intelligence</category>
-      <category>source:rapid7</category>
-      <category>source:the-hacker-news</category>
-      <category>archive-analysis</category>
-      <category>daily-analysis</category>
-      <category>priority-critical</category>
-      <category>rss-sec-stix</category>
-      <category>vulnerability</category>
-      <category>t:cloud</category>
-      <description>&lt;p&gt;Broadcom于11月19日发布VMSA-2026-0009修复CVE-2026-123890，该漏洞位于VMware Directory Service（vmdir），可导致认证绕过。Mandiant/GTIG确认ARMORY CASTLE（原UNC5221）利用该漏洞获取vCenter管理员权限并窃取数据。修复版本包括vCenter 8.0 U3m、9.0.2.0200、9.1.1.0200等。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;该零日漏洞CVSS评分9.8，允许未认证攻击者绕过认证获取管理员权限，且已被与中国关联的威胁组织ARMORY CASTLE自2026年9月起在野利用，影响vCenter 8.0、9.0、9.1及VMware Cloud Foundation等广泛部署。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 立即将vCenter Server、VMware Cloud Foundation及相关产品升级至VMSA-2026-0009列出的修复版本&lt;br/&gt;- 检查vCenter日志中是否存在异常认证绕过或管理员权限滥用迹象&lt;br/&gt;- 限制对vCenter管理界面的网络访问，实施最小权限原则&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- Mandiant与GTIG称，ARMORY CASTLE（原UNC5221）在2026年9月初利用CVE-2026-123890，早于厂商披露和修复两个多月。 〔2 · Summary〕&lt;br/&gt;- Broadcom于2026年11月19日发布VMSA-2026-0009修复该漏洞，同日Mandiant与GTIG公开归因。 〔2 · Summary〕&lt;br/&gt;- 该入侵链条的起点是BeyondTrust Remote Support的另一个零日CVE-2026-102764，CISA于2026年10月16日将其纳入KEV目录。 〔2 · How ARMORY CASTLE Exploited the vCenter Zero-Day〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 漏洞影响vCenter 8.0、9.0、9.1，以及基于其构建的VMware Cloud Foundation、vSphere Foundation和Telco Cloud平台。 〔2 · Summary〕&lt;br/&gt;- 修复版本为9.1.1.0200、9.0.2.0200和8.0 U3m，VCF 5.x通过VCF 5.2.5获得修复，Telco客户被指向KB463116，Broadcom未提供变通方案。 〔2〕&lt;br/&gt;- vCenter 7.0未列入响应矩阵，Broadcom建议按受影响处理并通过扩展支持申请补丁；ESXi主机不受该公告影响。 〔2〕&lt;br/&gt;- 该漏洞与2026年7月修复的vmdir认证绕过CVE-2026-59309是不同问题，BONESAW针对的是一台已修补7月漏洞的vCenter。 〔2 · How ARMORY CASTLE Exploited the vCenter Zero-Day〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- GTIG将活动归因于疑似中国背景的间谍组织ARMORY CASTLE，依据是工具与TTP与既往活动一致，LAZYBONES与先前观测直接重叠。 〔1 · Attribution〕&lt;br/&gt;- BONESAW二进制含2026年7月13日的构建时间戳，早于CVE-2026-59309披露，但报道同时提示构建元数据可在编译前被修改。 〔3〕&lt;br/&gt;- Broadcom公告致谢Mandiant报告该漏洞，但未提及在野利用；Cyber Kendra称撰写时KEV中无CVE-2026-123890条目。 〔2〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- 攻击者用nmap扫描9080、5480和2012端口，其中2012是vCenter SSO的RPC控制接口，也是BONESAW远程利用的关键通道。 〔1 · Move Laterally〕&lt;br/&gt;- 攻击者通过VAMI API的PUT请求/rest/appliance/access/ssh开启SSH，再用新建的本地管理员账户登录，随后又关闭SSH。 〔3〕&lt;br/&gt;- Mandiant建议排查无人创建的vCenter SSO管理员账户、VAMI日志中SSH先开后关的记录，以及高位端口上宣告“SSH-2.0-pulsesecure_23345”的SSH服务。 〔2〕&lt;br/&gt;- BEARBONES在TCP 33992端口建立监听后，攻击者以Administrator身份横向移动到vCenter并创建本地管理员账户。 〔3〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- Broadcom将该vCenter更新定性为紧急变更，建议立即打补丁，并强调7月针对CVE-2026-59309的补丁不提供保护。 〔2〕&lt;br/&gt;- 仅打补丁无法清除已获取SAML签名密钥的攻击者，因为伪造令牌仍有效；若怀疑失陷，应轮换vCenter STS签名证书和全部SSO凭据。 〔2〕&lt;br/&gt;- Mandiant建议用VCSA Hardening &amp;amp; Logging Tool在Photon Linux内核层通过iptables实施默认拒绝和出站过滤，并将内核事件转发至远程SIEM。 〔1 · Remediation and Hardening〕&lt;br/&gt;- Rapid7称Exposure Command、InsightVM和Nexpose对CVE-2026-123890的未认证检查预计在2026年11月20日内容更新中提供。 〔5〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- Mandiant未公布受害者身份，并认为BONESAW可能为更广泛行动而构建，因此其他组织也可能遭到攻击。 〔2 · How ARMORY CASTLE Exploited the vCenter Zero-Day〕&lt;br/&gt;- BONESAW构建时间戳被用作攻击者可能提前掌握漏洞的推测依据，但报道明确提示构建元数据可在编译前被修改，该推断置信度有限。 〔3〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. Threat Intelligence · ARMORY CASTLE Exploits vSphere&lt;br/&gt;   https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere&lt;br/&gt;2. Security – Cyber Kendra · Chinese Hackers Exploited vCenter Zero-Day CVE-2026-123890 Months Before Broadcom Patch&lt;br/&gt;   https://www.cyberkendra.com/2026/11/cve-2026-123890-vcenter-zero-day-exploited.html&lt;br/&gt;3. The Hacker News · China-Linked Hackers Exploit Critical VMware vCenter Zero-Day to Gain Admin Access and Steal Data&lt;br/&gt;   https://thehackernews.com/2026/11/china-linked-hackers-exploit-critical.html&lt;br/&gt;4. BleepingComputer · VMware patches vCenter zero-day exploited in attacks since September&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/vmware-patches-vcenter-zero-day-exploited-in-attacks-since-september&lt;br/&gt;5. Rapid7 Cybersecurity Blog · CVE-2026-123890: Critical Authentication Bypass in VMware vCenter&lt;br/&gt;   https://www.rapid7.com/blog/post/etr-cve-2026-123890-critical-authentication-bypass-vmware-vcenter&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">report--a97782bf-c79e-524e-8803-1c246fbef5b9</guid>
-      <title>ASUS Control Center Express硬编码密钥漏洞（CVSS 10.0）</title>
-      <link>https://www.bleepingcomputer.com/news/security/asus-warns-of-critical-hard-coded-key-flaw-in-control-center-express</link>
-      <pubDate>Fri, 20 Nov 2026 16:48:05 GMT</pubDate>
-      <category>c:threat-intel</category>
-      <category>source:bleepingcomputer</category>
-      <category>archive-analysis</category>
-      <category>daily-analysis</category>
-      <category>priority-medium</category>
-      <category>rss-sec-stix</category>
-      <category>vulnerability</category>
-      <category>t:credential-theft</category>
-      <category>t:vulnerability</category>
-      <description>&lt;p&gt;ASUS发布Control Center Express v1.7.29修复三个严重漏洞：CVE-2026-114202（硬编码加密密钥，CVSS 10.0）可伪造认证令牌获取管理员权限；CVE-2026-114204可伪造会话令牌；CVE-2026-114205可创建管理员账户。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;CVE-2026-114202为最高严重性漏洞，未认证远程攻击者可伪造认证令牌获取管理员权限，影响企业管理控制台及其管理的设备。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 升级至ASUS Control Center Express v1.7.29&lt;br/&gt;- 审查控制台访问日志，排查异常管理员操作&lt;br/&gt;- 限制管理控制台的网络暴露&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 2026年11月19日，华硕发布 Control Center Express v1.7.29，修复三个可导致远程攻击者取得管理控制台及其所管理设备管理权限的严重漏洞。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 三个漏洞中，CVE-2026-114202 为最高严重级别（CVSS 10.0），成因是产品使用了硬编码加密密钥。 〔1 · Summary〕&lt;br/&gt;- 该漏洞允许未认证远程攻击者伪造认证令牌并获得管理员权限，无需任何权限或用户交互。 〔1 · Summary〕&lt;br/&gt;- 第二个漏洞 CVE-2026-114204 同样是硬编码密钥问题，低权限远程攻击者可借此为近期登录过的账户伪造会话令牌。 〔1 · Summary〕&lt;br/&gt;- 第三个漏洞 CVE-2026-114205 是授权缺陷，低权限用户可借此创建管理员账户。 〔1 · Summary〕&lt;br/&gt;- 三个漏洞虽均评为严重，但 CVE-2026-114204 需近期会话前提、CVE-2026-114205 需低权限账户，而 CVE-2026-114202 无任何前提即可获得远程管理访问。 〔1 · Summary〕&lt;br/&gt;- 华硕安全公告称 v1.7.29 之前版本受影响，但 CVE 记录仅列出至 v1.7.27 的受影响版本，v1.7.28 状态不明。 〔1 · Summary〕&lt;br/&gt;- 受影响产品为华硕 Control Center Express，这是 IT 管理员用于监控和远程管理 PC 机群的集中式仪表盘，面向企业和 IT 服务商，支持 200 多款商用、工作站及 Corporate Stable Model 主板。 〔1 · Summary〕&lt;br/&gt;- CVE-2026-126574 影响 Control Center Datacenter 4.0.0.2 及更早版本和 Control Center Enterprise 3.1.0.8 及更早版本。 〔1 · Summary〕&lt;br/&gt;- Armoury Crate 更新修复高危提权漏洞 CVE-2026-112115，影响至 6.7.2（含）的所有版本，低权限本地用户可诱使高权限进程加载恶意库。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 建议受影响用户安装 v1.7.29，随后通过 Select Function → Client Agent Updater 更新受管设备上的代理并核验版本。 〔1 · Summary〕&lt;br/&gt;- 同日华硕还为 Control Center Enterprise 和 Armoury Crate 发布安全更新；其中 CVE-2026-126574 为严重授权缺陷，低权限 Viewer 角色可更改管理员密码并接管账户。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 材料未提供漏洞的在野利用证据、攻击者归因或可验证的日志与主机检测线索，也未说明 v1.7.28 是否受影响。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. BleepingComputer · ASUS warns of critical hard-coded key flaw in Control Center Express&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/asus-warns-of-critical-hard-coded-key-flaw-in-control-center-express&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">report--941455c5-5879-5bfb-a141-99404ad7c5d3</guid>
-      <title>Transport for London数据泄露影响26.5万Oyster卡用户</title>
-      <link>https://www.bleepingcomputer.com/news/security/transport-for-london-breach-exposes-265-000-oyster-card-users-data</link>
-      <pubDate>Fri, 20 Nov 2026 16:48:05 GMT</pubDate>
-      <category>c:threat-intel</category>
-      <category>source:bleepingcomputer</category>
-      <category>archive-analysis</category>
-      <category>daily-analysis</category>
-      <category>data-breach</category>
-      <category>priority-low</category>
-      <category>rss-sec-stix</category>
-      <description>&lt;p&gt;TfL于11月16日发现安全事件，攻击者利用TfL邮件系统发送要求创建账户的邮件，约26.5万Oyster photocard客户的账户信息可能泄露。Oyster photocard网站已下线，TfL正在发送数据泄露通知。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;TfL邮件系统被入侵，向客户发送钓鱼邮件，Oyster photocard网站已下线，影响约26.5万用户。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 提醒受影响用户警惕来自TfL的钓鱼邮件&lt;br/&gt;- 监控与TfL相关的异常账户活动&lt;br/&gt;- 关注TfL后续调查进展&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- TfL于2026年11月16日发现该安全事件，起因是收到客户报告称收到要求其创建账户的邮件，这些邮件因系统被入侵而直接来自TfL的邮件系统。 〔1 · Summary〕&lt;br/&gt;- 相关报道日期为2026年11月19日，此时TfL已公开约26.5万名Oyster photocard客户账户信息可能泄露的情况。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- TfL称约26.5万名Oyster photocard客户可能在数据泄露中暴露账户信息，高于此前估计的25万，且调查尚未完成，数字可能进一步上升。 〔1 · Summary〕&lt;br/&gt;- 泄露通知称可能暴露的数据包括电子邮件地址，以及安全问题及答案。 〔1 · Summary〕&lt;br/&gt;- TfL当前评估认为密码、银行和支付卡信息、行程信息，以及持有Zip Oyster卡的儿童的姓名和出生日期未被泄露。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- TfL表示迄今未发现受影响数据被滥用的证据，说明目前尚无在野滥用迹象，但调查仍在进行。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- 事件由客户报告触发：客户收到要求创建账户的邮件，而这些邮件直接来自TfL邮件系统，表明邮件系统被用于发送相关通知。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- Oyster photocard网站已被下线，TfL正在向受影响个人发送数据泄露通知。 〔1 · Summary〕&lt;br/&gt;- TfL称已控制住事件并联系受影响客户，同时已通知英国信息专员办公室（ICO）。 〔1 · Summary〕&lt;br/&gt;- 收到此前要求创建账户邮件的人应忽略该邮件。 〔1 · Summary〕&lt;br/&gt;- Oyster photocard门户恢复后，所有photocard客户将被要求更改密码、安全问题及答案。 〔1 · Summary〕&lt;br/&gt;- Oyster photocard在出行时仍然有效，需要续卡或查询行程历史的客户仍可联系TfL客户服务办理。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 安全问题及答案的泄露尤其令人担忧，因为这些信息可能被用于账户访问恢复，客户应保持警惕并及时向TfL报告可疑活动。 〔1 · Summary〕&lt;br/&gt;- 若相同安全问题也用于其他网站，应更换为新的问题和答案；同样建议在使用了相同信息的其他服务上更改密码。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. BleepingComputer · Transport for London breach exposes 265,000 Oyster card users&amp;#x27; data&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/transport-for-london-breach-exposes-265-000-oyster-card-users-data&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">report--8c2a1361-7a29-5462-ba0e-370f331f7e1a</guid>
-      <title>PHP发布安全更新修复18个漏洞，含多个严重RCE缺陷</title>
-      <link>https://thehackernews.com/2026/11/php-fixes-7-critical-flaws-including.html</link>
-      <pubDate>Fri, 20 Nov 2026 16:48:05 GMT</pubDate>
-      <category>c:threat-intel</category>
-      <category>source:bleepingcomputer</category>
-      <category>source:the-hacker-news</category>
-      <category>archive-analysis</category>
-      <category>daily-analysis</category>
-      <category>priority-high</category>
-      <category>rss-sec-stix</category>
-      <category>vulnerability</category>
-      <category>t:cloud</category>
-      <category>t:vulnerability</category>
-      <description>&lt;p&gt;PHP团队于11月19日发布安全更新，修复18个漏洞，涉及核心引擎、会话处理、PHP-FPM、CGI等组件。CVE-2026-129289允许未认证攻击者在特定配置下远程执行PHP代码；CVE-2026-115560为输入验证不当可导致RCE；CVE-2026-129182为释放后使用可导致内存破坏。修复版本包括PHP 8.2.36、8.3.37、8.4.28、8.5.13、8.6.0。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;修复的漏洞包括CVE-2026-129289（PHP-FPM请求走私，CVSS 9.2）和CVE-2026-115560（CVSS 9.2）等，可导致未认证远程代码执行，影响所有受支持PHP版本。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 升级至PHP 8.2.36、8.3.37、8.4.28、8.5.13或8.6.0&lt;br/&gt;- 检查nginx/Apache等Web服务器是否复用后端连接到PHP-FPM，必要时调整配置&lt;br/&gt;- 关注phpAfterShell（CVE-2026-126714）相关修复&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- PHP 安全团队在更新发布前一天（周三）发出预警，称即将发布的更新将修复影响所有受支持 PHP 版本的漏洞，最高严重级别为严重。 〔2 · Summary〕&lt;br/&gt;- 安全更新于 2026 年 11 月 19 日（周四）发布，覆盖所有受支持的 PHP 分支，提供 8.5.13、8.4.28、8.3.37 和 8.2.36 版本。 〔2 · Summary〕&lt;br/&gt;- CVE-2026-115560 此前已在 10 月 23 日的信息性公告中披露，涉及特定配置下 PHP 处理会话数据的方式，可能导致远程代码执行。 〔2 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 本次更新共修复 18 个 CVE，涉及 PHP 核心引擎、会话处理、PHP-FPM、CGI 等组件，其中多个严重漏洞可被未认证攻击者用于远程执行代码。 〔2 · Summary〕&lt;br/&gt;- CVE-2026-129289 是 PHP-FPM 请求走私漏洞，CVSS 评分 9.2，影响复用后端连接的 nginx、Apache、HAProxy 和 LSAPI 配置；不复用后端连接的标准 nginx 与 Apache 配置不受影响。 〔2 · Summary〕&lt;br/&gt;- CVE-2026-126714 影响任何运行受影响 PHP 版本并使用文件型会话的应用，攻击需具备对会话数据的影响、写入过程中的中断以及合适的反序列化利用链。 〔1〕&lt;br/&gt;- CVE-2026-129474 仅影响 PHP 8.5 及更高版本，利用依赖应用行为，需要控制足够请求数据影响内存分配、可达的魔术方法调用及相应位置的致命错误。 〔1〕&lt;br/&gt;- CVE-2026-129291 为 PHP-FPM epoll 释放后使用漏洞，CVSS 评分 8.8，可导致本地权限提升，利用需 FPM worker 内本地代码执行、启用 catch_workers_output 的受影响池及 epoll 事件后端等条件。 〔1〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- 安全公司 Aikido 报告称更新修复 18 个 CVE，并指出 CVE-2026-129289 允许未认证攻击者在特定条件下于复用 PHP-FPM 连接的服务器上远程执行 PHP 代码。 〔2 · Summary〕&lt;br/&gt;- Depthfirst 将 CVE-2026-126714 命名为 phpAfterShell，称其为可让远程攻击者在受影响服务器上运行任意代码的严重漏洞；研究人员 Yuhang Wu 解释了中断写入导致会话文件新旧数据混合的机制。 〔1〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- CVE-2026-126714 的利用会留下由新会话序列化数据前缀与旧会话尾部拼接而成的畸形会话文件，随后由 session_start() 加载并反序列化其中的对象。 〔1〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 官方修复版本为 PHP 8.2.36、8.3.37、8.4.28、8.5.13 和 8.6.0，使用 8.2.x 至 8.5.x 的用户被建议升级到各自分支的最新版本。 〔1〕&lt;br/&gt;- 临时缓解措施包括将 session.upload_progress.enabled 设为 0 并重启 PHP worker，以及为 CVE-2026-129289 禁用 Web 服务器与 PHP-FPM 之间的持久后端连接。 〔2 · Summary〕&lt;br/&gt;- Aikido 警告上述缓解措施不能覆盖 11 月更新修复的全部漏洞，并建议确保 PHP-FPM 与 LSAPI 监听器不直接暴露于不可信网络。 〔2 · Summary〕&lt;br/&gt;- 第三方维护者 Ondrej Surý 为可追溯至 PHP 5.6 的已停止支持版本发布了修补包，Aikido 也为 PHP 5.6、7.0、7.1、7.2、7.4 和 8.1 等不受支持版本发布了含回移修复的加固容器镜像。 〔2 · Summary〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- PHP 安全团队指出，被评为严重的漏洞需要非默认配置或不常见的部署环境才能触发，因此实际暴露面取决于具体配置。 〔2 · Summary〕&lt;br/&gt;- 现有材料未提供这些漏洞已在野被利用的证据，也未说明是否存在确认的受害目标，相关风险目前主要基于漏洞性质与配置条件评估。 〔1〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. The Hacker News · PHP Fixes 7 Critical Flaws, Including Bugs That Could Allow Remote Code Execution&lt;br/&gt;   https://thehackernews.com/2026/11/php-fixes-7-critical-flaws-including.html&lt;br/&gt;2. BleepingComputer · PHP security updates fix 18 flaws, including critical RCE bugs&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/php-security-updates-fix-18-flaws-including-critical-rce-bugs&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">report--3426ad36-6872-561a-986d-35a0123a8d9e</guid>
-      <title>ROMULUS ClickFix攻击投递新型RAT</title>
-      <link>https://thehackernews.com/2026/11/romulus-clickfix-attacks-deliver-rat.html</link>
-      <pubDate>Fri, 20 Nov 2026 16:48:05 GMT</pubDate>
-      <category>c:threat-intel</category>
-      <category>source:the-hacker-news</category>
-      <category>archive-analysis</category>
-      <category>daily-analysis</category>
-      <category>malware</category>
-      <category>priority-medium</category>
-      <category>rss-sec-stix</category>
-      <category>t:malware</category>
-      <description>&lt;p&gt;Blackpoint Cyber发现ROMULUS ClickFix投递平台分发一种与CNCMachineRMS相似的新型RAT，通过独立链路分发CNCMachineRMS和Legion Loader，保留ClickFix和签名二进制侧加载技术。攻击还利用ChatGPT自定义GPT引导受害者至恶意站点。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;ROMULUS作为投递服务，通过ClickFix诱饵和签名二进制侧加载分发CNCMachineRMS和Legion Loader，新型RAT可监视用户并控制PC。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 监控ClickFix诱饵和异常DLL侧加载行为&lt;br/&gt;- 阻断已知恶意域名和IP（需结合IOC）&lt;br/&gt;- 对员工进行ClickFix钓鱼手法意识培训&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 2026年11月20日，媒体披露了与ROMULUS ClickFix投递平台相关的新型RAT活动；报道同时提及Forescout上月首次公开记录ROMULUS，以及Huntress上周发布的ClickFix扩展报告。 〔1〕&lt;br/&gt;- Forescout Research于报道前一个月首次公开记录ROMULUS，将其描述为利用ClickFix式诱饵投递Legion Loader等恶意软件家族的投递服务。 〔1〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- Blackpoint Cyber发现ROMULUS通过相互独立的感染链同时分发CNCMachineRMS与LegionLoader，说明该平台并非只投递单一载荷。 〔1〕&lt;br/&gt;- 与ROMULUS相关的ClickFix活动投递一个恶意MSI安装包，由PowerShell命令调用msiexec.exe执行，伪装成Stardock Smart DeElevation Tool并启动DLL侧加载链运行恶意DLL。 〔1〕&lt;br/&gt;- 该恶意DLL负责解码并运行内嵌shellcode以启动CNCMachineRMS，而这一RAT也是通过ChatGPT Custom GPT诱饵投递的同一最终植入体。 〔1〕&lt;br/&gt;- 该木马具备远程桌面控制、屏幕串流、麦克风与摄像头采集、文件管理及系统侦察能力，并可按需运行额外载荷，与攻击者基础设施的通信通过DoH进行。 〔1〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- Blackpoint Cyber研究人员判断ROMULUS很可能作为投递服务运作，在保留ClickFix与签名二进制侧加载手法的同时，通过不同链条分发CNCMachineRMS和Legion Loader。 〔1〕&lt;br/&gt;- 报道指出CNCMachineRMS此前也曾通过另一款名为BabaDeda Loader的加载器、借助合法签名的IBM SPSS IDE可执行文件进行DLL侧加载投递，显示该植入体存在多条投递路径。 〔1〕&lt;br/&gt;- Blackpoint Cyber认为，尽管攻击者不断更换用于分发载荷的应用与加载器，底层恶意软件架构仍是识别关联活动和理解所投递威胁的更一致依据。 〔1〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- 报道提到ROMULUS相关活动还利用ChatGPT Custom GPT将受害者引导至采用ClickFix诱饵的恶意站点，并通过DLL侧加载投递RAT载荷。 〔1〕&lt;br/&gt;- Huntress报告称ClickFix已从简单脚本或加载器投递扩展到建立持久化、支持横向移动及侦察与凭据窃取的复杂攻击链，部分案例使用隐写手法隐藏并在受害主机上重建恶意软件。 〔1〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 报道未提供针对ROMULUS或CNCMachineRMS的具体修复、补丁或清除措施，仅描述投递与载荷行为，修复状态仍不明确。 〔1〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 现有材料主要来自Blackpoint Cyber与Forescout等厂商报告及媒体报道，未给出确认受害组织、受影响地区或具体版本信息，也未见在野受害规模的量化证据。 〔1〕&lt;br/&gt;- 报道将ROMULUS活动与多起其他ClickFix式活动并列叙述，但这些活动是否与ROMULUS属同一运营方并无明确归因证据，需避免混为一谈。 〔1〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. The Hacker News · ROMULUS ClickFix Attacks Deliver RAT That Can Spy on Users and Control PCs&lt;br/&gt;   https://thehackernews.com/2026/11/romulus-clickfix-attacks-deliver-rat.html&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">report--3068d6b6-b597-57f0-a9cd-0a7ba01ef48d</guid>
-      <title>Drupal核心安装程序严重漏洞CVE-2026-132165可致站点被接管</title>
-      <link>https://www.cyberkendra.com/2026/11/cve-2026-132165-drupal-installer-rce.html</link>
-      <pubDate>Fri, 20 Nov 2026 16:48:05 GMT</pubDate>
-      <category>c:threat-intel</category>
-      <category>source:cyberkendra-security</category>
-      <category>archive-analysis</category>
-      <category>daily-analysis</category>
-      <category>priority-high</category>
-      <category>rss-sec-stix</category>
-      <category>vulnerability</category>
-      <category>t:vulnerability</category>
-      <description>&lt;p&gt;Drupal安全团队于11月18日披露CVE-2026-132165，该漏洞位于核心安装程序，未认证攻击者可通过install.php重装站点，Drupal自评风险为Critical（18/25），概念验证已存在。修复版本为10.6.22、11.3.22、11.4.13。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;未认证攻击者可通过install.php重装在线Drupal站点并接管，部分配置下可远程执行代码，影响所有受支持分支。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 立即升级至Drupal 10.6.22、11.3.22或11.4.13&lt;br/&gt;- 限制对install.php的访问，确保安装目录不可写&lt;br/&gt;- 检查站点是否存在异常重装或配置变更&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- Drupal安全团队于2026年11月18日（周三）在安全公告SA-CORE-2026-017中披露该漏洞，并同步发布修复版本。 〔1 · Summary〕&lt;br/&gt;- Horizon3.ai于2026年11月19日发布分析；截至11月20日，Drupal与Horizon3.ai均未报告在野利用。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 漏洞影响所有受支持的Drupal核心分支中低于10.6.22、11.3.22和11.4.13的版本，Drupal自评风险为25分制中的18分（Critical）。 〔1 · Summary〕&lt;br/&gt;- 按公告，10.6.22之前、11.0.0至11.3.22之前、11.4.0至11.4.13之前的核心版本存在漏洞，各分支应分别升级至对应修复版本。 〔1 · Which Drupal Versions Are Affected and Fixed〕&lt;br/&gt;- Drupal 11.2.x及以下、10.5.x及以下以及Drupal 8和9已停止维护，不会获得修复，需迁移到受支持的次版本。 〔1 · Which Drupal Versions Are Affected and Fixed〕&lt;br/&gt;- 攻击无需账号和用户交互，只需能访问install.php；该端点不必暴露于互联网，攻击者可触达的内部、预发布和开发主机同样受影响。 〔1 · How the Drupal Installer Flaw Works〕&lt;br/&gt;- 重装过程以Web服务器权限写入配置并执行安装逻辑，攻击者可借此取得站点管理控制，进而可能在主机上执行代码；公告将其描述为站点接管或远程代码执行。 〔1 · How the Drupal Installer Flaw Works〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- Drupal风险向量为AC:Complex/A:None/CI:All/II:All/E:Proof/TD:Uncommon，即无需认证、可读写全部非公开数据、存在概念验证。 〔1〕&lt;br/&gt;- 评分停留在18分而非20分以上的原因，是Drupal称利用需复杂多步过程且仅特定罕见模块配置可被利用，但Drupal与Horizon3.ai均未说明具体是哪些模块或配置。 〔1〕&lt;br/&gt;- 公告未说明引入该漏洞的Drupal版本，也没有公开与修复相关的提交。 〔1〕&lt;br/&gt;- 漏洞由Anthropic的OSS Scanner发现，编号ANT-2026-GMRPK0BU；公告列出的报告者包括Drupal安全团队的Lee Rowlands等人，修复由十余名安全团队成员完成。 〔1 · Which Drupal Versions Are Affected and Fixed〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- 截至11月20日无在野利用报告：公告未报告实际利用，Horizon3.ai截至11月19日亦未发现，且该漏洞未列入CISA已知被利用漏洞目录。 〔1〕&lt;br/&gt;- “E:Proof”评级表明存在可用的概念验证，但公告未披露利用细节，也无公开利用代码；两个来源均未发布入侵指标、日志特征或暴露站点数量。 〔1〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 唯一修复方式是升级Drupal核心至10.6.22、11.3.22或11.4.13；Composer管理站点可用composer show drupal/core或drush status确认版本，升级后执行drush updatedb并重建缓存。 〔1 · What Drupal Admins Should Do Now〕&lt;br/&gt;- 升级后Drupal建议按指南加固install.php；Horizon3.ai建议在Web服务器配置或站点根目录.htaccess中永久阻止对/core/install.php的公开访问。 〔1 · What Drupal Admins Should Do Now〕&lt;br/&gt;- 若Web服务器无法写入或修改settings.php权限，部分利用路径会被阻断；无法立即升级的管理员可采取加固安装程序与收紧settings.php权限的措施，但两者均被强调为临时缓解而非修复。 〔1 · What Drupal Admins Should Do Now〕&lt;br/&gt;- 加入Drupal Steward（Drupal的Web应用防火墙服务）的站点据公告已受已知攻击向量保护，但Drupal仍建议尽快升级以防出现新攻击向量。 〔1 · What Drupal Admins Should Do Now〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 截至11月20日，美国国家漏洞数据库尚未发布该漏洞的CVSS评分。 〔1 · Summary〕&lt;br/&gt;- 两个来源均未公布入侵指标、日志特征或受影响暴露站点数量，且未说明具体可被利用的模块配置，检测与影响评估依据有限。 〔1〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. Security – Cyber Kendra · Critical Drupal Installer Flaw CVE-2026-132165 Lets Unauthenticated Attackers Take Over Sites&lt;br/&gt;   https://www.cyberkendra.com/2026/11/cve-2026-132165-drupal-installer-rce.html&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">report--229dc530-0f09-5e27-94eb-f36da82af99e</guid>
-      <title>Cisco Expressway严重漏洞CVE-2026-76466遭在野利用</title>
-      <link>https://thehackernews.com/2026/11/hackers-exploit-critical-cisco.html</link>
-      <pubDate>Fri, 20 Nov 2026 16:48:05 GMT</pubDate>
-      <category>c:threat-intel</category>
-      <category>source:the-hacker-news</category>
-      <category>archive-analysis</category>
-      <category>daily-analysis</category>
-      <category>priority-medium</category>
-      <category>rss-sec-stix</category>
-      <category>vulnerability</category>
-      <category>t:vulnerability</category>
-      <description>&lt;p&gt;威胁行为者利用CVE-2026-76466（CVSS 9.8）入侵一家俄罗斯组织，该漏洞源于持久Cookie和客户端证书验证不足，攻击者可连接数据库服务并调用RPC命令以root权限执行任意命令。攻击在PoC公开后不久发生。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;CVSS 9.8，未认证远程攻击者可执行任意操作系统命令，PoC公开后即被用于入侵俄罗斯组织并触及内部网络。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 立即修补Cisco Expressway至最新版本&lt;br/&gt;- 检查Expressway设备是否存在异常RPC调用或root命令执行&lt;br/&gt;- 限制对数据库服务的网络访问&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 2026年10月21日，Cisco 发布了针对该漏洞的修复版本，覆盖 Expressway Series X14 及更早版本（需迁移至已修复版本）和 X15.5.3 及更早版本（升级至 X15.5.20）。 〔1〕&lt;br/&gt;- 2026年11月20日的报道称，攻击者在公开概念验证利用代码发布后不久，即利用该漏洞入侵了一家俄罗斯组织。 〔1〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 该漏洞编号为 CVE-2026-76466，CVSS 评分 9.8，允许具备网络访问能力的未认证远程攻击者以 root 权限在 Cisco Expressway 设备上执行任意操作系统命令。 〔1〕&lt;br/&gt;- 俄罗斯安全公司 F6 称，这是该漏洞首个在野利用案例，攻击者针对运行 Cisco Expressway X15.5.3 的设备取得 root 权限的远程命令执行。 〔1〕&lt;br/&gt;- 攻击者最初攻陷两台面向互联网的 Cisco Expressway 设备，并经由其中一台进入该组织内网中的另外两个集群节点，合计四台设备受影响。 〔1〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- Cisco 说明漏洞成因是使用持久性 cookie，且在集群的 TLS Verify Mode 设为 Enabled 时对客户端证书验证不足，持有 cookie 的攻击者可连接数据库服务并调用特定 RPC 命令。 〔1〕&lt;br/&gt;- F6 分析认为攻击脚本可能借助人工智能工具开发，依据是脚本中存在注释和修复说明；但报道未将攻击归因于任何已知威胁行为者或组织。 〔1〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- F6 公布的检测线索包括受影响设备 Erlang 系统日志（erlang.log）中出现 &amp;quot;wombat@127.0.0.1&amp;quot; 记录。 〔1〕&lt;br/&gt;- 取得 root 权限后，攻击者横向移动，使用自定义 Python 脚本扫描网络、发现可访问的 SMB 资源、与 SQL Server 和 WinRM 交互，并访问 GitLab 仓库以窃取凭据等敏感数据。 〔1〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 建议用户升级至 Cisco Expressway 最新受支持版本，审计环境是否存在入侵迹象，隔离受影响系统，确定攻击范围并阻断可能的横向移动路径。 〔1〕&lt;br/&gt;- F6 指出该事件表明边界设备被攻陷可为攻击者打开通往关键系统的路径，防护应同时包括及时修复漏洞、正确配置网络分段和基础设施监控。 〔1〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 报道未披露受害组织的具体名称与行业细节，仅称其为俄罗斯组织；攻击者身份未确定，脚本由 AI 辅助开发也仅为可能性判断。 〔1〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. The Hacker News · Hackers Exploit Critical Cisco Expressway Flaw, Breach Four Devices and Reach Internal Network&lt;br/&gt;   https://thehackernews.com/2026/11/hackers-exploit-critical-cisco.html&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">report--164fadfe-285a-58f0-ba17-f3b0aaad99a5</guid>
-      <title>Windows 11未修补零日FastUnlock可绕过锁屏和BitLocker</title>
-      <link>https://thehackernews.com/2026/11/new-unpatched-windows-0-day-fastunlock.html</link>
-      <pubDate>Fri, 20 Nov 2026 16:48:05 GMT</pubDate>
-      <category>c:threat-intel</category>
-      <category>source:cyberkendra-security</category>
-      <category>source:the-hacker-news</category>
-      <category>archive-analysis</category>
-      <category>daily-analysis</category>
-      <category>priority-medium</category>
-      <category>rss-sec-stix</category>
-      <category>vulnerability</category>
-      <category>t:vulnerability</category>
-      <description>&lt;p&gt;研究者Chaotic Eclipse（又名Nightmare-Eclipse/MSNightmare）在GitHub发布FastUnlock，利用Narrator在锁定账户上下文中的界面处理缺陷，以WsiAccount身份运行代码。ThreatLocker测试确认其有效，但仅获得受限账户权限，非管理员。截至11月19日无CVE、无微软公告或修复，未发现实际攻击使用。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;该技术利用内置Narrator屏幕阅读器，物理访问者可绕过锁屏运行程序，研究者声称可突破BitLocker，目前无CVE和微软修复。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 关注微软后续修复公告&lt;br/&gt;- 限制物理访问，确保设备放置在安全区域&lt;br/&gt;- 评估BitLocker与锁屏策略的额外防护措施&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 2026年11月19日，FastUnlock尚无CVE编号，微软也未发布公告或修复。 〔1 · Summary〕&lt;br/&gt;- 2026年11月20日的报道称，该技术于前一日（11月19日）由使用MSNightmare和Nightmare Eclipse化名的研究者发布，端点安全公司ThreatLocker同日测试并确认可用。 〔2〕&lt;br/&gt;- 研究者称从发现漏洞到突破安装了2026年11月补丁星期二更新的Windows 11 26H2 BitLocker加密机器仅用五分钟，且在所有测试机器上结果一致；未测试包括Windows 10在内的其他版本。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- FastUnlock需要物理接触，且电脑上至少有一个与在线微软账户关联的账户；无人使用微软账户登录的机器不满足研究者所述条件。 〔1 · Summary〕&lt;br/&gt;- ThreatLocker测试中，攻击者可从锁屏运行程序，但仅获得被识别为WSIAccount的受限账户，并非管理员账户。 〔2〕&lt;br/&gt;- 报道指出，在TPM自动解锁BitLocker的常见配置下，锁屏出现时磁盘已可读，因此该绕过在此时生效；但它并未破解加密或恢复密钥。 〔2〕&lt;br/&gt;- 目前没有官方受影响Windows版本清单，报道建议在清单发布前将满足物理接触和可访问微软账户条件的机器视为可能受影响。 〔2〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- 研究者称漏洞源于Narrator在锁定账户环境下处理界面的方式，成功利用后以WsiAccount（Windows锁屏所用账户）运行代码。 〔1 · Summary〕&lt;br/&gt;- 研究者称微软为Narrator换新界面后，新界面未被阻止在锁屏运行，而旧代码仍保留该检查；攻击从登录界面的微软账户密码重置提示开始，借Narrator进入登录前本不可用的设置，最后用U盘运行代码。 〔1 · Summary〕&lt;br/&gt;- 研究者GitHub披露仅为简短帖子加视频、文字细节很少，因此对该漏洞行为最清晰的说明来自ThreatLocker的独立测试。 〔2〕&lt;br/&gt;- 研究者称手头没有U盘，但已多次完成最后一步因而知道结果；Cyber Kendra未独立复现该攻击。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- 报道称目前没有FastUnlock在野利用的报告，微软也未列出缓解措施。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 研究者称在微软发布补丁前，可通过AppLocker或自定义DACL阻止Narrator作为潜在修复；管理可能丢失或被盗笔记本的管理员应关注带外更新或2026年12月补丁星期二。 〔1 · Summary〕&lt;br/&gt;- 无补丁情况下，建议加强物理管控，并对敏感机器为BitLocker设置启动PIN而非自动解锁；设备脱离控制时应关机或休眠，因为启动PIN只保护尚未启动的机器。 〔2 · What You Can Do Now〕&lt;br/&gt;- 微软的反制措施指南建议使用启动PIN，并在面对有决心的动手攻击者时关机或休眠；在官方修复或公告出现前应持续关注并及时应用。 〔2 · What You Can Do Now〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 报道明确说明Cyber Kendra未独立复现该攻击，研究者也未测试Windows 10等其他版本，且无官方受影响版本清单。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. Security – Cyber Kendra · FastUnlock Zero-Day Uses Windows Narrator to Bypass Lock Screen and BitLocker on Windows 11&lt;br/&gt;   https://www.cyberkendra.com/2026/11/fastunlock-windows-narrator-lock-screen-bypass.html&lt;br/&gt;2. The Hacker News · New Unpatched Windows 0-Day FastUnlock Lets Someone Holding a Locked PC Run Programs on It&lt;br/&gt;   https://thehackernews.com/2026/11/new-unpatched-windows-0-day-fastunlock.html&lt;/p&gt;</description>
     </item>
     <item>
       <guid isPermaLink="false">report--422547b4-a4cd-596f-9701-2e271a3b0c60</guid>
