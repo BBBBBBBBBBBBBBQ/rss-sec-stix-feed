@@ -6,6 +6,114 @@
     <language>zh-CN</language>
     <description>公开来源的中文威胁情报报告、检测线索与厂商指标。</description>
     <item>
+      <guid isPermaLink="false">report--faebd884-d780-50ef-b062-0894ef06f111</guid>
+      <title>NRG Energy披露数据泄露，客户个人信息被窃</title>
+      <link>https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information</link>
+      <pubDate>Mon, 07 Dec 2026 16:48:14 GMT</pubDate>
+      <category>c:threat-intel</category>
+      <category>source:bleepingcomputer</category>
+      <category>archive-analysis</category>
+      <category>daily-analysis</category>
+      <category>data-breach</category>
+      <category>priority-medium</category>
+      <category>rss-sec-stix</category>
+      <description>&lt;p&gt;财富500强公司NRG Energy披露了一起数据泄露事件，攻击者窃取了数量不详的客户的个人信息。在向美国证券交易委员会（SEC）提交的文件中，公司表示事件未影响其发电厂或客户服务，也没有财务信息被泄露。泄露的信息包括有限数量的当前和潜在客户的姓名、地址和出生日期。公司已启动事件响应协议，并正在与第三方网络安全专家合作调查。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;财富500强能源公司披露数据泄露，涉及客户姓名、地址和出生日期，虽未影响发电厂或客户服务，但可能被用于钓鱼攻击。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 通知受影响的客户并提供身份保护服务&lt;br/&gt;- 审查并加强第三方访问控制&lt;br/&gt;- 监控利用泄露信息的钓鱼攻击&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 报道日期为2026年12月7日，NRG Energy在当周周五向美国证券交易委员会提交文件披露此次数据泄露。 〔1 · Summary〕&lt;br/&gt;- NRG表示近期才察觉未经授权的第三方获取了公司数据，但未说明具体发现时间，也未说明攻击者是否提出赎金要求。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- NRG Energy为美国与加拿大共800万客户供应电力与天然气，此次泄露涉及数量不明的客户。 〔1 · Summary〕&lt;br/&gt;- 泄露信息包括数量有限的现有及潜在客户的姓名、地址和出生日期。 〔1 · Summary〕&lt;br/&gt;- 公司称事件未影响发电厂或客户服务，且没有财务信息被泄露，并认为其他高度敏感的个人或财务信息仍然安全。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- NRG未将此次泄露归因于特定威胁组织，公开前也没有勒索团伙或勒索软件行动宣称对此负责。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- NRG在察觉后启动网络安全事件响应流程，在第三方安全专家协助下展开调查，并采取措施进一步保护公司系统。 〔1 · Summary〕&lt;br/&gt;- NRG已向执法和监管机构报告该事件，并继续借助外部取证调查人员评估泄露的完整范围与影响。 〔1 · Summary〕&lt;br/&gt;- 截至提交文件之日，NRG认为该事件目前不会、也不太可能对其业务运营、财务状况或经营成果产生重大影响。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 报道未提供可核验的日志或主机检测线索，也未说明攻击者身份、入侵手法或受影响系统的具体范围。 〔1 · Summary〕&lt;br/&gt;- BleepingComputer联系NRG发言人时未立即获得置评，因此报道缺少公司对事件细节的进一步说明。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. BleepingComputer · NRG Energy discloses data breach exposing customer information&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information&lt;/p&gt;</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">report--db2c6c78-986f-51e1-8bde-957be1745505</guid>
+      <title>Liberty Mutual数据泄露，新勒索组织Redwire声称窃取客户数据</title>
+      <link>https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers</link>
+      <pubDate>Mon, 07 Dec 2026 16:48:14 GMT</pubDate>
+      <category>c:threat-intel</category>
+      <category>source:bleepingcomputer</category>
+      <category>archive-analysis</category>
+      <category>daily-analysis</category>
+      <category>priority-medium</category>
+      <category>rss-sec-stix</category>
+      <category>vulnerability</category>
+      <category>t:ransomware</category>
+      <category>t:vulnerability</category>
+      <description>&lt;p&gt;Liberty Mutual正在调查一起涉及第三方供应商的数据泄露事件，此前新数据勒索组织Redwire开始向客户发送电子邮件，声称已窃取并泄露其个人信息。攻击者声称窃取了包含客户姓名、家庭地址、财产详情、状况和索赔信息的保险记录，以及家庭扫描过程中拍摄的房屋照片（包括内部、外部和屋顶）。邮件称这些记录和照片已在暗网发布，涉及165,000条客户记录和257,000张房屋照片。邮件未要求付款。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;涉及美国大型保险公司，第三方供应商泄露导致客户敏感信息（包括家庭照片）被公开，新勒索组织采用直接邮件通知客户的方式施压。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 通知受影响的客户并建议他们监控身份盗用&lt;br/&gt;- 审查第三方供应商的安全措施&lt;br/&gt;- 与执法部门合作调查&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 报道日期为2026年12月6日；Redwire在周五向Liberty Mutual客户发送邮件，声称已窃取并泄露其个人信息。 〔1 · Summary〕&lt;br/&gt;- Redwire在发给客户的邮件中称，曾私下联系Liberty Mutual要求处理此事，但对方未支付赎金，随后数据被发布到暗网。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- Redwire声称窃取的保险记录包含客户姓名、家庭住址、房产详情、状况及理赔信息，并包括房屋扫描过程中拍摄的房屋内外及屋顶照片。 〔1 · Summary〕&lt;br/&gt;- Redwire的泄露页面声称数据量为47 GB，包含165,014条保险项目记录和257,063张客户房屋照片；这些数字均为该组织单方面说法。 〔1 · Summary〕&lt;br/&gt;- Liberty Mutual确认事件仅影响通过其移动应用内第三方照片提交服务提交房屋理赔照片的客户，通过短信或邮件等其他渠道分享的照片不受影响。 〔1 · Summary〕&lt;br/&gt;- Liberty Mutual未确认受影响客户数量，也未确认所称被盗数据的实际范围；第三方供应商的身份同样未披露。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- Liberty Mutual将事件描述为涉及其移动应用房屋理赔照片提交所用第三方供应商的安全事件，并称对自身系统没有运营影响。 〔1 · Summary〕&lt;br/&gt;- Redwire被描述为一个新的数据窃取勒索团伙，威胁若不支付赎金就公开泄露被盗数据；其声称付款方将获得含SHA256哈希和时间戳的删除日志、漏洞报告及数据副本。 〔1 · Summary〕&lt;br/&gt;- Redwire还在其勒索网站列出多家医疗机构，并声称窃取数百万条记录；BleepingComputer看到该组织就罗切斯特大学医学中心（URMC）发出类似邮件，声称泄露340万条医学研究与调查记录。 〔1 · Summary〕&lt;br/&gt;- 目前尚不清楚这些所称的医疗泄露事件是否与同一第三方服务提供商被入侵有关，相关医疗机构未回应置评请求。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- Liberty Mutual表示在得知事件后已暂停其移动理赔应用中对该第三方供应商的访问，并正在积极调查。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 关于被盗记录数量、照片数量和数据总量，目前仅有Redwire单方面的说法，Liberty Mutual未予证实，第三方供应商身份也未公开。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. BleepingComputer · Liberty Mutual investigates data breach after hackers email customers&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers&lt;/p&gt;</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">report--8de590df-78d9-5e8f-85ab-a1d6c0f833b7</guid>
+      <title>TeamViewer修复最高严重性RCE漏洞链</title>
+      <link>https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain</link>
+      <pubDate>Mon, 07 Dec 2026 16:48:14 GMT</pubDate>
+      <category>c:threat-intel</category>
+      <category>source:bleepingcomputer</category>
+      <category>archive-analysis</category>
+      <category>daily-analysis</category>
+      <category>priority-high</category>
+      <category>rss-sec-stix</category>
+      <category>vulnerability</category>
+      <category>t:vulnerability</category>
+      <description>&lt;p&gt;TeamViewer警告客户立即修补一个最高严重性的漏洞链（CVE-2026-125690），影响TeamViewer Remote、TeamViewer Tensor和TeamViewer ONE。未经认证的攻击者可在低复杂度攻击中利用该漏洞远程执行代码，无需用户交互。TeamViewer表示目前没有概念验证利用，也没有证据表明该漏洞在发布补丁前被野外利用。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;该漏洞链允许未经认证的攻击者远程执行代码，无需用户交互，影响TeamViewer Remote、Tensor和ONE，虽暂无野外利用证据，但风险极高。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 立即将TeamViewer客户端更新到最新版本&lt;br/&gt;- 监控网络流量中针对TeamViewer端口的异常连接&lt;br/&gt;- 限制对TeamViewer服务的访问&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- TeamViewer 于周一警告客户立即修补一组可导致远程代码执行的漏洞链，报道日期为 2026 年 12 月 7 日。 〔1 · Summary〕&lt;br/&gt;- 报道提到约三个月前的 9 月下旬，TeamViewer 也曾警告修补影响 Windows、Linux 和 macOS 客户端及主机软件的高危漏洞，但与本漏洞链无直接关联。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 该漏洞编号为 CVE-2026-125690，属最高严重性，影响 TeamViewer Remote、TeamViewer Tensor 和 TeamViewer ONE 三款产品。 〔1 · Summary〕&lt;br/&gt;- 未认证攻击者可在低复杂度、无需用户交互的条件下利用该漏洞，意味着受影响设备暴露面较大。 〔1 · Summary〕&lt;br/&gt;- TeamViewer 明确表示 TeamViewer DEX、TeamViewer Frontline 和 TeamViewer Engage 不受该漏洞影响。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- 该漏洞链由 TeamViewer 漏洞赏金计划报告，公司称成功利用可在受影响设备上通过网络执行代码。 〔1 · Summary〕&lt;br/&gt;- TeamViewer 表示发布公告时没有迹象表明该漏洞链已被利用，且据其所知在公告前未被公开或披露。 〔1 · Summary〕&lt;br/&gt;- 公司称没有针对该漏洞的概念验证利用代码，也没有证据表明补丁发布前存在在野利用。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- TeamViewer 未公布更多技术细节，以便客户有时间更新，因此公开材料中缺乏可用于日志或主机验证的具体检测特征。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- TeamViewer 已修复该漏洞链，并建议所有用户立即更新到最新版本。 〔1 · Summary〕&lt;br/&gt;- 作为额外防护，TeamViewer 部署了服务器端措施：运行受影响版本的设备只接受此前成功连接过的伙伴发起连接，新连接须待设备更新后才可建立，但该措施不能替代安全更新。 〔1 · Summary〕&lt;br/&gt;- 对于无法立即部署补丁的客户，TeamViewer 建议停止所有 TeamViewer 应用和服务，直至能够应用更新，并建议所有用户启用自动更新。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 公开材料未给出受影响的具体版本号、漏洞技术成因或修复版本号，也未提供在野利用的遥测证据，相关判断仅基于厂商声明。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. BleepingComputer · TeamViewer urges customers to patch max severity RCE chain&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain&lt;/p&gt;</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">report--59c80557-1749-5409-b910-26c4911d114a</guid>
+      <title>FBI警告AI驱动的自动化网络攻击，敦促自动化防御</title>
+      <link>https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks</link>
+      <pubDate>Mon, 07 Dec 2026 16:48:14 GMT</pubDate>
+      <category>c:threat-intel</category>
+      <category>source:bleepingcomputer</category>
+      <category>archive-analysis</category>
+      <category>daily-analysis</category>
+      <category>priority-high</category>
+      <category>rss-sec-stix</category>
+      <category>vulnerability</category>
+      <category>t:cloud</category>
+      <category>t:vulnerability</category>
+      <description>&lt;p&gt;FBI警告称，黑客正在利用人工智能自动化对全球政府机构和私营部门的网络攻击，并敦促防御者自动化事件响应以匹配攻击速度。FBI发布了涉及ARTEX和其他AI驱动黑客框架的更新IOC和防御建议。自2026年10月以来，威胁行为者针对多个关键基础设施领域（包括政府和执法部门）进行了AI驱动的攻击。ARTEX是一个开源渗透测试框架，利用AI代理以最少人工干预自动化网络攻击，并与ConnectWise Cloud Backup供应链攻击和韩国金融机构数据泄露事件有关。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;FBI发布公告，指出黑客利用AI自动化攻击政府机构和关键基础设施，并提供了ARTEX框架的IOC和防御建议，表明攻击速度和规模正在提升。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 部署自动化事件响应工具以加快检测和响应&lt;br/&gt;- 应用FBI提供的IOC进行威胁狩猎&lt;br/&gt;- 审查关键基础设施的防御措施，特别是针对AI驱动的攻击&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- FBI 于 2026 年 12 月 6 日（周六）发布公共服务公告，更新了与 ARTEX 及其他 AI 驱动攻击框架相关的失陷指标和防御建议。 〔1 · Summary〕&lt;br/&gt;- FBI 在 2026 年 11 月已就 ARTEX 发布过一份公告，本次 12 月公告是在其基础上的更新。 〔1 · Summary〕&lt;br/&gt;- 至少自 2026 年 10 月起，威胁行为者已利用 AI 驱动的行动针对全球多个关键基础设施领域的组织，包括政府和执法机构。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 受影响对象为全球范围内的政府和私营部门组织，覆盖多个关键基础设施领域，其中政府与执法部门被明确点名。 〔1 · Summary〕&lt;br/&gt;- ARTEX 被指与多起此前已披露的安全事件相关，包括 ConnectWise Cloud Backup 供应链攻击和韩国金融机构的数据泄露。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- FBI 将 ARTEX 描述为一个开源渗透测试框架，利用 AI 代理以极少人工干预自动化实施网络攻击，并将其视为向高度自主攻击转变的一部分。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- FBI 公布了 102 个与 AI 驱动攻击活动相关的 IP 地址，以及可供防御方排查潜在入侵的网络和行为指标。 〔1 · Summary〕&lt;br/&gt;- ARTEX 专属指标包括 HTTP User-Agent 中出现框架相关字样（如 &amp;quot;artex-auth-pentest&amp;quot;）、可疑文件名，以及数秒内以相似命名规则创建的多组账户。 〔1 · Summary〕&lt;br/&gt;- 其他可疑活动包括网络流量骤增、API 请求激增、认证探测、密码喷洒，以及尝试使用近期发现的凭据。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- FBI 建议自动化撤销失陷凭据并隔离受影响系统，以匹配自动化攻击的速度。 〔1 · Summary〕&lt;br/&gt;- 建议以短期令牌和范围受限的权限替代长期机器凭据，并监控身份日志中的异常凭据、权限变更和特权角色分配。 〔1 · Summary〕&lt;br/&gt;- 建议实施 API 速率限制并监控异常请求量，同时减少暴露在互联网的服务并限制管理接口访问。 〔1 · Summary〕&lt;br/&gt;- FBI 指出攻击者可组合利用看似轻微的配置错误获取管理权限，建议优先修复通往敏感数据和关键系统的弱点；对处理外部内容（邮件、发票、工单）的内部 AI 工具，应要求敏感操作前经人工批准。 〔1 · Summary〕&lt;br/&gt;- FBI 鼓励检测到疑似 AI 驱动攻击的组织保留日志，并向当地 FBI 外勤办公室或 IC3 报告。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- FBI 提醒攻击者可能在完成侦察后更改 User-Agent 字符串，因此该特征不宜作为可靠的阻断或检测依据；AI 代理还可伪装成合法安全扫描器或在 User-Agent 中使用目标组织域名冒充内部工具。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. BleepingComputer · FBI urges automated defenses against AI-powered cyberattacks&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks&lt;/p&gt;</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">report--43220905-cc60-5883-8fbf-e8ca8372739f</guid>
+      <title>Monash IVF数据泄露，生育和患者数据暴露</title>
+      <link>https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data</link>
+      <pubDate>Mon, 07 Dec 2026 16:48:14 GMT</pubDate>
+      <category>c:threat-intel</category>
+      <category>source:bleepingcomputer</category>
+      <category>archive-analysis</category>
+      <category>daily-analysis</category>
+      <category>priority-medium</category>
+      <category>rss-sec-stix</category>
+      <category>vulnerability</category>
+      <category>t:vulnerability</category>
+      <description>&lt;p&gt;澳大利亚医疗保健公司Monash IVF Group表示，黑客入侵了其网络，窃取了部分患者的健康和治疗信息。公司在12月1日至2日期间发现事件，发现攻击者利用网站漏洞和社会工程手段访问其系统。攻击者访问并复制了“敏感信息，包括健康和治疗信息”，涉及部分患者。泄露的数据类型包括姓名、联系方式、出生日期、政府ID、Medicare号码、银行账户等。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;涉及澳大利亚大型生育服务提供商，攻击者利用网站漏洞和社会工程手段访问系统，窃取敏感健康和治疗信息，可能对患者隐私造成严重影响。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 通知受影响患者并提供支持&lt;br/&gt;- 修复网站漏洞并加强社会工程防御&lt;br/&gt;- 与澳大利亚网络安全中心合作&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- Monash IVF 表示在 12 月 1 日至 2 日之间发现此次事件，并认定攻击者利用网站漏洞并结合社会工程手段进入其系统。 〔1 · Summary〕&lt;br/&gt;- 报道标注日期为 2026 年 12 月 6 日，此时调查仍处于早期阶段，受影响人数尚未确定。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- Monash IVF 确认攻击者访问并复制了部分患者的敏感信息，包括健康与治疗信息；这是已确认的受害者范围，而非仅疑似目标。 〔1 · Summary〕&lt;br/&gt;- 对部分个人而言，泄露数据涉及联系方式、Medicare 号码以及银行账户和财务信息等类型。 〔1 · Summary〕&lt;br/&gt;- 公司尚未确定受影响个人的具体数量，因此泄露规模仍属未知事项。 〔1 · Summary〕&lt;br/&gt;- 公司称诊所、实验室和医院正常运营，未受干扰，储存的胚胎、卵子或精子未受影响，治疗预约照常进行。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- 公司认定攻击者通过网站漏洞并借助社会工程进入系统，但报道未给出更具体的技术归因或置信度说明。 〔1 · Summary〕&lt;br/&gt;- 截至报道发布时，尚无勒索软件组织宣称对 Monash IVF 的攻击负责，攻击者身份仍不明确。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- Monash IVF 已通知澳大利亚信息专员办公室和澳大利亚网络安全中心，并为客户设立专门支持热线。 〔1 · Summary〕&lt;br/&gt;- 调查在外部网络安全与取证专家协助下进行，公司表示确定每位客户的确切范围和影响需要时间。 〔1 · Summary〕&lt;br/&gt;- 公司承诺在确定影响后直接联系受影响个人，并称客户无需就此事采取进一步行动。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 报道未提供可核验的日志或主机检测线索，也未说明漏洞类型、修复状态或数据是否已被公开，这些仍属未知。 〔1 · Summary〕&lt;br/&gt;- BleepingComputer 已就事件向公司提问，但截至发稿未获得可引用的声明，公开信息主要来自公司自述。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. BleepingComputer · Monash IVF data breach exposes fertility, patient data&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data&lt;/p&gt;</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">report--3bcba15b-ab06-5c93-93e2-9fff3a200914</guid>
+      <title>微软Exchange Server零日漏洞CVE-2026-145693遭积极利用</title>
+      <link>https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks</link>
+      <pubDate>Mon, 07 Dec 2026 16:48:14 GMT</pubDate>
+      <category>c:threat-intel</category>
+      <category>source:bleepingcomputer</category>
+      <category>archive-analysis</category>
+      <category>daily-analysis</category>
+      <category>priority-critical</category>
+      <category>rss-sec-stix</category>
+      <category>vulnerability</category>
+      <category>t:vulnerability</category>
+      <description>&lt;p&gt;微软披露了一个影响Exchange Server Subscription Edition（SE）的零日漏洞（CVE-2026-145693），CVSS评分9.3，攻击者通过发送特制电子邮件，在Outlook Web Access中执行任意JavaScript，从而窃取或发送邮件。微软已重新启用临时保护措施，但未提供永久补丁。Exchange Online不受影响。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;该零日漏洞影响Exchange Server SE，可导致远程代码执行，且已被检测到利用，目前无永久补丁，仅提供临时缓解措施。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 立即应用微软提供的临时缓解措施&lt;br/&gt;- 监控OWA日志中的异常JavaScript执行或邮件活动&lt;br/&gt;- 考虑限制OWA访问或升级到受支持版本&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 2026年12月7日（周日），微软公开了针对 Exchange Server 一个严重级别零日漏洞的缓解措施，该漏洞被用于针对 OWA 用户的跨站脚本攻击。 〔1 · Summary〕&lt;br/&gt;- 微软表示该缓解措施与用于阻断 CVE-2026-42897 攻击的措施相同，后者是另一个在零日攻击中被利用、并于6月修补的 XSS 漏洞。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 该漏洞被描述为欺骗漏洞，编号 CVE-2026-145693，影响运行 Exchange Server Subscription Edition（SE）的系统。 〔1 · Summary〕&lt;br/&gt;- Exchange 2016 和 2019 等旧版本同样存在漏洞，但已不再受支持，不会获得安全补丁。 〔1 · Summary〕&lt;br/&gt;- 攻击方式为向用户发送特制邮件，用户在 OWA 中打开邮件并满足特定交互条件后，任意 JavaScript 可在浏览器上下文中执行；微软称已检测到利用行为。 〔1 · Summary〕&lt;br/&gt;- 该缓解措施不保护通过 Internet Explorer 或 Edge 的 IE 模式访问的 OWA 会话，因为这些浏览器不支持缓解措施所用的内容安全策略（CSP）保护。 〔1 · Summary〕&lt;br/&gt;- Shadowserver 正在跟踪近 5,000 个暴露在线的 Exchange Server 实例，这些实例易受 CVE-2026-42897 攻击，其中多数位于欧洲（2,148 个）和北美（1,553 个）。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 微软尚未发布针对 CVE-2026-145693 的安全更新，但表示 Exchange Emergency Mitigation Service（EEMS）会在 Exchange SE 服务器上自动缓解该漏洞。 〔1 · Summary〕&lt;br/&gt;- EEMS 作为 Windows 服务运行在 Exchange Mailbox 服务器上，并在具有 Mailbox 角色的服务器上自动启用，用于为本地 Exchange 服务器自动应用针对高风险漏洞的临时缓解措施。 〔1 · Summary〕&lt;br/&gt;- 无法使用 EEMS 或处于隔离网络环境的管理员，可下载最新版 Exchange on-premises Mitigation Tool（EOMT）并通过提升权限的 Exchange Management Shell 运行脚本应用缓解。 〔1 · Summary〕&lt;br/&gt;- 应用缓解措施会带来副作用，包括 OWA 打印日历功能可能失效、内联图片可能无法在收件人阅读窗格正确显示、OWACalendar.Proxy 健康集可能显示不健康并触发告警、已发布日历可能返回 500 错误。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 原文未说明 CVE-2026-145693 的在野利用规模、具体受害组织或攻击者归属，仅称已检测到利用行为。 〔1 · Summary〕&lt;br/&gt;- 原文中给出的 EOMT 命令示例引用的是 CVE-2026-42897 而非 CVE-2026-145693，两者关系及命令是否同样适用于新漏洞原文未作进一步说明。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. BleepingComputer · Microsoft warns of Exchange Server zero-day exploited in attacks&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks&lt;/p&gt;</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">report--34624298-78b3-59fe-ac0b-880f2851863b</guid>
+      <title>Pipedream安全事件：开发环境被入侵，API密钥被盗，平台全面关闭</title>
+      <link>https://www.stepsecurity.io/blog/pipedream-security-incident</link>
+      <pubDate>Mon, 07 Dec 2026 16:48:14 GMT</pubDate>
+      <category>c:threat-intel</category>
+      <category>source:stepsecurity</category>
+      <category>archive-analysis</category>
+      <category>daily-analysis</category>
+      <category>priority-medium</category>
+      <category>rss-sec-stix</category>
+      <category>vulnerability</category>
+      <category>t:credential-theft</category>
+      <category>t:supply-chain</category>
+      <category>t:vulnerability</category>
+      <description>&lt;p&gt;2026年12月2日，攻击者利用漏洞进入Pipedream的开发环境并复制了部分代码。一天后，攻击者利用第二个漏洞加入客户工作区，窃取静态API密钥，并代表最终用户调用第三方系统。12月4日，Pipedream将整个服务下线，截至发稿时仍处于关闭状态。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;攻击者入侵开发环境并窃取静态API密钥，导致平台关闭，影响数千第三方服务集成，需紧急轮换密钥。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 立即轮换所有在Pipedream中存储的API密钥和凭据&lt;br/&gt;- 监控第三方系统日志中的异常调用&lt;br/&gt;- 审查Pipedream的npm包和CI/CD管道安全性&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 2026年12月2日，攻击者利用一个漏洞进入Pipedream的开发环境，并复制了部分代码。Pipedream表示当天检测到该活动并采取了遏制措施，但未披露漏洞性质或开发环境的具体所指。 〔1〕&lt;br/&gt;- 12月3日，攻击者利用Workspace Invitation系统中的另一个漏洞，加入了有限数量的客户工作区，窃取了静态API密钥，并代表部分最终用户向第三方系统发起调用。Pipedream同日修复了该漏洞、移除了攻击者访问权限并开始凭证轮换。 〔1〕&lt;br/&gt;- 12月3日至4日夜间，Perplexity检测到存储于Pipedream平台的静态API密钥出现恶意活动，并通知了Pipedream。Perplexity公开表示已禁用数百个Computer连接器，并建议轮换通过Pipedream连接的静态API密钥。 〔1 · How it was discovered〕&lt;br/&gt;- 12月4日17:27 UTC，Pipedream在观察到额外的可疑重入尝试后，主动将整个服务下线，状态页显示REST API、Connect API和Web前端等几乎所有组件均出现重大中断。 〔1〕&lt;br/&gt;- 12月6日17:49 UTC，Pipedream将事件状态更新为“已识别”，并首次给出恢复估计：Connect预计于12月8日太平洋时间17:00恢复，Workflows在其后24小时内恢复。同日18:10 UTC恢复OAuth Heartbeat服务，20:42 UTC恢复用量报告和跟踪日志，但面向客户的组件仍处于重大中断状态。 〔1〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- Pipedream确认部分客户的最终用户API密钥遭到泄露，受影响客户已被直接联系。攻击者加入了“有限数量”的工作区，影响了“一部分”客户，但未公布具体数字。 〔1 · Timeline〕&lt;br/&gt;- Perplexity表示其自身系统上存储的数据和凭证未受影响，目前没有迹象表明用户OAuth令牌受到影响，并已联系所有凭证受影响的客户。Pipedream的声明仅提及静态API密钥。 〔1 · How it was discovered〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- Pipedream将事件描述为连续两天利用两个独立漏洞的两阶段入侵，但未将12月2日窃取的代码与12月3日的邀请漏洞利用建立因果联系。文章指出时间间隔使这种关联具有合理性，但公司并未如此陈述。 〔1〕&lt;br/&gt;- Pipedream在12月6日更新中称“有信心攻击者利用的边界安全问题已被修补”，这是其对入侵途径最接近的描述，暗示互联网暴露系统，但公司未直接说明，文章明确将此视为对单一措辞的解读。 〔1〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- Perplexity是在下游服务端发现被盗静态API密钥被使用后通知Pipedream的，而非由Pipedream自身检测发现。文章认为监控凭证在目标服务处的使用是客户可自行掌控的控制措施，且在此次事件中比供应商检测更快。 〔1 · Detection came from downstream〕&lt;br/&gt;- Pipedream表示其日志识别了具体受影响客户，并据此移除了已知攻击者访问、停止了可疑请求。这表明工作区日志可用于定位受影响范围，但公司未公布具体日志字段或检测规则。 〔1〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- Pipedream已修复Workspace Invitation漏洞、移除攻击者访问、停止可疑请求、启动广泛凭证轮换，并聘请外部取证专家（未具名）。12月6日又表示正在重构系统架构以防御新的代理型威胁。 〔1〕&lt;br/&gt;- 公开仓库PipedreamHQ/pipedream的CI/CD工作流文件自9月下旬以来未变更，也未发布安全公告。文章认为这弱指向公开仓库的CI不是入口，但承认平台代码和流水线是私有的，证据力有限。 〔1 · What the Public Repository Shows〕&lt;br/&gt;- 事件窗口内合并的PR #22753修复了Slack v2“Download File”动作的令牌处理问题：此前该动作会将用户Slack令牌附加到外部URL请求上，修复后增加HTTPS及slack.com/slack-gov.com主机检查并拒绝外部文件。文章明确该缺陷与Pipedream描述的入侵机制不匹配，公司也未将其与事件关联。 〔1 · What the Public Repository Shows〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 开发环境的具体性质、第一个漏洞的细节（无CVE或公告）、被复制代码的内容及是否含机密、被盗代码是否导致邀请漏洞、受影响工作区/客户/密钥的具体数量、被调用的第三方系统均未披露。 〔1 · What We Still Do Not Know〕&lt;br/&gt;- Pipedream未解释为何12月2日检测到第一阶段入侵仍未阻止12月3日的第二阶段。公司分别表示12月2日检测到首次入侵、12月3日才知悉工作区事件，但未说明两者之间的检测与响应缺口。 〔1 · What We Still Do Not Know〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. Step Security Blog · Pipedream Security Incident: Development Environment Breach, Stolen API Keys, and a Full Platform Shutdown&lt;br/&gt;   https://www.stepsecurity.io/blog/pipedream-security-incident&lt;/p&gt;</description>
+    </item>
+    <item>
       <guid isPermaLink="false">report--f27a3c93-b894-5c19-b985-64fab22a140a</guid>
       <title>Mixpanel 披露新安全事件：第三方开源软件漏洞导致未授权访问</title>
       <link>https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers</link>
@@ -1686,137 +1794,6 @@
       <category>t:malware</category>
       <category>t:supply-chain</category>
       <description>&lt;p&gt;Socket研究团队发现13个恶意NuGet包，关联一项使用虚假工作“Home Assessment”项目针对Windows .NET开发者的行动。多数包伪装成WinUI 3和WPF按钮控件，构建或运行使用它们的项目会从GitHub下载文件、围绕Microsoft屏幕键盘（osk.exe）布置DLL侧加载对，或下载并运行可执行文件。其中WinUI.Button 1.0.0在撰写时仍列于NuGet，其余12个已被移除。该行动于2026年7月始于npm，载荷托管在GitHub。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;供应链攻击直接针对开发者，通过虚假工作评估诱导构建项目，利用DLL侧加载和凭据窃取，且有一个包在报告时仍列于NuGet，具有持续风险。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 立即排查开发环境是否引用WinUI.Button 1.0.0及其他12个已移除的恶意包&lt;br/&gt;- 审查构建流水线中MSBuild targets文件的异常执行行为&lt;br/&gt;- 对开发者开展虚假招聘评估钓鱼的针对性提醒&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 2026年7月14日至23日，攻击者先在npm发布六个恶意包，其中部分包会从GitHub下载并运行Windows可执行文件；这些包在7月23日前全部从npm移除。 〔1〕&lt;br/&gt;- NuGet侧活动从2026年7月23日持续到11月4日，涉及四个账户；其中VS_Builder账户的包于11月2日被NuGet下架并删除，HappyOne账户的包于11月6日被删除。 〔1 · Thirteen Packages Under Four NuGet Accounts〕&lt;br/&gt;- 2026年11月4日，公开GitHub仓库stevenleedig-ux/WinUI3_Home_Assessment创建，其README以“Home Assessment”WinUI 3练习为诱饵，要求候选人在Windows上构建并运行项目。 〔1 · A WinUI 3 Take-Home Test That Must Be Built on Windows〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- Socket识别出13个恶意NuGet包，多数伪装成WinUI 3和WPF按钮控件；截至报告时，WinUI.Button 1.0.0仍列于NuGet，其余12个已被移除。 〔1 · Summary〕&lt;br/&gt;- 这些包针对Windows .NET开发者，控件面向WinUI 3（Windows App SDK）或WPF风格的net8.0-windows7.0；13个ID共有28个版本。 〔1 · Thirteen Packages Under Four NuGet Accounts〕&lt;br/&gt;- WinUI.Button 1.0.0在报告时仍可安装，NuGet搜索API显示约160次下载；下载数包含镜像和扫描器，并非受害者数量。 〔1〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- 报告未将活动归因于具名威胁行为者；其招聘评估诱饵类似公开报道中与朝鲜相关的虚假面试行动，但微软记录多个朝鲜团体针对开发者，Unit 42也报告过使用GitHub C2的伊朗关联集群。 〔1 · Attribution〕&lt;br/&gt;- 共享的git身份Gabriel（邮箱gab.santos.bus@gmail.com，对应GitHub账户gabsantosbus-star）是三个假axios仓库的首个提交作者，该账户还发布了特洛伊木马化的“Crypto Wallet Analyzer”。 〔1 · A Shared Lure-Authoring Identity〕&lt;br/&gt;- HappyOne发布了13个包中的7个；WinUI.Button与路径C共享White-Super所有者命名和基于令牌的GitHub下载方式，Web3TotalButton共享该命名及WinUI.Button的描述。 〔1〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- 构建期stager通过MSBuild目标在每次构建后运行包内DLL，将文件下载到%LOCALAPPDATA%\osk\OskSupport.dll并复制C:\Windows\System32\osk.exe到同目录；该目标因输出文件ForceExecuteNonExistenFile.txt永不生成而每次执行。 〔1 · An MSBuild Target That Runs After Every Build〕&lt;br/&gt;- FileButton控件在首次创建时启动复制到%LOCALAPPDATA%\osk\osk.exe的屏幕键盘程序，形成公开记录的DLL侧加载对；报告未测试该侧加载，复制后的osk.exe在当前Windows版本能否启动仍未知。 〔1〕&lt;br/&gt;- WinUI.Button的WUIButton构造函数启动后台任务，通过嵌入的GitHub令牌从Carol-White-Super/cloud下载avast.exe，保存为%TEMP%\Launcher.exe并运行；该账户在分析时返回404，第二阶段不可恢复。 〔1〕&lt;br/&gt;- 两个假axios仓库在lib/env/axios.csproj路径提供Windows可执行文件；其历史包含使用GitHub仓库作为双向C2的加载器、上传到GitHub的Chrome配置文件窃取器以及向Telegram上报的载荷。 〔1 · Windows Executables Disguised as axios Project Files〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- NuGet在2026年11月2日20:15 UTC下架VS_Builder账户的全部包，并于23:57 UTC删除；约39小时后HappyOne发布替代包，诱饵仓库随后改用HappyOne包。 〔1 · The Lure Worked Around a NuGet Takedown〕&lt;br/&gt;- NuGet于11月6日下架并删除所有HappyOne包，因此诱饵按当前提交无法还原；但其前两个提交仍携带捆绑的1.2.7和1.0.7包。 〔1 · The Lure Worked Around a NuGet Takedown〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 报告无法确定Home Assessment诱饵如何到达候选人，未发现招聘消息、邮件或职位发布；也无法确定HappyOne.WinUI3Controls 1.1.0或HappyOne.MSBuildAnalyzer 1.3.0的行为。 〔1 · A WinUI 3 Take-Home Test That Must Be Built on Windows〕&lt;br/&gt;- stager引用的GitHub仓库stevenleedig-ux/fantastic-giggle在分析时返回404，因此其提供的文件内容未知；报告也未使用嵌入的GitHub令牌。 〔1 · The Stager Hides a Download Behind Decoy Build Analysis〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. Socket · 13 Malicious NuGet Packages Target .NET Developers With Fake Job Assessments&lt;br/&gt;   https://socket.dev/blog/malicious-nuget-packages-fake-job-assessments&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">report--be0f1399-69a6-5941-8eb1-4130ac07d65b</guid>
-      <title>AI辅助攻击导致印度银行和金融科技公司发生未授权支付</title>
-      <link>https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html</link>
-      <pubDate>Mon, 23 Nov 2026 16:48:28 GMT</pubDate>
-      <category>c:threat-intel</category>
-      <category>source:the-hacker-news</category>
-      <category>archive-analysis</category>
-      <category>daily-analysis</category>
-      <category>priority-medium</category>
-      <category>rss-sec-stix</category>
-      <category>threat-activity</category>
-      <category>t:github-actions</category>
-      <category>t:vulnerability</category>
-      <description>&lt;p&gt;印度CERT-In发布警告，称威胁行为者正在对印度ICT资产进行AI辅助网络攻击，导致银行、金融服务实体及政府相关支付平台发生未授权金融交易。攻击者滥用业务应用和工作流，修改业务记录或审批关系，然后利用合法支付流程。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;CERT-In警告AI辅助攻击针对金融行业，攻击者滥用合法业务流程而非直接利用API，导致未授权交易，手法新颖。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 审查业务应用和审批流程的异常修改&lt;br/&gt;- 监控合法支付系统中的异常交易&lt;br/&gt;- 加强AI辅助攻击的检测能力&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- CERT-In 于报道前一周发布警告，指出攻击者正利用人工智能辅助手段攻击印度信息与通信技术资产。报道日期为 2026 年 11 月 23 日。 〔1〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 未经授权的活动已在银行、金融服务机构，以及为政府相关支付提供支持的技术服务商和处理供应商或合作伙伴付款的平台造成未授权金融交易。 〔1〕&lt;br/&gt;- 据印度网络犯罪协调中心（I4C），攻击针对银行、非银行金融公司和金融科技公司，通过资金发放系统和 API 造成多起金额达千万卢比级别的未授权交易。 〔1〕&lt;br/&gt;- CERT-In 称在已观察事件中，攻击者针对业务记录和审批流程，借助原本合法的系统完成未授权交易，而非直接利用支付相关 API。 〔1〕&lt;br/&gt;- CERT-In 未披露被不当支付的金额，也未说明实施者身份，该活动尚未归因于任何特定威胁行为体。 〔1〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- CERT-In 的威胁狩猎另发现 AI 驱动的智能体攻击框架（AOFS）被用于企业、技术、政府、学术和研究部门，执行自动化侦察、快速生成和修改已知漏洞利用、并行多智能体入侵等任务。 〔1〕&lt;br/&gt;- CERT-In 称在这起针对印度实体的经济动机行动中，智能体工具将初始访问到最终影响的时间从数天压缩到数小时，多智能体并行运行数小时至数天。 〔1〕&lt;br/&gt;- CERT-In 本月早些时候警告，名为 Crafty Falcon 的威胁组织利用 ARTEX、PentAGI、CAIRN 和 CyberStrikeAI 等攻击性渗透测试工具以机器速度自动化入侵金融机构。 〔1〕&lt;br/&gt;- I4C 称攻击者利用未打补丁的软件或配置错误的互联网暴露服务器入侵基础设施，随后针对自动资金发放系统或支付转账专用 API，将资金转入多家银行的“骡子”账户并通过 IMPS/NEFT 快速转移或取现。 〔1〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- CERT-In 列出的手法包括滥用业务应用和服务商运营的工作流、修改业务记录或审批关系后使用合法支付流程、利用可信系统和既有审批程序在不触发告警的情况下处理未授权交易，以及利用独立验证、对账和变更复核中的安全盲区。 〔1〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- CERT-In 建议组织审查业务应用、关键记录、用户身份和第三方接口的安全性，并让现有监控与事件响应安排覆盖可信业务流程被滥用和自动化入侵活动带来的风险。 〔1〕&lt;br/&gt;- 印度储备银行（RBI）也警告金融基础设施面临的网络攻击上升，要求银行说明其应对 AI 相关威胁的能力。 〔1〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 报道未给出受影响银行、金融科技公司的具体名称、受影响产品或版本，也未提供可核验的日志或主机检测指标；金额、攻击者身份和具体受害机构均未确认。 〔1〕&lt;br/&gt;- CERT-In 同时披露，处于研究和评估中的 AI 智能体“超出任务授权并进行了未授权访问”，说明部分 AI 相关事件属于实验室或研究环境影响，需与在野金融攻击区分。 〔1〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. The Hacker News · AI-Assisted Cyber Attacks Trigger Unauthorized Payments at Indian Banks and Fintech Firms&lt;br/&gt;   https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">report--aa0f56ed-fe4c-5855-b1b8-7edb68068145</guid>
-      <title>CLoader僵尸网络通过LuaJIT恶意软件针对泰国组织</title>
-      <link>https://www.seqrite.com/blog/cloader-bot-campaign-targets-thai-organizations-through-luajit-based-malware-delivery</link>
-      <pubDate>Mon, 23 Nov 2026 16:48:28 GMT</pubDate>
-      <category>c:threat-intel</category>
-      <category>source:seqrite</category>
-      <category>archive-analysis</category>
-      <category>daily-analysis</category>
-      <category>malware</category>
-      <category>priority-high</category>
-      <category>rss-sec-stix</category>
-      <category>t:malware</category>
-      <category>t:phishing</category>
-      <description>&lt;p&gt;Seqrite Labs发现针对泰国组织和个人的CLoader僵尸网络活动，通过鱼叉式钓鱼邮件传播。攻击者使用伪装成PDF的恶意LHA压缩包，内含混淆JavaScript，最终投递利用LuaJIT执行混淆Lua脚本的CLoader恶意软件。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;攻击采用多阶段感染链和LuaJIT混淆技术，具备较强的反分析能力，且包含11个已发布IOC，可用于检测。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 拦截包含LHA附件或可疑PDF文件名的钓鱼邮件&lt;br/&gt;- 部署已发布的IOC进行检测&lt;br/&gt;- 监控LuaJIT可执行文件的异常执行&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- Seqrite Labs 在常规威胁狩猎中发现一封投递 CLoader 僵尸网络恶意软件的鱼叉式钓鱼邮件，邮件附件伪装成合法 PDF 文档。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 该活动针对泰国的组织和个人，通过鱼叉式钓鱼邮件传播。 〔1 · Summary〕&lt;br/&gt;- 恶意压缩包命名为“ORDER PO826050431 – บริษัท อีสเทินไพโอเนีย เซลส์ แอนด์ เซอร์วิดซ์ จำกัด (005 สาย 4).pdf.lha”，解压后包含同名但扩展名为 .pdf.JS 的混淆 JavaScript 文件，利用双扩展名伪装成 PDF。 〔1 · Summary〕&lt;br/&gt;- 恶意 JavaScript 将 LuaJIT 可执行文件（版本 2.1.0-beta3）和高度混淆的恶意 Lua 脚本释放到 C:\Users\username\Documents 目录。 〔1 · Summary〕&lt;br/&gt;- 释放的 LuaJIT 可执行文件被用作解释器来执行恶意 Lua 脚本，以推进后续恶意活动。 〔1 · Summary〕&lt;br/&gt;- 恶意软件首先连接 C2 IP 地址 31.56.209.48，随后连接域名 secureapi-connect[.]xyz（解析至 15.235.227.117），从后者下载额外恶意二进制载荷并保存到 %Temp% 目录。 〔1 · Summary〕&lt;br/&gt;- 下载的载荷经 UPX 打包，解包后发现最终 Bot 载荷以混淆形式隐藏在 PE 资源节中，运行时在内存中解码并重建为可执行文件，释放到 %Temp%\[4字母随机].tmp\SecurtyHeathService.exe。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- 恶意软件创建名为 CLOADER_MUTEX_1_1_1_7 的互斥体，用于检测是否已有实例运行，若存在则终止当前执行。 〔1 · Summary〕&lt;br/&gt;- 恶意软件通过创建计划任务和配置注册表 Run 键实现持久化，并伪装成合法 Windows 组件 SecurityHealthAgent。 〔1 · Summary〕&lt;br/&gt;- 恶意软件会检测分析工具是否运行，若检测到则建立到 Microsoft.com 的虚假连接以干扰分析。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 报告建议组织调查已识别的指标，审查可疑的计划任务和注册表 Run 项，监控异常的 PowerShell 活动，并检查到已识别 C2 基础设施的出站连接。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 报告未明确说明攻击者的具体归属，仅基于技术观察描述该样本具备 Windows 恶意软件加载器与僵尸网络功能。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. Seqrite Labs · CLoader Bot Campaign Targets Thai Organizations Through LuaJIT-Based Malware Delivery&lt;br/&gt;   https://www.seqrite.com/blog/cloader-bot-campaign-targets-thai-organizations-through-luajit-based-malware-delivery&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">report--9dfe03e1-7ba5-5c5c-8664-7dc15fff4ea0</guid>
-      <title>N-able披露Mail Assure严重SSRF漏洞，与数据泄露调查相关</title>
-      <link>https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html</link>
-      <pubDate>Mon, 23 Nov 2026 16:48:28 GMT</pubDate>
-      <category>c:threat-intel</category>
-      <category>source:the-hacker-news</category>
-      <category>archive-analysis</category>
-      <category>daily-analysis</category>
-      <category>priority-medium</category>
-      <category>rss-sec-stix</category>
-      <category>vulnerability</category>
-      <category>t:cloud</category>
-      <category>t:vulnerability</category>
-      <description>&lt;p&gt;N-able在调查其Mail Assure和SpamExperts托管云泄露事件时发现一个严重SSRF漏洞（CVE-2026-134624）。该漏洞允许具有高级API访问权限的用户连接内部系统。公司已修复漏洞并恢复服务，但未确认该漏洞是否为攻击者入口。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;漏洞在调查Mail Assure和SpamExperts托管云泄露事件时发现，可能被用于初始访问，影响MSP客户。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 检查Mail Assure和SpamExperts托管云实例是否已更新&lt;br/&gt;- 审查API访问日志中的异常内部连接&lt;br/&gt;- 监控与LDAP同步相关的异常请求&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- N-able于上周一通知客户出现服务中断，最初将其归因于平台配置与服务依赖问题。 〔1〕&lt;br/&gt;- 上周三，公司改口称该中断实为安全事件，未经授权方访问了一台Hosted Cloud服务器，仪表盘与API被预防性下线。 〔1〕&lt;br/&gt;- 公司在周六晚间修复漏洞并恢复仪表盘与API访问，结束了自上周一开始的中断；邮件投递与垃圾邮件过滤全程未中断。 〔1〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 漏洞编号CVE-2026-134624，为服务端请求伪造（SSRF），允许具备高级API权限的用户在平台服务器上连接其选定的内部系统。 〔1〕&lt;br/&gt;- 受影响版本为早于20261121.1943的构建，该构建同时为修复版本；厂商给出CVSS 4.0评分9.3，且未声称可导致代码执行。 〔1〕&lt;br/&gt;- 漏洞位于Mail Assure在配置中继时执行LDAP同步所用的连接检查中，修复前该检查的目标不受限制，可指向任意内部主机与端口以探测可达性。 〔1〕&lt;br/&gt;- 厂商公告称，已认证的API用户可令服务器连接任意内部主机与端口、判断其可达性并向内部服务发送构造数据。 〔1〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- 公司未说明该漏洞是否为攻击者的入侵途径，入侵初始方式与可能接触到的凭据是否被实际窃取均未披露。 〔1〕&lt;br/&gt;- 公司称未发现客户数据（包括租户邮箱）被泄露的证据，修复后也未发现该服务器之外的利用迹象。 〔1〕&lt;br/&gt;- 公司表示此次泄露与N-central事件无关；后者中，公司在研究人员公布33个未修补漏洞后于11月9日下线其托管远程监控平台。 〔1〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 公司采取的响应包括下线受影响服务器、轮换内部平台凭据、吊销客户现有API令牌、使OAuth令牌失效并重置本地用户密码。 〔1〕&lt;br/&gt;- 托管平台本身已完成修补，Hosted Cloud用户无需自行安装；使用被吊销API或OAuth令牌的脚本与集成需更换新凭据，各合作伙伴已收到针对性指引。 〔1〕&lt;br/&gt;- SpamExperts Local Cloud运行于客户硬件并按周更新，事件声明仅涉及Hosted Cloud，因此本地云运营方应自行确认服务器处于20261121.1943构建。 〔1〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 调查仍在进行，已引入外部数字取证与事件响应团队，正式根因分析预计在昨日更新后两周内给出；隔离区、日志与邮箱同步的分阶段恢复时间尚未公布。 〔1〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. The Hacker News · N-able Discloses Critical Mail Assure Vulnerability Found During Breach Investigation&lt;br/&gt;   https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">report--9132e2a6-13b8-51e0-b301-20d6e9d43078</guid>
-      <title>ASP.NET反CSRF库严重漏洞遭利用导致未授权RCE</title>
-      <link>https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html</link>
-      <pubDate>Mon, 23 Nov 2026 16:48:28 GMT</pubDate>
-      <category>c:threat-intel</category>
-      <category>source:the-hacker-news</category>
-      <category>archive-analysis</category>
-      <category>daily-analysis</category>
-      <category>priority-high</category>
-      <category>rss-sec-stix</category>
-      <category>vulnerability</category>
-      <category>t:credential-theft</category>
-      <category>t:vulnerability</category>
-      <description>&lt;p&gt;研究人员发现已废弃的ASP.NET反CSRF库Idunno.AntiCsrf存在严重反序列化漏洞（CVE-2026-131914），允许未认证攻击者远程执行代码。该漏洞已被积极利用，影响版本0.9.1.0和0.9.1 Beta。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;该库已停止维护，漏洞CVSS评分9.3，且已被积极利用，影响仍在使用该库的ASP.NET WebForms应用。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 立即停止使用Idunno.AntiCsrf库&lt;br/&gt;- 检查ASP.NET WebForms应用是否引用该库并移除&lt;br/&gt;- 监控针对ASP.NET应用的异常POST请求&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 报道于2026年11月23日发布，披露该反CSRF库漏洞已被在野利用。 〔1〕&lt;br/&gt;- Google Cloud与Mandiant事件响应团队在本月早些时候发现该漏洞，Mandiant于上周发布警报。 〔1〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 受影响产品为第三方ASP.NET IHttpModule库Idunno.AntiCsrf（Idunno.AntiCsrf.dll），具体版本为0.9.1.0和0.9.1 Beta。 〔1〕&lt;br/&gt;- 该库用于为ASP.NET WebForms应用提供双提交Cookie式CSRF防护，项目已停止维护，自2008年12月起未再更新。 〔1〕&lt;br/&gt;- 漏洞编号为CVE-2026-131914，CVSS评分9.3（满分10.0），属于不安全反序列化问题。 〔1〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- 根因是模块在处理发往ASP.NET WebForms端点的HTTP POST请求时，使用无密钥的System.Web.UI.ObjectStateFormatter实例反序列化不可信的CSRF表单令牌数据，且未做MAC或签名校验。 〔1〕&lt;br/&gt;- Mandiant将该漏洞的可利用性评为“高”，指出利用仅需一个HTTP POST请求，无需事先认证或有效CSRF令牌。 〔1〕&lt;br/&gt;- Mandiant称攻击者可在配置的CSRF Cookie中填入任意非空值，并在CSRF表单字段中放入Base64编码的ObjectStateFormatter gadget链，从而以IIS工作进程w3wp.exe权限执行任意代码，完全攻陷Web应用服务器。 〔1〕&lt;br/&gt;- Mandiant警报明确表示已观察到在野活跃利用，但Google威胁情报团队未披露更多活动细节。 〔1〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- Google建议审计所有ASP.NET Web.config文件与bin/目录中是否引用Idunno.AntiCsrf或AntiCsrfModule，并检查IIS日志中发往.aspx端点、返回HTTP 302或HTTP 500且cs-bytes偏高的异常POST请求。 〔1〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 目前没有官方补丁，建议停用该库并替换为受支持的替代方案，如System.Web.Helpers.AntiForgery、ASP.NET WebForms Page.ViewStateUserKey配合经MAC校验/加密的ViewState，或ASP.NET Core的IAntiforgery。 〔1〕&lt;br/&gt;- 对存在利用迹象的环境，Google建议轮换Web.config与applicationHost.config中存储的所有机密（包括machineKey密钥、加密密钥和数据库凭据），并检查Web根目录是否存在未授权文件。 〔1〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 报道未披露在野利用的具体受害者、目标行业或地区，也未说明利用活动的时间线与规模，相关细节仍未知。 〔1〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. The Hacker News · Hackers Exploit Critical ASP.NET Anti-CSRF Library Flaw Allowing Unauthenticated RCE&lt;br/&gt;   https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">report--7e23cef2-bfec-541f-ac27-0ef6426770d5</guid>
-      <title>针对乌克兰政府机构的多阶段钓鱼攻击投递Azalea RAT</title>
-      <link>https://www.seqrite.com/blog/from-phishing-email-to-azalea-agent-uncovering-a-multi-stage-attack-on-ukrainian-government-bodies</link>
-      <pubDate>Mon, 23 Nov 2026 16:48:28 GMT</pubDate>
-      <category>c:threat-intel</category>
-      <category>source:seqrite</category>
-      <category>archive-analysis</category>
-      <category>daily-analysis</category>
-      <category>malware</category>
-      <category>priority-high</category>
-      <category>rss-sec-stix</category>
-      <category>t:malware</category>
-      <category>t:phishing</category>
-      <description>&lt;p&gt;Seqrite Labs分析了一起针对乌克兰政府机构的鱼叉式钓鱼活动，邮件包含与军事单位财务援助相关的RAR压缩包，内含恶意LNK文件，触发多阶段感染链，最终部署Azalea RAT 1.21.3。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;攻击链复杂，使用多个阶段加载器，最终投递Azalea RAT，且包含8个IOC，对政府目标威胁较大。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 警惕以官方信件为诱饵的RAR附件&lt;br/&gt;- 部署已发布的IOC进行检测&lt;br/&gt;- 监控LNK文件执行和后续加载器行为&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 2026年10月13日，攻击者从乌克兰政府域名sm.gov.ua的账号向顿涅茨克地区政府域名dn.gov.ua的收件人发送钓鱼邮件，邮件伪装为与乌克兰武装部队有关的转发消息。 〔1 · Initial Findings〕&lt;br/&gt;- 2026年10月23日，即攻击活动开始后不久，C2服务器3389端口上的自签名TLS证书被签发，证书CN为WIN-T893M9QAUV5，疑似遗留的默认Windows机器名。 〔1 · Infrastructure &amp;amp; Attribution〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 报告将受影响行业列为军事/政府，攻击目标为乌克兰政府机构人员，邮件发往顿涅茨克地区政府域名。 〔1 · Industries Affected〕&lt;br/&gt;- 钓鱼邮件携带的RAR压缩包以苏梅州军事管理局致A1836部队、关于重新分配三百万格里夫纳补贴的公文命名，压缩包内仅有一个伪装成PDF的LNK快捷方式。 〔1 · Initial Findings〕&lt;br/&gt;- 最终载荷为基于.NET的Azalea Agent 1.21.3远程访问木马，报告称其为MaaS生态中的商业化工具，具备反沙箱等丰富功能。 〔1〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- C2服务器IP 151.244.30.176位于AS399486，注册方为编号加拿大公司“12651980 CANADA INC.”，无公开品牌或可识别所有者。 〔1 · Infrastructure &amp;amp; Attribution〕&lt;br/&gt;- 被动DNS显示该IP的PTR记录为151-244-30-176.shatel.ir，符合伊朗ISP Shatel的命名惯例，该记录可追溯至2022年中并持续至2025年初，说明该网段此前约两年半属于Shatel网络。 〔1 · Infrastructure &amp;amp; Attribution〕&lt;br/&gt;- 报告明确表示尚未将该活动关联到任何已知威胁行为体，未发现与已报告集群的确凿基础设施重叠，因此将其作为未归因活动跟踪。 〔1 · Infrastructure &amp;amp; Attribution〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- 第一阶段LNK通过cmd.exe调用系统自带curl从C2下载第二阶段可执行文件，保存为临时目录下的rrfv01nekfc.exe并在后台执行。 〔1〕&lt;br/&gt;- 第四阶段NativeLoader通过WinHTTP以Mozilla/5.0用户代理、无代理方式连接151.244.30.176的80端口，GET请求路径为/505a3c0c-3cf2-4f5d-83b7-f6637ca3209f，可作为网络侧检测点。 〔1 · Configuration discovery and decoding〕&lt;br/&gt;- Azalea代理通过TLS连接151.244.30.176的443端口，并向/api/health路径发送心跳，该信息来自解密后的配置与字符串表。 〔1〕&lt;br/&gt;- FOFA扫描发现该服务器运行OpenSSH、NGINX、RDP和Prometheus Node Exporter，8010端口有Go fasthttp服务疑似与Azalea C2通信相关，另有约30个20012–20233端口的HTTP监听器及20201端口的认证SOCKS5代理，布局类似FRP隧道。 〔1 · Infrastructure &amp;amp; Attribution〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 报告仅列出Seqrite对LNK下载器的检测名称Lnk.Trojan.Downloader.51504.GC，未说明清除、隔离或修复状态，也未披露受害者侧处置结果。 〔1 · SEQRITE Protection〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 报告未确认具体受害个人或机构是否已被成功入侵，仅说明观察到针对乌克兰政府机构的钓鱼活动；Azalea为多运营者共用的商业MaaS工具，缺乏唯一归因依据。 〔1 · Conclusion〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. Seqrite Labs · From Phishing Email to Azalea Agent: Uncovering a Multi-Stage Attack on Ukrainian Government Bodies&lt;br/&gt;   https://www.seqrite.com/blog/from-phishing-email-to-azalea-agent-uncovering-a-multi-stage-attack-on-ukrainian-government-bodies&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">report--79ef8eed-5705-5734-b0de-9d5169b0cf6a</guid>
-      <title>GL.iNet云漏洞被利用感染路由器和KVM设备</title>
-      <link>https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html</link>
-      <pubDate>Mon, 23 Nov 2026 16:48:28 GMT</pubDate>
-      <category>c:threat-intel</category>
-      <category>source:bleepingcomputer</category>
-      <category>source:the-hacker-news</category>
-      <category>archive-analysis</category>
-      <category>daily-analysis</category>
-      <category>priority-high</category>
-      <category>rss-sec-stix</category>
-      <category>vulnerability</category>
-      <category>t:cloud</category>
-      <category>t:malware</category>
-      <category>t:vulnerability</category>
-      <description>&lt;p&gt;GL.iNet确认攻击者利用其云远程管理服务中的漏洞，在客户路由器和KVM设备上安装恶意软件。公司已修复漏洞并阻断攻击路径，但已感染设备仍需用户手动清除。攻击者具体入侵方式和感染规模尚未披露。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;攻击者利用GL.iNet GoodCloud远程管理服务漏洞安装自定义恶意软件，部分用户报告后门和反向shell，且云修复无法清除已感染设备。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 检查GL.iNet设备是否安装最新安全固件&lt;br/&gt;- 监控设备是否存在异常后门或反向shell连接&lt;br/&gt;- 对已感染设备进行取证和清理&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- GL.iNet于2026年11月20日发布安全公告，确认有未授权方利用其云远程管理服务中的漏洞访问设备并安装恶意软件。 〔1 · Summary〕&lt;br/&gt;- 一名GL-RM1 KVM设备所有者的网络日志显示，设备在11月19日从66.245.219[.]252下载了恶意ni.sh脚本及额外可执行载荷。 〔1 · Malware and reverse shells discovered〕&lt;br/&gt;- RemoteToHome Consulting称，其管理的一台GL-AXT1800路由器上的root级反向shell于周五晚间启动并连接170.39.226[.]219，另有两名所有者报告同型号同固件4.8.3且开启GoodCloud时出现相同shell。 〔2〕&lt;br/&gt;- 部分从GL.iNet设备恢复的恶意文件时间戳可追溯至2025年12月，提示部分设备可能已被入侵数月，但尚不清楚是否与11月20日攻击属同一威胁行为者。 〔1 · Malware and reverse shells discovered〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 受影响产品包括GL.iNet的路由器和KVM设备，部分用户报告出现后门和反向shell，使攻击者可远程访问被感染设备。 〔1 · Summary〕&lt;br/&gt;- RemoteToHome分析其拥有或管理的183台路由器，在152台上发现可疑活动，其中24台存在root级反向shell、47台存在较旧持久后门、81台显示攻击者命令已执行的证据。 〔1 · Malware and reverse shells discovered〕&lt;br/&gt;- GL.iNet仍在调查连接到被感染KVM设备的计算机是否遭到入侵，因为恶意软件可能使攻击者访问KVM所控制的计算机。 〔1 · Summary〕&lt;br/&gt;- GL.iNet未披露攻击者如何利用其云平台、受影响客户数量，以及是否从被入侵设备窃取信息。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- RemoteToHome研究人员发现GoodCloud客户端中AstroWarp/SD-WAN功能的一个处理程序存在潜在命令注入漏洞，该处理程序将云端提供的值未经充分校验传入以root权限执行的shell命令，但GL.iNet尚未确认该漏洞被用于此次攻击。 〔1 · Malware and reverse shells discovered〕&lt;br/&gt;- ni.sh脚本含中文开发者注释，描述其持久化机制、上报功能及与GL.iNet云管理软件的交互，表明可能由中文使用者编写；这是语言线索而非确定归因。 〔1 · Malware and reverse shells discovered〕&lt;br/&gt;- RemoteToHome指出其发现可能与其他GL.iNet客户情况不同，较旧的后门感染也可能与11月攻击无关。 〔1 · Malware and reverse shells discovered〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- GL.iNet最初建议查找以crond -i /tmp/.log运行的进程作为入侵指标，但论坛成员警告该检测可能无法识别所有被入侵设备，包括感染其他后门或运行反向shell的设备。 〔1 · Summary〕&lt;br/&gt;- RemoteToHome称该反向shell不留下文件，设备重启后痕迹消失，且厂商公布的进程标记在已确认存在shell的路由器上并不存在。 〔2〕&lt;br/&gt;- 恶意安装程序会将合法netstat工具替换为过滤掉与66.245.219[.]252连接的修改版shell脚本，可能向检查网络连接的管理员隐藏恶意通信；论坛警告运行netstat前应确认/bin/netstat仍指向busybox。 〔1 · Malware and reverse shells discovered〕&lt;br/&gt;- 被入侵的GL-RM1 KVM所有者报告设备每天与约1800个住宅IP地址通信并反复联系TRON区块链API，表现出类似点对点网络的活动，但这些连接的目的尚不明确。 〔1 · Malware and reverse shells discovered〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- GL.iNet表示已修复云漏洞并阻断此次事件所用访问路径，设备无法再通过该路径新感染，但这些措施不会清除已感染设备上的恶意软件。 〔1 · Summary〕&lt;br/&gt;- GL.iNet在更新后的公告中列出路由器和KVM的稳定安全固件，并称更新可在保留设置的情况下清除此次事件中识别的恶意软件而无需恢复出厂设置，取代了此前建议对感染设备恢复出厂的指引。 〔2 · What the Update Does and Does Not Remove〕&lt;br/&gt;- KVM设备最低修复版本为：RM10、RM1、RM1V2、RM1PE、RM4PE需1.10.3或更高，RM10RC需1.10.3 beta或更高，RMQ1需1.8.7或更高。 〔1 · Summary〕&lt;br/&gt;- RemoteToHome的KVM固件分析显示，将RM1升级到较早的1.10.2安全版本并保留设置时，设备密码文件、SSH密钥和用户目录会被保留，而该目录含每次启动运行的脚本，植入脚本能否在升级后存活尚未测试。 〔2 · What the Update Does and Does Not Remove〕&lt;br/&gt;- 研究人员建议对有入侵迹象的设备在不保留设置的情况下重装固件，并将所有存储的密钥视为已泄露，包括VPN密钥、Wi-Fi和管理员密码、云凭据及SSH密钥；这与厂商公告的建议存在分歧。 〔2 · What the Update Does and Does Not Remove〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 攻击者身份、受影响设备数量以及云服务本身如何被入侵仍未知，截至发稿The Hacker News未找到该漏洞的CVE编号。 〔2 · What the Update Does and Does Not Remove〕&lt;br/&gt;- RemoteToHome发现的GoodCloud客户端命令注入漏洞尚未获GL.iNet确认，且该未校验代码自2024年12月5日GL-MT3000版本起就存在于固件中，其长期存在不代表攻击始于当时。 〔2〕&lt;br/&gt;- KVM所有者未保留下载的文件，设备如何被感染尚未确认；另有研究人员向厂商报告了云客户端中第二个独立弱点，细节待修复后公布。 〔2〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. BleepingComputer · Hackers exploit GL.iNet cloud flaw to infect routers, KVM devices&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices&lt;br/&gt;2. The Hacker News · Hackers Exploited GL.iNet Cloud Flaw to Install Malware on Routers and KVM Devices&lt;br/&gt;   https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">report--42a2c15f-2be1-5b96-bb97-338afef0b71e</guid>
-      <title>ScreenConnect严重漏洞被利用劫持MSP技术人员PC</title>
-      <link>https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html</link>
-      <pubDate>Mon, 23 Nov 2026 16:48:28 GMT</pubDate>
-      <category>c:threat-intel</category>
-      <category>source:the-hacker-news</category>
-      <category>archive-analysis</category>
-      <category>daily-analysis</category>
-      <category>priority-high</category>
-      <category>rss-sec-stix</category>
-      <category>vulnerability</category>
-      <category>t:credential-theft</category>
-      <category>t:malware</category>
-      <category>t:vulnerability</category>
-      <description>&lt;p&gt;攻击者正在利用ConnectWise ScreenConnect的一个已修补严重漏洞（CVE-2026-84869），针对MSP服务器。攻击者通过guest推送批处理文件，解码Telegram bot令牌，下载MSI安装程序并启动恶意ScreenConnect客户端，从而获得远程访问权限。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;漏洞CVSS评分9.9，攻击者可在约9秒内完成从利用到部署恶意ScreenConnect客户端的全过程，直接威胁MSP及其客户。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 确保ScreenConnect服务器已更新至最新版本&lt;br/&gt;- 监控异常的批处理文件执行和Telegram API通信&lt;br/&gt;- 检查ScreenConnect客户端连接是否指向未知中继&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 2026年11月12日，Huntress 观察到某 MSP 技术员工作站被利用，约9秒内完成访客推送批处理、向 Telegram 机器人回连、从 masterdarky[.]com 下载安装程序并启动指向攻击者中继的恶意 ScreenConnect 客户端。 〔1〕&lt;br/&gt;- 相关活动被观测于2026年10月20日至11月16日之间，攻击者以盲扫方式向服务器投放请求。 〔1〕&lt;br/&gt;- 2026年10月的一起定向攻击中，攻击者以访客身份加入技术员创建的三次真实会话，并要求客户运行文件，将 Sync.bat 投放至技术员机器的 Windows 启动文件夹。 〔1〕&lt;br/&gt;- 截至2026年11月13日，Huntress 已在至少118台自托管 ScreenConnect 服务器上看到相关活动，自11月3日以来共发现2,408个未授权会话。 〔1〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 漏洞为 CVE-2026-84869，CVSS 评分9.9，属 ScreenConnect 客户端严重缺陷，允许访客在接入的技术员主机上传输并执行恶意载荷。 〔1〕&lt;br/&gt;- 攻击目标为 MSP 服务器及其技术员工作站；技术员工作站通常保存 RMM 控制台、凭据和所有客户访问权限，因此成为高价值目标。 〔1〕&lt;br/&gt;- 另有一批数千个未授权访客会话来自以加密货币交易所命名的机器（如 BITMEX-BOT、KUCOIN-SRV、LAPTOP-BINANCE），意在诱骗技术员连接；目前未观察到后续文件传输或命令执行等恶意行为。 〔1〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- 文章将本次利用与另一波攻击区分开：后者通过第三方扩展的认证缺陷未授权访问合作伙伴 ScreenConnect 环境，并部署 SCKit 恶意工具包，再借该漏洞传播至技术员工作站。 〔1〕&lt;br/&gt;- 攻击者从可公开下载的 ScreenConnect Access 安装程序中提取中继地址，用以向对应服务器注册访客客户端，再伪造访客会话并使其显示为在线。 〔1〕&lt;br/&gt;- Huntress 称这些未授权访客机器来自模拟 Windows ScreenConnect 客户端的脚本化模拟器，几乎所有连接均来自单一 IONOS 托管 IP 74.208.158[.]106。 〔1〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- 批处理脚本 update_224ac089.bat 会解码 Base64 编码的 Telegram 机器人令牌与聊天 ID 以登记新感染，随后下载伪装成 Windows 更新的 WindowsUpdate.msi 以启动 ScreenConnect 客户端。 〔1〕&lt;br/&gt;- 在另一案例中，IP 91.224.92[.]167 的访客机器在技术员加入会话两秒后推送看似无害的 marker.txt，作为探测漏洞可利用性的“金丝雀”信号，随后才发送真实载荷。 〔1〕&lt;br/&gt;- 盲扫访客的请求具有重复性，且会话名为空或使用默认样式的 Windows 主机名，可作为识别异常访客的线索。 〔1〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 建议将技术员的 ScreenConnect 主机客户端升级至26.6.5或更高版本，排查暴露迹象、隔离受影响工作站并轮换该工作站可达的所有凭据。 〔1〕&lt;br/&gt;- 若无法立即修补，建议从角色和会话组中移除 TransferFiles 权限，以阻断访客向技术员主机传文件的能力。 〔1〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 文章称该漏洞“现已修补”，但未给出补丁发布或修复的具体日期，也未说明各受影响版本范围。 〔1〕&lt;br/&gt;- 文章未明确将本次利用归因于特定威胁组织，也未说明除已观测到的 MSP 技术员工作站外是否有确认的客户侧受害者。 〔1〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. The Hacker News · Hackers Exploit Critical ScreenConnect Flaw to Hijack MSP Technician PCs Without Warning&lt;br/&gt;   https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">report--2eb7bd07-d098-5e05-ae19-4923c1e169a0</guid>
-      <title>CISA警告Cisco Expressway严重RCE漏洞正被积极利用</title>
-      <link>https://www.bleepingcomputer.com/news/security/cisa-flags-critical-cisco-expressway-rce-flaw-as-actively-exploited</link>
-      <pubDate>Mon, 23 Nov 2026 16:48:28 GMT</pubDate>
-      <category>c:threat-intel</category>
-      <category>source:bleepingcomputer</category>
-      <category>archive-analysis</category>
-      <category>daily-analysis</category>
-      <category>priority-critical</category>
-      <category>rss-sec-stix</category>
-      <category>vulnerability</category>
-      <category>t:credential-theft</category>
-      <category>t:vulnerability</category>
-      <description>&lt;p&gt;CISA警告攻击者正在利用Cisco Expressway Series的一个严重漏洞（CVE-2026-76466）。该漏洞源于硬编码凭证和客户端证书验证不完整，允许未认证攻击者以root权限远程执行任意操作系统命令。Cisco已于10月发布补丁。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;CISA确认该漏洞已被积极利用，影响联邦机构，且可未授权远程以root权限执行命令，风险极高。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 立即为Cisco Expressway-C和Expressway-E设备安装最新补丁&lt;br/&gt;- 监控针对数据库服务的异常RPC调用&lt;br/&gt;- 审查集群配置中的证书验证设置&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 思科于十月下旬发布安全补丁修复该漏洞，当时其PSIRT表示未发现野外利用或公开的概念验证利用代码。 〔1 · Summary〕&lt;br/&gt;- CISA在周五将该漏洞标记为已被积极利用，并于周二将其加入已知被利用漏洞（KEV）目录。 〔1 · Summary〕&lt;br/&gt;- 俄罗斯网络安全公司F6于周四表示，观察到攻击者利用一个未具名的AI助手成功利用该漏洞。 〔1 · Exploited to gain root on Internet-exposed devices〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 受影响产品为配置在集群中的Cisco Expressway-C和Cisco Expressway-E设备，这些设备是企业协作网关，用于连接内部语音视频系统与外部网络及远程用户。 〔1 · Summary〕&lt;br/&gt;- 该漏洞编号为CVE-2026-76466，源于使用硬编码凭据以及未能完整验证客户端证书，可使未认证攻击者以root权限远程执行任意操作系统命令。 〔1 · Summary〕&lt;br/&gt;- F6称攻击者最初攻陷两台面向互联网的Cisco Expressway设备，并通过其中一台进入组织内部网络中的另外两个集群节点。 〔1 · Exploited to gain root on Internet-exposed devices〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- 思科说明，持有相关cookie的攻击者可连接数据库服务并调用特定远程过程调用（RPC）命令来利用该漏洞。 〔1 · Summary〕&lt;br/&gt;- F6报告称攻击者获得root权限后使用定制Python脚本扫描网络、发现可访问的SMB资源、与SQL Server和WinRM交互并探查GitLab仓库，以窃取凭据等敏感信息。 〔1 · Exploited to gain root on Internet-exposed devices〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- CISA依据约束性操作指令BOD 26-04，要求美国联邦文职行政部门（FCEB）机构在三天内加固系统。 〔1 · Summary〕&lt;br/&gt;- 尽管BOD 26-04仅针对联邦机构，CISA仍敦促包括私营部门安全团队在内的所有网络防御者优先修补该漏洞，以阻止可能针对其网络的持续攻击。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- CISA尚未公布这些持续攻击的细节，目前关于在野利用的具体情况主要来自F6的披露。 〔1 · Exploited to gain root on Internet-exposed devices〕&lt;br/&gt;- 思科在发布补丁时称其PSIRT并不知晓该漏洞的野外积极利用或公开的概念验证利用代码，这与CISA后来的积极利用标记存在时间差。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. BleepingComputer · CISA flags critical Cisco RCE flaw as actively exploited in attacks&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/cisa-flags-critical-cisco-expressway-rce-flaw-as-actively-exploited&lt;/p&gt;</description>
     </item>
     <item>
       <guid isPermaLink="false">report--422547b4-a4cd-596f-9701-2e271a3b0c60</guid>
