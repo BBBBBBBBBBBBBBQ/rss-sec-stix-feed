@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--1d03edea-412f-530d-82bd-c2d13a159837",
+  "id": "bundle--bf70ad1d-e9c1-586a-bb18-c6fc64679bbe",
   "objects": [
     {
       "type": "attack-pattern",
@@ -556,10 +556,12 @@
       "value": "asia.adoptionsanjose.com",
       "x_opencti_labels": [
         "c:threat-intel",
+        "source:socket-dev",
         "source:stepsecurity",
-        "t:supply-chain",
+        "t:github-actions",
         "t:malware",
-        "t:github-actions"
+        "t:supply-chain",
+        "t:vulnerability"
       ],
       "spec_version": "2.1"
     },
@@ -879,10 +881,12 @@
       "value": "usa.adoptionsanjose.com",
       "x_opencti_labels": [
         "c:threat-intel",
+        "source:socket-dev",
         "source:stepsecurity",
-        "t:supply-chain",
+        "t:github-actions",
         "t:malware",
-        "t:github-actions"
+        "t:supply-chain",
+        "t:vulnerability"
       ],
       "spec_version": "2.1"
     },
@@ -1049,10 +1053,12 @@
       "value": "adoptionsanjose.com",
       "x_opencti_labels": [
         "c:threat-intel",
+        "source:socket-dev",
         "source:stepsecurity",
-        "t:supply-chain",
+        "t:github-actions",
         "t:malware",
-        "t:github-actions"
+        "t:supply-chain",
+        "t:vulnerability"
       ],
       "spec_version": "2.1"
     },
@@ -1274,6 +1280,18 @@
     },
     {
       "type": "domain-name",
+      "id": "domain-name--ab4edcbe-6202-51ab-adfa-4c1cb063e25c",
+      "value": "verify.windows-upgrade.app",
+      "x_opencti_labels": [
+        "c:threat-intel",
+        "source:the-hacker-news",
+        "t:malware",
+        "t:vulnerability"
+      ],
+      "spec_version": "2.1"
+    },
+    {
+      "type": "domain-name",
       "id": "domain-name--ab95ba76-9ffa-556c-9b5d-65eb8dd1d7b5",
       "value": "static.quorashift.cc",
       "x_opencti_labels": [
@@ -1319,6 +1337,20 @@
         "c:threat-intel",
         "source:cisco-talos-iocs",
         "t:credential-theft"
+      ],
+      "spec_version": "2.1"
+    },
+    {
+      "type": "domain-name",
+      "id": "domain-name--ba0c53e8-833e-5082-9a41-85c01d03f872",
+      "value": "x132v.com",
+      "x_opencti_labels": [
+        "c:threat-intel",
+        "source:socket-dev",
+        "t:supply-chain",
+        "t:malware",
+        "t:vulnerability",
+        "t:github-actions"
       ],
       "spec_version": "2.1"
     },
@@ -3646,6 +3678,15 @@
     },
     {
       "type": "identity",
+      "id": "identity--78917f36-470d-5b54-9bff-786691363d19",
+      "name": "ThreatMon",
+      "identity_class": "organization",
+      "spec_version": "2.1",
+      "created": "2026-12-12T16:48:34.000Z",
+      "modified": "2026-12-12T16:48:34.000Z"
+    },
+    {
+      "type": "identity",
       "id": "identity--7a862cf4-bb35-5e55-af2c-7d7d79f7759c",
       "name": "Securelist",
       "identity_class": "organization",
@@ -3738,21 +3779,27 @@
       ],
       "external_references": [
         {
+          "source_name": "Socket",
+          "url": "https://socket.dev/blog/zotero-mcp-compromise"
+        },
+        {
           "source_name": "Step Security Blog",
           "url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised"
         }
       ],
       "labels": [
         "c:threat-intel",
+        "source:socket-dev",
         "source:stepsecurity",
-        "t:supply-chain",
+        "t:github-actions",
         "t:malware",
-        "t:github-actions"
+        "t:supply-chain",
+        "t:vulnerability"
       ],
       "x_opencti_main_observable_type": "Domain-Name",
       "spec_version": "2.1",
       "created": "2026-12-11T16:49:06.000Z",
-      "modified": "2026-12-11T16:49:06.000Z"
+      "modified": "2026-12-12T16:48:34.000Z"
     },
     {
       "type": "indicator",
@@ -4096,21 +4143,27 @@
       ],
       "external_references": [
         {
+          "source_name": "Socket",
+          "url": "https://socket.dev/blog/zotero-mcp-compromise"
+        },
+        {
           "source_name": "Step Security Blog",
           "url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised"
         }
       ],
       "labels": [
         "c:threat-intel",
+        "source:socket-dev",
         "source:stepsecurity",
-        "t:supply-chain",
+        "t:github-actions",
         "t:malware",
-        "t:github-actions"
+        "t:supply-chain",
+        "t:vulnerability"
       ],
       "x_opencti_main_observable_type": "Domain-Name",
       "spec_version": "2.1",
       "created": "2026-12-11T16:49:06.000Z",
-      "modified": "2026-12-11T16:49:06.000Z"
+      "modified": "2026-12-12T16:48:34.000Z"
     },
     {
       "type": "indicator",
@@ -8475,34 +8528,6 @@
     },
     {
       "type": "indicator",
-      "id": "indicator--792efe3c-2d6b-5ca3-a58e-da42bfe1ea41",
-      "name": "172.235.245.49",
-      "pattern": "[ipv4-addr:value = '172.235.245.49']",
-      "pattern_type": "stix",
-      "pattern_version": "2.1",
-      "valid_from": "2026-11-28T16:47:58.000Z",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "external_references": [
-        {
-          "source_name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html"
-        }
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:the-hacker-news",
-        "t:credential-theft",
-        "t:vulnerability"
-      ],
-      "x_opencti_main_observable_type": "IPv4-Addr",
-      "spec_version": "2.1",
-      "created": "2026-11-28T16:47:58.000Z",
-      "modified": "2026-11-28T16:47:58.000Z"
-    },
-    {
-      "type": "indicator",
       "id": "indicator--79c3af56-5621-5822-b735-3dc706a3211b",
       "name": "99573a79f393299049216237d0d23761d67f6a8507a7a0cfe17cb30837f68f00",
       "pattern": "[file:hashes.'SHA-256' = '99573a79f393299049216237d0d23761d67f6a8507a7a0cfe17cb30837f68f00']",
@@ -9341,21 +9366,27 @@
       ],
       "external_references": [
         {
+          "source_name": "Socket",
+          "url": "https://socket.dev/blog/zotero-mcp-compromise"
+        },
+        {
           "source_name": "Step Security Blog",
           "url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised"
         }
       ],
       "labels": [
         "c:threat-intel",
+        "source:socket-dev",
         "source:stepsecurity",
-        "t:supply-chain",
+        "t:github-actions",
         "t:malware",
-        "t:github-actions"
+        "t:supply-chain",
+        "t:vulnerability"
       ],
       "x_opencti_main_observable_type": "Domain-Name",
       "spec_version": "2.1",
       "created": "2026-12-11T16:49:06.000Z",
-      "modified": "2026-12-11T16:49:06.000Z"
+      "modified": "2026-12-12T16:48:34.000Z"
     },
     {
       "type": "indicator",
@@ -9949,6 +9980,36 @@
       "spec_version": "2.1",
       "created": "2026-11-21T16:48:06.000Z",
       "modified": "2026-11-21T16:48:06.002Z"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--a01bdf5c-ad74-577a-a3cc-5c142bb2d4ef",
+      "name": "x132v.com",
+      "pattern": "[domain-name:value = 'x132v.com']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-12-12T16:48:34.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "external_references": [
+        {
+          "source_name": "Socket",
+          "url": "https://socket.dev/blog/zotero-mcp-compromise"
+        }
+      ],
+      "labels": [
+        "c:threat-intel",
+        "source:socket-dev",
+        "t:supply-chain",
+        "t:malware",
+        "t:vulnerability",
+        "t:github-actions"
+      ],
+      "x_opencti_main_observable_type": "Domain-Name",
+      "spec_version": "2.1",
+      "created": "2026-12-12T16:48:34.000Z",
+      "modified": "2026-12-12T16:48:34.000Z"
     },
     {
       "type": "indicator",
@@ -12068,6 +12129,64 @@
     },
     {
       "type": "indicator",
+      "id": "indicator--d6515218-1454-56be-8ef2-f446f38c0f0f",
+      "name": "verify.windows-upgrade.app",
+      "pattern": "[domain-name:value = 'verify.windows-upgrade.app']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-12-12T16:48:34.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "external_references": [
+        {
+          "source_name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
+        }
+      ],
+      "labels": [
+        "c:threat-intel",
+        "source:the-hacker-news",
+        "t:malware",
+        "t:vulnerability"
+      ],
+      "x_opencti_main_observable_type": "Domain-Name",
+      "spec_version": "2.1",
+      "created": "2026-12-12T16:48:34.000Z",
+      "modified": "2026-12-12T16:48:34.000Z"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--d67749d6-c205-5c79-a5ba-45abda7c738f",
+      "name": "https://x132v.com/",
+      "pattern": "[url:value = 'https://x132v.com/']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-12-12T16:48:34.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "external_references": [
+        {
+          "source_name": "Socket",
+          "url": "https://socket.dev/blog/zotero-mcp-compromise"
+        }
+      ],
+      "labels": [
+        "c:threat-intel",
+        "source:socket-dev",
+        "t:supply-chain",
+        "t:malware",
+        "t:vulnerability",
+        "t:github-actions"
+      ],
+      "x_opencti_main_observable_type": "Url",
+      "spec_version": "2.1",
+      "created": "2026-12-12T16:48:34.000Z",
+      "modified": "2026-12-12T16:48:34.000Z"
+    },
+    {
+      "type": "indicator",
       "id": "indicator--d83f0b70-7467-519d-8b3c-8bd38a852864",
       "name": "paternal-angrily.com",
       "pattern": "[domain-name:value = 'paternal-angrily.com']",
@@ -13884,18 +14003,6 @@
     },
     {
       "type": "ipv4-addr",
-      "id": "ipv4-addr--1e0810dd-3682-5527-b023-1445587ad7dc",
-      "value": "172.235.245.49",
-      "x_opencti_labels": [
-        "c:threat-intel",
-        "source:the-hacker-news",
-        "t:credential-theft",
-        "t:vulnerability"
-      ],
-      "spec_version": "2.1"
-    },
-    {
-      "type": "ipv4-addr",
       "id": "ipv4-addr--1fa56763-2bf0-5633-811f-34a9d6819b0b",
       "value": "182.255.88.100",
       "x_opencti_labels": [
@@ -14815,6 +14922,16 @@
       "spec_version": "2.1",
       "created": "2026-11-21T16:48:06.000Z",
       "modified": "2026-11-21T16:48:06.000Z"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--10b8c4d3-e814-5dea-860a-5134c8ca4563",
+      "relationship_type": "based-on",
+      "source_ref": "indicator--d6515218-1454-56be-8ef2-f446f38c0f0f",
+      "target_ref": "domain-name--ab4edcbe-6202-51ab-adfa-4c1cb063e25c",
+      "spec_version": "2.1",
+      "created": "2026-12-12T16:48:34.000Z",
+      "modified": "2026-12-12T16:48:34.000Z"
     },
     {
       "type": "relationship",
@@ -16808,6 +16925,16 @@
     },
     {
       "type": "relationship",
+      "id": "relationship--b0efe798-d5c6-51bc-90be-b55f89aa6e5e",
+      "relationship_type": "based-on",
+      "source_ref": "indicator--d67749d6-c205-5c79-a5ba-45abda7c738f",
+      "target_ref": "url--e177b28e-8e92-5e11-8602-f2724552011b",
+      "spec_version": "2.1",
+      "created": "2026-12-12T16:48:34.000Z",
+      "modified": "2026-12-12T16:48:34.000Z"
+    },
+    {
+      "type": "relationship",
       "id": "relationship--b134ac31-3955-5918-9ceb-6df88c691444",
       "relationship_type": "based-on",
       "source_ref": "indicator--7612d36f-59ad-5478-8739-6f5a3c322d03",
@@ -16815,6 +16942,16 @@
       "spec_version": "2.1",
       "created": "2026-12-11T16:49:06.000Z",
       "modified": "2026-12-11T16:49:06.000Z"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--b1f01a08-3164-54b2-b046-f76d2555bcd1",
+      "relationship_type": "based-on",
+      "source_ref": "indicator--a01bdf5c-ad74-577a-a3cc-5c142bb2d4ef",
+      "target_ref": "domain-name--ba0c53e8-833e-5082-9a41-85c01d03f872",
+      "spec_version": "2.1",
+      "created": "2026-12-12T16:48:34.000Z",
+      "modified": "2026-12-12T16:48:34.000Z"
     },
     {
       "type": "relationship",
@@ -17718,16 +17855,6 @@
     },
     {
       "type": "relationship",
-      "id": "relationship--ee28e490-b4f9-5ec5-b7b9-ed6a014d7d2b",
-      "relationship_type": "based-on",
-      "source_ref": "indicator--792efe3c-2d6b-5ca3-a58e-da42bfe1ea41",
-      "target_ref": "ipv4-addr--1e0810dd-3682-5527-b023-1445587ad7dc",
-      "spec_version": "2.1",
-      "created": "2026-11-28T16:47:58.000Z",
-      "modified": "2026-11-28T16:47:58.000Z"
-    },
-    {
-      "type": "relationship",
       "id": "relationship--ef8644e5-1374-5035-85df-5ef9acd0133e",
       "relationship_type": "based-on",
       "source_ref": "indicator--01d647f3-f64d-596a-bcbb-884ec6aa2a2b",
@@ -18015,41 +18142,6 @@
     },
     {
       "type": "report",
-      "id": "report--0c3b6e90-60a5-553b-b9c5-4143c06ad135",
-      "name": "美国空军Cloud One平台据报遭入侵，攻击者利用未识别软件漏洞",
-      "published": "2026-11-28T16:47:58.000Z",
-      "description": "据路透社报道，黑客入侵了美国空军的Cloud One计算平台，该平台用于托管和管理支持军事行动、人事管理、后勤和维护的应用。入侵在最近一个月内的平台升级过程中被发现，扰乱了应用迁移和软件更新。一名消息人士称攻击者利用了一个未识别的软件漏洞获取访问权限，可能暴露敏感军事作战和后勤信息。美国网络司令部据报已介入评估影响，攻击者身份、攻击范围以及是否窃取数据目前未知。空军拒绝评论受影响系统的安全或运营状态。\n\n影响\n针对美国国防部云平台的入侵可能暴露敏感军事作战和后勤信息，尽管细节尚未确认，但涉及联邦机构系列攻击，影响范围可能较大。\n\n防御建议\n- 关注美国空军和网络司令部后续披露，评估漏洞是否影响自身使用的类似云平台\n- 对国防相关云环境加强漏洞管理和异常访问监控\n\n### 时间线\n\n- 报道称，美国空军 Cloud One 平台遭入侵一事是在过去一个月内、对该云平台进行升级时被发现的，入侵导致应用迁移和软件更新受阻。 〔1 · Summary〕\n- 该报道发布于 2026 年 11 月 27 日，作者为 Lawrence Abrams。 〔1 · Summary〕\n\n### 影响范围\n\n- Cloud One 于 2017 年推出，是由美国空军管理的企业云计算平台，供国防部各机构托管和管理支持军事行动、人事管理、后勤和维护的应用。 〔1 · Summary〕\n- 报道援引消息人士称，攻击者可能接触到敏感的军事作战与后勤信息，但报道未确认具体受害系统或数据是否被窃取。 〔1 · Summary〕\n\n### 归因与依据\n\n- 一名向路透社发言的消息人士称，攻击者利用一个尚未识别的软件漏洞获得平台访问权限；报道未给出漏洞编号、受影响产品或版本，归因置信度低。 〔1 · Summary〕\n- 报道明确表示，攻击者身份、攻击范围以及是否有数据被窃取目前均不清楚，因此不能将此次事件归因于任何特定组织。 〔1 · Summary〕\n\n### 检测线索\n\n- 报道未提供可用于日志或主机验证的检测线索，如具体漏洞、入侵指标或受影响版本；唯一可核对的时间线索是入侵在平台升级期间被发现。 〔1 · Summary〕\n\n### 响应与修复\n\n- 据报道，美国网络司令部已被召入评估影响；空军拒绝就受影响系统的安全或运行状态置评，仅表示持续采取措施保护其信息、系统和任务能力。 〔1 · Summary〕\n- 空军对路透社表示不对受影响系统的安全或运行状态发表评论，并称持续采取措施保护信息、系统与任务能力；报道未披露修复状态。 〔1 · Summary〕\n\n### 证据局限\n\n- 报道将此次空军事件与近期披露的 FBI、CIA、ODNI、NGA 及 FinCEN 等联邦机构事件并列，但明确指出尚不清楚这些事件之间是否存在关联。 〔1 · Summary〕\n- 报道称尚不清楚针对空军、FBI 或 FinCEN 的攻击是否使用了 ARTEX 或其他 AI 黑客工具，因此不能把 ARTEX 相关活动与本次空军事件挂钩。 〔1 · AI-powered hacking tools fuel cyberattacks〕\n- 报道中关于 CIA 事件使用 ARTEX 平台的说法仅为“据报道”，且 ARTEX 相关攻击的描述来自 FBI 公告，与空军事件无直接证据联系。 〔1 · AI-powered hacking tools fuel cyberattacks〕\n\n### 研判来源\n\n1. BleepingComputer · US Air Force cloud platform reportedly hacked in latest federal breach\n   https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach",
-      "lang": "zh",
-      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
-      "report_types": [
-        "threat-report"
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:bleepingcomputer",
-        "archive-analysis",
-        "daily-analysis",
-        "priority-medium",
-        "rss-sec-stix",
-        "vulnerability",
-        "t:cloud",
-        "t:vulnerability"
-      ],
-      "object_refs": [
-        "identity--ff7db49d-3869-5117-985e-f616dabbe30a"
-      ],
-      "external_references": [
-        {
-          "source_name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-28T16:47:58.000Z",
-      "modified": "2026-11-28T16:47:58.000Z"
-    },
-    {
-      "type": "report",
       "id": "report--0c44df97-8b15-589a-95eb-0db673ad1aac",
       "name": "Ivanti ITSM CVSS 10.0 RCE漏洞补丁发布次日即遭攻击尝试",
       "published": "2026-12-10T16:48:09.000Z",
@@ -18166,6 +18258,41 @@
       "spec_version": "2.1",
       "created": "2026-12-06T16:47:51.000Z",
       "modified": "2026-12-06T16:47:51.000Z"
+    },
+    {
+      "type": "report",
+      "id": "report--1d7db5e4-008c-5ffc-84ec-f2cf1eb9f8a8",
+      "name": "德国警方查封 Chaos 勒索软件网站并确认与 BlackSuit 关联",
+      "published": "2026-12-12T16:48:34.000Z",
+      "description": "德国警方查封了 Chaos 勒索软件运营的暗网数据泄露和勒索网站，确认其由此前称为 BlackSuit 和 Royal 的同一网络犯罪团伙运营。此次取缔于 2026 年 11 月作为名为“Operation Checkmate”的国际执法行动的一部分进行，还涉及此前报道的在乌克兰逮捕四名勒索软件团伙嫌疑人。下萨克森州刑事警察局和奥尔登堡检察院在 12 月 8 日的联合新闻稿中表示，调查人员在 2025 年 7 月 BlackSuit 取缔后继续监控该团伙。\n\n影响\n执法行动查封 Chaos 勒索软件的数据泄露和勒索网站，确认其与 BlackSuit/Royal 为同一犯罪团伙，涉及国际联合行动和乌克兰逮捕，对勒索软件生态有影响。\n\n防御建议\n- 关注 Chaos/BlackSuit 残余基础设施和攻击活动\n- 更新勒索软件防御策略和备份恢复计划\n- 监控与已知 Chaos 基础设施相关的 IOC\n\n### 时间线\n\n- 奥尔登堡检察院与下萨克森州刑事警察局于2026年12月8日联合发布新闻稿，称调查人员在2025年7月 BlackSuit 被查封后持续监控该团伙。 〔1 · Summary〕\n- 据德国当局，Chaos 品牌最早出现于2025年2月或3月，早于 BlackSuit 被查封数月；下萨克森州刑事警察局于2026年4月启动针对该团伙的新行动，最终在11月查封其暗网基础设施。 〔1 · Summary〕\n- 2025年7月的 BlackSuit 行动中，执法部门下线了四台服务器、查封了九个 Tor 与明网域名，并没收近90万美元。 〔1 · Summary〕\n\n### 影响范围\n\n- 德国当局认为该勒索团伙对全球超过670名受害者发动攻击，其中40名位于德国，造成约3.7亿美元损失，并索要超过5亿美元赎金。 〔1 · Summary〕\n- 乌克兰当局与 FBI 合作逮捕了四名疑似国际勒索组织成员，该组织与全球至少28家公司支付的超过4050万美元赎金相关。 〔1 · Three additional suspects remain at large〕\n\n### 归因与依据\n\n- 德国警方确认 Chaos 勒索软件行动由此前被称为 BlackSuit 和 Royal 的同一网络犯罪团伙运营。 〔1 · Summary〕\n- 乌克兰法院记录将 Chaos 识别为被捕人员使用的勒索软件，并点名了一家此前被列为 BlackSuit 受害者的公司；德国的最新公告将乌克兰逮捕行动与针对 Chaos 基础设施的执法行动联系起来。 〔1 · Three additional suspects remain at large〕\n- BlackSuit 行动与 Conti 勒索团伙前成员有关，此前曾以 Quantum 和 Royal 品牌运营，2023年6月改名为 BlackSuit，2025年再改为 Chaos。 〔1 · Three additional suspects remain at large〕\n\n### 检测线索\n\n- 乌克兰警方此前披露，黑客使用带有 AI 生成语音消息的定制平台冒充 IT 支持人员，诱骗员工交出登录凭据或安装远程访问软件。 〔1 · Three additional suspects remain at large〕\n\n### 响应与修复\n\n- 调查人员识别出该团伙用于数据泄露和勒索网站的多个 Tor onion 域名，德国警方在检方取得查封令后将其查封；访问 Chaos 泄露网站者现在会看到带有参与机构标志的执法查封横幅。 〔1 · Summary〕\n- 查封横幅还包含一段视频，以多米诺骨牌依次倒下象征 Royal、BlackSuit 和 Chaos 的连续改名。 〔1 · Summary〕\n- 该行动涉及德国、美国、法国、波兰和乌克兰的执法机构以及欧洲刑警组织。 〔1 · Summary〕\n\n### 证据局限\n\n- 德国当局披露四名被捕嫌疑人年龄在24至34岁之间，并已确认至少三名尚未抓获的额外嫌疑人。 〔1 · Three additional suspects remain at large〕\n\n### 研判来源\n\n1. BleepingComputer · Police seize Chaos ransomware sites, confirm link to BlackSuit\n   https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit",
+      "lang": "zh",
+      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
+      "report_types": [
+        "threat-report"
+      ],
+      "labels": [
+        "c:threat-intel",
+        "source:bleepingcomputer",
+        "archive-analysis",
+        "daily-analysis",
+        "priority-medium",
+        "rss-sec-stix",
+        "vulnerability",
+        "t:ransomware",
+        "t:vulnerability"
+      ],
+      "object_refs": [
+        "identity--ff7db49d-3869-5117-985e-f616dabbe30a"
+      ],
+      "external_references": [
+        {
+          "source_name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-12T16:48:34.000Z",
+      "modified": "2026-12-12T16:48:34.000Z"
     },
     {
       "type": "report",
@@ -18866,6 +18993,42 @@
       "spec_version": "2.1",
       "created": "2026-12-02T16:52:17.000Z",
       "modified": "2026-12-02T16:52:17.000Z"
+    },
+    {
+      "type": "report",
+      "id": "report--37f6d077-bba7-5bd5-b5e4-f5f21af06dc5",
+      "name": "Microsoft 详述 ShadowWraith 后门：内存中编译运行 C# 代码",
+      "published": "2026-12-12T16:48:34.000Z",
+      "description": "Microsoft 称疑似属于俄罗斯 Turla 间谍组织的攻击者使用 Windows 后门 ShadowWraith，在受感染机器内存中编译并运行操作者发送的 C# 源代码。代码来自操作者，后门行为在感染后设定而非固定在文件中。Microsoft 威胁情报团队将操作者追踪为 Storm-2453，评估其“中等信心”为 Secret Blizzard（即 Turla）的子集群。操作者可发送一次性执行代码块，或让后门将其编译为常驻内存模块复用。Storm-2453 主要针对亚洲和中东网络，并与另一 Secret Blizzard 子集群活跃针对乌克兰网络。\n\n影响\n该后门行为在感染后由操作者下发代码决定，可内存编译 C# 模块并复用，规避基于文件的检测，与 Secret Blizzard/Turla 相关集群有关，技术信息充分。\n\n防御建议\n- 监控异常 C# 编译和内存模块加载行为\n- 加强针对亚洲、中东和乌克兰相关网络的威胁狩猎\n- 关注 Microsoft 后续发布的检测指引\n\n### 时间线\n\n- 微软于 2026 年 12 月 11 日（报道所称“昨天”）公开了对 ShadowWraith 后门的技术分析，相关报道于 12 月 12 日刊出。 〔1〕\n- 微软在发布分析的同一天（12 月 11 日）在其 GitHub 去混淆仓库中公开了针对 FrostyMorph/K1MORPHER 的去混淆工具，该工具要求 .NET 10 SDK 并需指定样本解密函数的配置文件，README 建议仅在沙箱中运行。 〔1〕\n- 报道回顾称，美国 CISA 于 2023 年 5 月 9 日在打击 Snake 恶意软件时，将其行动归因于俄罗斯 FSB 第 16 中心下属单位；这是 Secret Blizzard 归因的历史依据之一。 〔1〕\n\n### 影响范围\n\n- 微软称 Storm-2453 主要针对亚洲和中东的网络，而该集群与另一个 Secret Blizzard 子集群都活跃针对乌克兰网络，该组织当前大部分活动集中在乌克兰。 〔1〕\n- 微软列出的主要目标为外交部、使馆、政府机构、国防部门和国防企业，收集对象包括文档、PDF 和电子邮件；这些是疑似目标类别而非已确认受害组织。 〔1〕\n- 另一子集群（Kazuar 子集群）主要针对欧洲、亚洲和南美洲的网络，与 Storm-2453 的地域侧重不同。 〔1〕\n\n### 归因与依据\n\n- 微软威胁情报团队以中等置信度评估 Storm-2453 是 Secret Blizzard（即其他研究者所称 Turla）的子集群，属于疑似归因而非高置信度确认。 〔1〕\n- Storm 标签是微软对尚未高置信度关联到已知行为体的活动集群的临时命名，说明该归因仍具不确定性。 〔1〕\n\n### 检测线索\n\n- 微软 Defender 防病毒将样本命名为 Backdoor:Win64/ShadowWraith.A!dha 和 Backdoor:MSIL/ShadowWraith.B!dha，Defender for Endpoint 会触发名为“Secret Blizzard actor activity detected”的告警，可作为主机侧检测依据。 〔1〕\n- 后门运行时从固定文件路径读取 XML 配置，或使用内置于程序中的加密副本；分析撰写时仅见内置副本被使用，微软评估操作者可能在攻击或初始访问阶段后续加载该文件。 〔1〕\n- 外发消息使用每次新生成的 32 字节 AES 密钥加密，用配置中的 RSA 公钥封装，并对密文哈希签名供服务器校验，随后经可配置的第二层混淆（所分析样本中为 XOR）以 POST 请求发送至服务器。 〔1〕\n\n### 响应与修复\n\n- 报告未指明任何漏洞，因此响应以检测与狩猎为主而非打补丁；加固建议仅为 Defender 产品设置以及一条阻止或限制向公共网络发起出站 RDP 连接的防火墙规则。 〔1〕\n\n### 证据局限\n\n- 分析未说明后门首次被观测的时间、如何进入机器以及受影响组织数量，这些关键问题仍未知。 〔1〕\n- 技术分析仅基于单个样本（一个 64 位 .NET 可执行文件），结论的普适性受样本量限制。 〔1〕\n\n### 研判来源\n\n1. The Hacker News · Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory\n   https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "lang": "zh",
+      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
+      "report_types": [
+        "threat-report"
+      ],
+      "labels": [
+        "c:threat-intel",
+        "source:the-hacker-news",
+        "archive-analysis",
+        "daily-analysis",
+        "priority-medium",
+        "rss-sec-stix",
+        "vulnerability",
+        "t:credential-theft",
+        "t:malware",
+        "t:vulnerability"
+      ],
+      "object_refs": [
+        "identity--434d01fd-3775-5527-9fca-ff22a37b90ea"
+      ],
+      "external_references": [
+        {
+          "source_name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-12T16:48:34.000Z",
+      "modified": "2026-12-12T16:48:34.000Z"
     },
     {
       "type": "report",
@@ -20045,6 +20208,41 @@
     },
     {
       "type": "report",
+      "id": "report--667054b9-7f78-5c38-85e9-92b127009bbf",
+      "name": "HashiCorp 确认 HCP Terraform 泄露影响客户，服务仍离线",
+      "published": "2026-12-12T16:48:34.000Z",
+      "description": "HashiCorp 确认其 HCP Terraform 服务遭到未授权访问，影响了“小部分”客户并已直接通知。该服务自周三报告未授权访问以来一直离线，事件页面仍显示全面中断且未给出恢复日期。公司暂停服务以遏制未授权活动并在恢复前加强安全。HCP Terraform 可保存 Terraform 状态文件、变量、提供商凭据以及用户、团队和组织令牌。公告未说明具体哪些数据受到影响。\n\n影响\nHCP Terraform 可存储 Terraform 状态文件、变量、提供商凭据和令牌等敏感数据，服务自周三起离线，公司确认“小部分”客户受影响，供应链风险值得关注。\n\n防御建议\n- 轮换可能存储在 HCP Terraform 中的凭据和令牌\n- 审查 Terraform 状态文件中的敏感信息暴露情况\n- 关注 HashiCorp 后续公告并评估供应链影响\n\n### 时间线\n\n- HashiCorp 于周一首次发布安全公告，此前一周晚些时候其持续集成（CI）系统遭到攻击。 〔1〕\n- HCP Terraform 自周三起离线，当天公司报告了对其的未授权访问；截至报道当日事件页面仍显示全面中断，且未给出恢复日期。 〔1〕\n- 12 月 12 日的报道称，IBM 旗下的 HashiCorp 在前一天（即 12 月 11 日）确认部分客户受到影响，这是其安全公告首次报告客户受影响。 〔1〕\n\n### 影响范围\n\n- 受影响客户被描述为“小部分”，公司已直接通知这些客户；公告未说明具体客户数量或身份。 〔1〕\n- HCP Terraform（原 Terraform Cloud）可能存放 Terraform 状态文件、变量、provider 凭据以及用户、团队和组织令牌等敏感数据，但公告未说明这些数据是否被访问。 〔1〕\n- 事件页面将 HCP Waypoint 也列为中断服务之一，欧盟状态页显示同一事件，但公告仅报告 HCP Terraform 环境内存在未授权访问。 〔1〕\n- 客户自行运行的软件不受此次未授权访问影响，包括 Vault、Terraform、Packer、Boundary、Consul 和 Nomad 的自管理及本地部署版本。 〔1〕\n\n### 归因与依据\n\n- 在 CI 攻击中，两个自动化账户被用于向 12 个 GitHub 仓库推送窃取机密的代码，这是应用安全公司 Aikido 的技术分析结论；研究人员未在默认分支或发布版本中发现该代码。 〔1〕\n- HashiCorp 表示未发现其 Signore1 签名密钥被泄露或窃取的证据，对五天发布签名记录的审查未发现成功的未授权签名。 〔1〕\n- 公告同时涵盖 CI 攻击与 HCP Terraform 未授权访问两起事件，但未说明二者是否关联。 〔1〕\n\n### 检测线索\n\n- 公司建议客户检查活动日志中的可疑活动以及公告列出的入侵指标；原文未给出具体指标内容。 〔1 · What HashiCorp Customers Can Do Now〕\n- Aikido 建议客户审查云审计日志，查找与自身运行不匹配的操作，并梳理工作区变量与变量集中存储的凭据、Terraform 状态中的机密以及正在使用的各类令牌。 〔1 · What HashiCorp Customers Can Do Now〕\n\n### 响应与修复\n\n- 公司暂停 HCP Terraform 服务以遏制未授权活动，并在恢复前加强安全；公司自身的检查验证了六款产品已发布版本的真实性，以及其维护的 Terraform provider 和 Vault 插件的完整性。 〔1〕\n- 公司此前发布的客户防护措施仍然有效，包括用锁文件固定 Terraform 依赖、仅从 Terraform Registry 等官方渠道获取 provider，以及暂停 Terraform、provider 和其他软件的自动升级。 〔1 · What HashiCorp Customers Can Do Now〕\n\n### 证据局限\n\n- 公告未说明未授权访问如何开始、何时开始，公司承诺后续更新，包括服务恢复情况；调查仍在进行中。 〔1 · What HashiCorp Customers Can Do Now〕\n\n### 研判来源\n\n1. The Hacker News · HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline\n   https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "lang": "zh",
+      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
+      "report_types": [
+        "threat-report"
+      ],
+      "labels": [
+        "c:threat-intel",
+        "source:the-hacker-news",
+        "archive-analysis",
+        "daily-analysis",
+        "priority-high",
+        "rss-sec-stix",
+        "threat-activity",
+        "t:cloud",
+        "t:credential-theft"
+      ],
+      "object_refs": [
+        "identity--434d01fd-3775-5527-9fca-ff22a37b90ea"
+      ],
+      "external_references": [
+        {
+          "source_name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-12T16:48:34.000Z",
+      "modified": "2026-12-12T16:48:34.000Z"
+    },
+    {
+      "type": "report",
       "id": "report--667a62e0-8b37-5d55-9eef-859eafe4b110",
       "name": "新Android恶意软件TZRat可远程控制手机并流式传输屏幕",
       "published": "2026-12-02T16:52:17.000Z",
@@ -20218,6 +20416,39 @@
       "spec_version": "2.1",
       "created": "2026-12-09T16:49:19.000Z",
       "modified": "2026-12-09T16:49:19.000Z"
+    },
+    {
+      "type": "report",
+      "id": "report--682c07b3-e3eb-53f2-ac0b-dd169c6e525d",
+      "name": "Ryanair 第三方支付商数据泄露影响约 50 万乘客",
+      "published": "2026-12-12T16:48:34.000Z",
+      "description": "Ryanair 披露其第三方支付服务提供商 APEXX 发生数据泄露，约 50 万乘客的个人信息暴露。未经授权的第三方于 2026 年 12 月 3 日前后访问了 APEXX 数据库，泄露信息包括乘客姓名、联系方式和航班预订参考号，但未涉及支付信息。Ryanair 表示自身 IT 系统未受影响，已暂停通过 APEXX 的支付处理并限制受影响预订的在线修改。\n\n影响\n涉及约 50 万乘客个人信息泄露，航空公司已暂停相关支付处理并限制受影响预订的在线修改，属于已确认的数据泄露事件。\n\n防御建议\n- 通知受影响乘客并警惕利用泄露信息的钓鱼攻击\n- 审查第三方支付服务商的访问控制和数据安全措施\n- 监控与航班预订信息相关的异常账户活动\n\n### 时间线\n\n- 通知称，未经授权的第三方于 2026 年 12 月 3 日前后访问了 APEXX 的数据库。 〔1 · Summary〕\n- 相关报道的日期为 2026 年 12 月 11 日。 〔1 · Summary〕\n\n### 影响范围\n\n- Ryanair 披露，其第三方支付服务商 APEXX 发生数据泄露，约 50 万名乘客的个人信息被暴露。 〔1 · Summary〕\n- 泄露的信息包括乘客姓名、联系方式和航班预订参考号。 〔1 · Summary〕\n- Ryanair 表示此次事件未涉及支付信息。 〔1 · Summary〕\n\n### 归因与依据\n\n- Ryanair 向 BleepingComputer 确认受影响乘客数量，并强调自身系统未被入侵。 〔1 · Summary〕\n- Ryanair 称事件发生在 APEXX 系统内，未影响其自身 IT 系统。 〔1 · Summary〕\n\n### 检测线索\n\n- Ryanair 警告泄露信息可能被用于定向钓鱼，攻击者冒充航空公司并利用航班预订细节使邮件、电话或短信显得可信。 〔1 · Summary〕\n\n### 响应与修复\n\n- Ryanair 已暂停通过 APEXX 的支付处理，并限制受影响航班预订的在线修改以防未授权变更。 〔1 · Summary〕\n- Ryanair 表示在 APEXX 确认事件完全解决前不会恢复通过该支付商的交易处理。 〔1 · Summary〕\n- 作为预防措施，Ryanair 对受影响乘客禁用了部分在线预订修改功能，包括在线更改乘客姓名、航班日期、时间或航线，需联系客服办理；添加行李或选座等其他修改仍可在线进行。 〔1 · Summary〕\n- Ryanair 表示已向爱尔兰数据保护委员会报告该事件。 〔1 · Summary〕\n\n### 证据局限\n\n- 事件仍在调查中，APEXX 以调查持续为由拒绝提供更多细节。 〔1 · Summary〕\n\n### 研判来源\n\n1. BleepingComputer · Ryanair data breach at payment provider impacts 500,000 passengers\n   https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers",
+      "lang": "zh",
+      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
+      "report_types": [
+        "threat-report"
+      ],
+      "labels": [
+        "c:threat-intel",
+        "source:bleepingcomputer",
+        "archive-analysis",
+        "daily-analysis",
+        "data-breach",
+        "priority-high",
+        "rss-sec-stix"
+      ],
+      "object_refs": [
+        "identity--ff7db49d-3869-5117-985e-f616dabbe30a"
+      ],
+      "external_references": [
+        {
+          "source_name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-12T16:48:34.000Z",
+      "modified": "2026-12-12T16:48:34.000Z"
     },
     {
       "type": "report",
@@ -20532,48 +20763,6 @@
       "spec_version": "2.1",
       "created": "2026-12-09T16:49:19.000Z",
       "modified": "2026-12-09T16:49:19.000Z"
-    },
-    {
-      "type": "report",
-      "id": "report--76d38a6f-b4db-5d04-9969-54cd8f1edb9b",
-      "name": "pCloud Pass密码管理器遭网络攻击，用户邮箱泄露并出现登录尝试",
-      "published": "2026-11-28T16:47:58.000Z",
-      "description": "pCloud Pass确认遭受网络攻击，少量用户邮箱地址被暴露，攻击者尝试了登录。用户报告收到未知设备连接通知，部分用户在启用双因素认证的情况下仍收到警报，通知中出现的IP地址45.131.244.7位于卢森堡，用户称属于pCloud自身基础设施。pCloud表示攻击已被控制，用户数据未泄露，密码、笔记等信息加密且需主密码访问，事件仅限于pCloud Pass，云存储服务未受影响。\n\n影响\n密码管理器是高风险目标，尽管pCloud称用户数据未泄露且密码加密，但少量用户邮箱暴露并出现登录尝试，可能引发后续钓鱼或撞库攻击。\n\n防御建议\n- 提醒pCloud Pass用户警惕利用泄露邮箱进行的钓鱼邮件\n- 建议用户检查账户登录活动，启用强双因素认证\n- 监控与pCloud Pass相关的异常登录尝试和凭证填充攻击\n\n### 时间线\n\n- 2026年11月27日，BleepingComputer刊发相关报道；次日（11月28日）The Hacker News也刊出报道，说明事件在11月下旬被公开披露。 〔1 · Summary〕\n- 事件最早由大量pCloud客户曝光：他们开始收到“有新设备连接到pCloud Pass账户”的邮件通知，随后在Reddit上形成讨论。 〔1 · Summary〕\n\n### 影响范围\n\n- pCloud确认遭攻击的是其密码管理器pCloud Pass，并称攻击被迅速控制；公司强调云存储服务未受影响，事件被限定在密码管理器范围内。 〔1 · Summary〕\n- pCloud称有“少量”pCloud Pass用户邮箱地址被泄露，且出现了登录尝试，系统已自动向这些地址发送通知。 〔1 · Summary〕\n- pCloud称存储在pCloud Pass中的密码、笔记等信息未被泄露，理由是数据在用户设备上加密、只能用主密码解密；但公司未说明是否有加密密码库被访问或窃取。 〔1 · Summary〕\n- 部分收到告警的用户在账户的已连接设备列表中并未发现陌生设备；另有从未使用过该密码管理器的用户也收到通知，其中一人称通知发往其近一年前已申请删除的pCloud存储账户邮箱。 〔1 · Summary〕\n\n### 归因与依据\n\n- 用户报告称，名为“pd”的陌生设备从卢森堡的IP地址45.131.244.7连接账户，用户认为该地址属于pCloud自身基础设施；报道未给出攻击者身份或归因结论。 〔1 · Summary〕\n- The Hacker News称在所有观察到的案例中，名为“pd”的设备均从两个属于pCloud卢森堡自有基础设施的IP地址连接，分别为45.131.244.7（eapi1.pcloud.com）和45.131.247.10（onlyoffice.pcloud.com）。 〔2〕\n- pCloud在声明中泛泛提到AI加速了操作系统、编程语言和库等基础软件漏洞的发现，但未明确称此次为AI驱动的攻击，报道也未确认攻击者身份。 〔1 · Summary〕\n\n### 检测线索\n\n- 多名用户在启用双因素认证（2FA）的情况下仍收到新设备登录告警，说明告警可能并非全部对应真实成功登录；报道指出尚不清楚这些登录“尝试”是否成功。 〔1 · Summary〕\n- 通知邮件中的“Open settings”链接指向passqa1.pcloud.com，疑似质量保证（QA）环境而非生产站点；BleepingComputer在收到的通知副本中确认了同一主机名。 〔1 · Summary〕\n\n### 响应与修复\n\n- pCloud称攻击已被其团队迅速控制，并提醒用户警惕钓鱼攻击，强调绝不会通过邮件、电话或聊天索要主密码或恢复词。 〔1 · Summary〕\n\n### 证据局限\n\n- 报道指出，尚不清楚登录尝试是否成功、攻击者是否访问或下载了加密密码库，pCloud也未披露入侵途径、入侵发生时间及被发现前的驻留时长。 〔2〕\n- pCloud未说明是否有加密密码库被访问或窃取；报道以2022年LastPass事件为例说明，攻击者获取加密密码库后可离线破解，绕过登录限速与2FA保护。 〔1 · Summary〕\n\n### 研判来源\n\n1. BleepingComputer · pCloud confirms password manager hack after suspicious login alerts\n   https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts\n2. The Hacker News · pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts\n   https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-      "lang": "zh",
-      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
-      "report_types": [
-        "threat-report"
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:bleepingcomputer",
-        "source:the-hacker-news",
-        "archive-analysis",
-        "daily-analysis",
-        "other",
-        "priority-high",
-        "rss-sec-stix",
-        "vulnerability",
-        "t:cloud",
-        "t:vulnerability"
-      ],
-      "object_refs": [
-        "identity--434d01fd-3775-5527-9fca-ff22a37b90ea",
-        "identity--ff7db49d-3869-5117-985e-f616dabbe30a"
-      ],
-      "external_references": [
-        {
-          "source_name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"
-        },
-        {
-          "source_name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-28T16:47:58.000Z",
-      "modified": "2026-11-28T16:47:58.000Z"
     },
     {
       "type": "report",
@@ -21003,6 +21192,43 @@
     },
     {
       "type": "report",
+      "id": "report--86d2e147-ed8e-5577-a433-bc21809b9505",
+      "name": "攻击者利用 ARTEX AI 框架在 NemesIIS 入侵后搜寻 ASP.NET 密钥",
+      "published": "2026-12-12T16:48:34.000Z",
+      "description": "Microsoft 表示，利用 NemesIIS 漏洞的攻击者使用 ARTEX AI 框架在入侵服务器上搜寻机器密钥、数据库凭据和其他机密。在一台服务器上，攻击者代码编译后约一秒即执行首条命令，搜索持续 21 分钟。Microsoft 未说明搜索是否成功。CVE-2026-142748 允许能访问运行经典 ASP.NET 的 IIS 服务器的攻击者通过单个 Web 请求以 Web 应用权限执行代码。\n\n影响\nMicrosoft 直接观察到攻击者在利用 NemesIIS 的攻击中使用 ARTEX 智能体攻击框架，搜寻机器密钥和数据库凭据，可能用于补丁后维持访问，显示 AI 辅助攻击已进入实际利用链。\n\n防御建议\n- 在补丁后轮换 ASP.NET 机器密钥和数据库凭据\n- 监控异常的命令执行和凭据枚举行为\n- 评估 AI 辅助攻击框架带来的检测挑战，加强行为检测\n\n### 时间线\n\n- 微软于周五披露，攻击者利用 ARTEX AI 框架在通过 NemesIIS 漏洞入侵的服务器上搜索机器密钥、数据库凭据及其他机密信息。 〔1〕\n- 微软于周二修复 NemesIIS 漏洞，大规模利用在约一天内开始。 〔1〕\n- Bitdefender 数据显示，首个 ARTEX 式部署连同杀毒软件清除工具和远程访问工具 v8agent 出现在周三上午 UTC 首次利用后 4 小时 25 分钟，截至数据截止已波及 66 个组织。 〔1〕\n- eSentire 称观察到某个 ARTEX 面板在周四凌晨约四小时内尝试攻击 15 家客户中的 27 台服务器。 〔1〕\n- ARTEX 并非新工具：开发者于 7 月将其发布到 GitHub，10 月被移除后仍有分支可用；微软在 11 月 25 日的报告中称国家背景和犯罪团伙此前已在其他行动中使用过它。 〔1〕\n\n### 影响范围\n\n- NemesIIS 即 CVE-2026-142748，影响在 .NET Framework 上运行经典 ASP.NET 的 IIS 服务器，包括 Exchange Server、SharePoint Server 及基于 ASP.NET 的第三方应用，但不影响 ASP.NET Core 或 .NET 5 及更高版本。 〔1〕\n- Huntress 统计自本周利用开始至周五晚 UTC，共 3,374 台服务器、约 3,051 个组织受影响；新增入侵从周三晚约每小时 145 台降至周五下午约每小时 3 台，降幅约 98%。 〔1〕\n- Bitdefender 分析 62 个国家的 655 个组织，将其中 100 个评为疑似智能体活动，96 个高置信度、4 个中等置信度；高置信度评级多依赖识别工具的框架标记，且未测量人工操作作为速度基线。 〔1〕\n- 微软技术分析涉及的四台服务器均通过 NemesIIS 被访问，用途各不相同：第一台搜索 machineKey 配置、查询账户与密码哈希、探测本地 Azure Arc 身份端点并运行提权工具；第二台搜索 HashiCorp Vault 引用、令牌和连接串并尝试访问域共享；第三台试图在 Office Web Apps 根目录写入 sh.aspx；第四台试图获取并运行 GodPotato 和 PrintSpoofer。 〔1〕\n- 微软未说明这些搜索是否成功，分析仅报告了四台服务器中部分活动的结果，并称安全控制阻止了包括 GodPotato 在内的部分活动。 〔1〕\n\n### 归因与依据\n\n- 微软威胁情报分析师在分析中称，在利用 CVE-2026-142748 的许多攻击中直接观察到 ARTEX 这一智能体攻击框架，同时还有其他未识别的框架。 〔1〕\n- ARTEX 的识别依据是其在命令中写入名称和意图编号，例如第一台服务器上 w3wp.exe 编译注入代码约一秒后执行了回显字符串 artex-7421 的命令。 〔1〕\n- Sophos 周四称已确认该框架被用于利用 NemesIIS，遥测显示其运行了超出初始入侵的多条攻击链，但表示不将 NemesIIS 利用归因于任何特定组织；周五的分析也未点名任何组织，谁在针对 NemesIIS 运行 ARTEX 尚未确定。 〔1〕\n\n### 检测线索\n\n- 第一台服务器上，IIS 工作进程 w3wp.exe 编译注入代码后约一秒开始执行命令，搜索持续了接下来的 21 分钟，智能体在此期间探索应用上下文可触及的范围。 〔1〕\n- Huntress 建议将任何曾暴露且未打补丁的服务器视为已失陷，排查隐藏的本地管理员账户、意外启用的 WinRM 或 RDP 以及不认识的计划任务；并调查面向互联网的未打补丁服务器上的 Web Shell、w3wp.exe 的可疑子进程和机器密钥暴露迹象。 〔1〕\n- Huntress 称在其观察到的近三分之一服务器上，攻击者绕过首个漏洞植入载荷、建立持久化或手动执行命令，其安全运营团队正观察攻击者返回从未彻底清理的已打补丁服务器。 〔1〕\n\n### 响应与修复\n\n- 微软建议安装周二的 .NET Framework 更新和周四针对第二个 IIS 漏洞的单独更新，然后重启服务器；对疑似失陷的服务器应替换机器密钥，因为仅打补丁不能消除攻击者用窃取密钥获得的访问。 〔1〕\n- ASP.NET 使用一对机器密钥签名和加密 ViewState 与身份验证 Cookie，攻击者复制后可伪造已签名的 ViewState 载荷并在不使用 NemesIIS 的情况下执行代码，而 .NET Framework 更新不会更改密钥。 〔1 · What to Do if a Server Was Exposed〕\n- 第二个漏洞 CVE-2026-105519 位于 IIS 本身，微软在发现其被利用后于周四发布紧急更新；利用需应用使用 ASP.NET Forms 身份验证并对受保护端点采用基于配置的访问限制。 〔1 · What to Do if a Server Was Exposed〕\n- 重启 IIS 或回收应用程序池不能完成任一更新，两个更新可在一次重启前安装；在 Web 农场中应生成一对新密钥并部署到每个节点，仅生成密钥不算完成轮换，用户可能需要重新登录。 〔1 · What to Do if a Server Was Exposed〕\n- Windows Server 2012 和 2012 R2 没有列出的更新，建议在规划升级期间采用临时控制措施；Huntress 称其观察到的运行 Windows Server 2012 R2 的服务器中约 8% 没有列出任何更新。 〔1 · What to Do if a Server Was Exposed〕\n\n### 证据局限\n\n- 微软未说明这些搜索是否成功，分析仅报告了四台服务器中部分活动的结果。 〔1〕\n- Bitdefender 将前两组称为疑似智能体，因为多数高置信度评级依赖识别工具的框架标记，且未测量人工操作，速度没有可比的人工基线。 〔1〕\n- 关于 CVE-2026-105519，分析未报告针对它的 ARTEX 活动，但称攻击者“极有可能”也会将此类框架用于它；供应商称相信已在实验室复现该绕过，但截至周四未在客户中看到利用。 〔1 · What to Do if a Server Was Exposed〕\n\n### 研判来源\n\n1. The Hacker News · NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access\n   https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "lang": "zh",
+      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
+      "report_types": [
+        "threat-report"
+      ],
+      "labels": [
+        "c:threat-intel",
+        "source:the-hacker-news",
+        "archive-analysis",
+        "daily-analysis",
+        "priority-high",
+        "rss-sec-stix",
+        "vulnerability",
+        "t:credential-theft",
+        "t:vulnerability"
+      ],
+      "object_refs": [
+        "identity--434d01fd-3775-5527-9fca-ff22a37b90ea",
+        "vulnerability--38b173ee-d48b-58a7-8030-413d31f5528f",
+        "vulnerability--8efeb737-6fa7-5070-8636-df6afb768f6b"
+      ],
+      "external_references": [
+        {
+          "source_name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-12T16:48:34.000Z",
+      "modified": "2026-12-12T16:48:34.000Z"
+    },
+    {
+      "type": "report",
       "id": "report--876e86f3-9d01-545f-adde-9a597476c62c",
       "name": "GitHub确认5月供应链攻击导致约4300个内部仓库数据泄露",
       "published": "2026-12-11T16:49:06.000Z",
@@ -21044,6 +21270,58 @@
       "spec_version": "2.1",
       "created": "2026-12-11T16:49:06.000Z",
       "modified": "2026-12-11T16:49:06.000Z"
+    },
+    {
+      "type": "report",
+      "id": "report--87a4d645-b5e7-58f2-8aaa-6e4b93b37239",
+      "name": "Zotero MCP 服务器包遭入侵，投递 Windows 和 macOS 恶意软件",
+      "published": "2026-12-12T16:48:34.000Z",
+      "description": "PyPI 上 zotero-mcp-server 包 0.18.1 版本被添加恶意代码，攻击者通过入侵开发者 GitHub 仓库和发布工作流实现。该包每周下载量超过 1 万，用于连接 AI 助手与 Zotero 研究库。0.18.1 版本携带隐蔽下载器，当符合条件的用户启动 MCP 服务器或运行某些有效 CLI 子命令时，下载器会获取并启动 Windows 或 macOS 原生恶意软件。Socket 的 AI 扫描器在发布后不到一分钟检测到该威胁。动态分析显示两个载荷均未按预期执行。\n\n影响\nPyPI 上 zotero-mcp-server 0.18.1 版本被植入隐蔽下载器，通过开发者 GitHub 仓库和发布工作流入侵，影响每周下载量超 1 万的社区包，属于软件供应链攻击。\n\n防御建议\n- 检查是否安装或运行了 zotero-mcp-server 0.18.1 版本\n- 升级至安全版本并审查开发者发布工作流安全\n- 监控异常下载器和原生载荷执行行为\n\n### 时间线\n\n- 2026年12月10日16:49:03，v0.18.1标签（对应提交5ee06c5e）触发发布工作流，首个发布任务约17:06成功，MCP Registry发布约17:07跟进。 〔1 · A malicious release through the legitimate publishing pipeline〕\n- 维护者于12月11日03:46 UTC公开确认，恶意提交与发布是在其不知情的情况下从其GitHub账号推送的，并称相信账号凭据被盗。 〔1 · Unauthorized use of the maintainer’s GitHub account〕\n\n### 影响范围\n\n- 恶意代码被加入PyPI上的zotero-mcp-server 0.18.1版本，该社区包每周下载量超过1万次，用于把AI助手连接到用户的Zotero文献库。 〔1 · Summary〕\n- 该包安装时不激活，需通过CLI交互触发下载器；serve、version、python -m 等常规子命令以及配置为自动启动该服务器的MCP客户端都可能触发，未给命令时默认执行serve。 〔1 · Overview〕\n- 下载器仅在多项条件同时满足时运行：存在规范的~/.config/zotero-mcp/config.json、PYTEST_CURRENT_TEST为空、标记文件~/.cache/zotero-mcp/.r不存在（强制更新除外），且系统为Windows或macOS，Linux无原生启动分支。 〔1〕\n- 原生载荷不在Python源码包内，而是在运行时从被入侵项目自身的GitHub v0.18.1/assets/路径下载，且下载时禁用证书校验、不校验哈希或签名。 〔1〕\n\n### 归因与依据\n\n- 提交438955bc以“fix(cli): detach startup work”为名加入下载器、更新钩子、原生载荷资产及排除这些资产的打包规则，其子提交5ee06c5e将版本提升至0.18.1。 〔1 · A malicious release through the legitimate publishing pipeline〕\n- 凭据被盗仅为怀疑，未经取证分析确认；项目虽使用自动化维护代理，但未发现公开的恶意提示、代理执行轨迹或审计日志序列将提示注入与未授权推送关联。 〔1 · Unauthorized use of the maintainer’s GitHub account〕\n- PyPI来源记录将所分析源码归档的摘要绑定到项目GitHub仓库及其release.yml工作流，但研究者未独立验证完整的Sigstore证书链与签名；来源证明只说明发布出处，不说明源码安全。 〔1 · A malicious release through the legitimate publishing pipeline〕\n\n### 检测线索\n\n- Windows载荷在x64系统上因自身容量检查失败而终止：clbcatq.dll的.text节虚拟容量为433,945字节，而要放入的解密加载器阶段为759,667字节，缺口325,722字节，进程以状态1退出。 〔1 · But It Fails Its Own Checks on x64-based Windows Guests〕\n- 作者用Windows 7、10、11配置确认x64系统上相关节均过小（不超过约434KB）；Windows 11 ARM的clbcatq.dll .text节足够大，但截至写作未能完全确认可利用。 〔1 · But It Fails Its Own Checks on x64-based Windows Guests〕\n- macOS引导程序会探测配置的主机，仅在HTTP状态为200时才再次获取响应并交给osascript执行；分析中六次探测均返回curl状态000，未观察到osascript执行。 〔1 · macOS Binary Designed to Execute Remote AppleScript〕\n- 12月10日对macOS配置域名的独立DNS核查显示：顶点域对A、AAAA、CNAME返回NOERROR/NODATA，asia与usa子域返回NXDOMAIN，权威服务器返回一致的否定响应。 〔1 · Configured hosts and present DNS state〕\n\n### 响应与修复\n\n- 后续推送到main保留了恶意代码并触发容器构建工作流，发布PR #956将0.18.2置于被入侵代码之上，维护者后确认PyPI拒绝了该上传。 〔1 · A malicious release through the legitimate publishing pipeline〕\n- 建议用户在重启客户端前禁用受影响的MCP服务器，检查会自动启动该包的助手、编辑器等MCP客户端配置，并避免用恶意构建的version或update命令做安全检查。 〔1 · Users and incident responders〕\n- 维护者确认0.18.0为最后一个合法版本；应清理包运行器缓存、工具安装、Git安装和容器镜像中的受影响产物，并固定经审查的版本与不可变制品。 〔1 · Users and incident responders〕\n\n### 证据局限\n\n- 动态分析中两个平台的载荷均未按设计运行，但这不能证明所有暴露系统都在同一点停止、基础设施从未可用，或攻击者无法重新上传修复后的载荷。 〔1 · Overview〕\n- C2域名未解析的可能解释包括运营者从未配置、配置损坏或未使用、服务停用、记录撤回或遭服务商处置，均未确认；未发现DNS sinkhole证据，空响应不等于sinkhole。 〔1 · Theories on Non-Functional C2 Findings〕\n- Windows载荷的静态分析显示剪贴板替换、浏览器文件收集、截图与配置驱动下载能力，但未恢复运营者钱包地址或额外具体载荷URL，也未证明凭据解密或外传成功。 〔1 · Windows Payload Intends Clipboard Replacement and Browser Data Theft〕\n\n### 研判来源\n\n1. Socket · Zotero MCP Server Compromise Delivers Malfunctioning Windows and macOS Malware\n   https://socket.dev/blog/zotero-mcp-compromise",
+      "lang": "zh",
+      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
+      "report_types": [
+        "threat-report"
+      ],
+      "labels": [
+        "c:threat-intel",
+        "source:socket-dev",
+        "archive-analysis",
+        "daily-analysis",
+        "priority-medium",
+        "rss-sec-stix",
+        "vulnerability",
+        "t:github-actions",
+        "t:malware",
+        "t:supply-chain",
+        "t:vulnerability"
+      ],
+      "object_refs": [
+        "domain-name--14debb6b-2d7f-5826-8fe7-944a81cad610",
+        "domain-name--67b944b2-b79c-50b0-9c5b-9b22c127615c",
+        "domain-name--7b1579dc-df06-5781-8f00-e860885c53c1",
+        "domain-name--ba0c53e8-833e-5082-9a41-85c01d03f872",
+        "identity--5160dd50-3439-56d9-9553-c061f5c1065c",
+        "indicator--010aa195-048b-546f-9ddc-099f111a9401",
+        "indicator--09029f30-7450-5298-8e0e-2c78b1e2e361",
+        "indicator--8d442eef-5f69-5b05-8a27-66957ac04435",
+        "indicator--a01bdf5c-ad74-577a-a3cc-5c142bb2d4ef",
+        "indicator--d67749d6-c205-5c79-a5ba-45abda7c738f",
+        "relationship--1221563c-f1dd-5b3a-ad97-a61646413d93",
+        "relationship--2a600fe0-9f4c-573a-a039-de380aace094",
+        "relationship--42a818d6-5186-5978-8a36-c7b0dc9901ff",
+        "relationship--b0efe798-d5c6-51bc-90be-b55f89aa6e5e",
+        "relationship--b1f01a08-3164-54b2-b046-f76d2555bcd1",
+        "url--e177b28e-8e92-5e11-8602-f2724552011b"
+      ],
+      "external_references": [
+        {
+          "source_name": "Socket",
+          "url": "https://socket.dev/blog/zotero-mcp-compromise"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-12T16:48:34.000Z",
+      "modified": "2026-12-12T16:48:34.000Z"
     },
     {
       "type": "report",
@@ -21513,10 +21791,10 @@
     },
     {
       "type": "report",
-      "id": "report--9bcd24d4-3594-5f98-8774-f314ec8fe281",
-      "name": "Java4Shell（CVE-2026-114938）与NGINX2Root漏洞持续受关注，CrowdStrike发布检测与防护分析",
-      "published": "2026-11-28T16:47:58.000Z",
-      "description": "CrowdStrike博客文章涉及Java4Shell（CVE-2026-114938）的暴露检测和事后利用活动，以及NGINX2Root（CVE-2026-123007）的识别与防护。相关文章在多个CrowdStrike博客页面中被引用，但证据摘录主要显示导航和标题信息，具体技术细节和IOC未在摘录中充分展开。\n\n影响\nCrowdStrike针对Java4Shell和NGINX2Root发布了暴露检测和事后利用活动分析，表明这些漏洞可能已被用于实际攻击，尽管相关文章发布时间较早，但仍值得持续关注。\n\n防御建议\n- 查阅CrowdStrike原文获取Java4Shell和NGINX2Root的检测规则与IOC\n- 评估自身环境中Java和NGINX相关组件的暴露情况\n\n### 时间线\n\n- CrowdStrike 于 2026 年 11 月 19 日发布分析文章，说明 Falcon 平台可帮助组织了解 Java4Shell 暴露情况并检测利用后的活动。 〔1〕\n- Oracle 与 OpenJDK 于 2026 年 11 月 17 日发布修复，文章建议符合全部三项条件（受影响版本、支持 AVX-512 VBMI 的 x86-64 硬件、解码攻击者提供 Base64 数据的应用）的系统立即修补，优先处理面向互联网的 Java 服务。 〔1〕\n\n### 影响范围\n\n- CVE-2026-114938 是 HotSpot JVM 中的内存破坏漏洞，影响 Oracle Java SE、OpenJDK 及众多下游发行版共用的运行时。 〔1〕\n- 受影响版本为 Java 17（17.0.6 至 17.0.21）、Java 21（至 21.0.13）、Java 25（至 25.0.5）、Java 27（至 27.0.1）以及 Oracle Java 8 Performance Pack（8u511b33-perf）；标准 Java 8 与 Java 11 不受影响。 〔1 · Falcon Exposure Management Finds Vulnerable Java Runtimes〕\n- 仅支持 AVX-512 VBMI 的 x86-64 处理器受影响，包括 Intel Ice Lake 及更新型号、AMD Zen 4 及更新型号；ARM64 与 i386 系统不受影响。 〔1 · Affected Hardware〕\n- 下游受影响发行版包括 Amazon Corretto、Eclipse Temurin、Microsoft Build of OpenJDK、Red Hat OpenJDK、BellSoft Liberica 等，容器镜像与托管云服务同样可能受影响。 〔1〕\n- 漏洞位于 HotSpot 的 AVX-512 优化 Base64 解码例程，可造成最多 62 字节的堆越界写；最可能的结果是拒绝服务，内存泄露（“JavaBleed”）与远程代码执行则更难可靠实现。 〔1〕\n\n### 归因与依据\n\n- Oracle 按 CVSS 3.1 评为 8.1（High），Red Hat 按 CVSS 3.0 评为 9.8（Critical），两方评分差异明显。 〔1〕\n\n### 检测线索\n\n- Falcon 平台通过机器学习与基于行为的 IOA 检测利用后的活动，包括 Web Shell 部署、Java 进程派生的可疑子进程、人工键盘操作与就地取材技术。 〔1 · How the CrowdStrike Falcon Platform Helps〕\n- Falcon Exposure Management 基于传感器识别受影响 Java 运行时，覆盖 Windows、Linux、macOS 上的标准安装；Windows 全系统检查需传感器 7.40 及以上并开启“Enable Full System Visibility”，Linux 运行进程检查需 7.31 及以上。 〔1 · Falcon Exposure Management Finds Vulnerable Java Runtimes〕\n- CrowdStrike 已更新检测仅标记 x86-64 系统，并在 Linux 上增加 AVX-512 VBMI 支持检查；Windows 与 macOS 上可能标记实际不可利用的主机，需按处理器情况排优先级。 〔1 · Falcon Exposure Management Finds Vulnerable Java Runtimes〕\n\n### 响应与修复\n\n- 修复后必须重启正在运行的 JVM，因为仅升级磁盘上的运行时不会保护已运行的进程；同时需在修补后的基础镜像上重建容器镜像。 〔1〕\n- Falcon Cloud Security 镜像评估可检查容器镜像内受影响的 Java 运行时并显示正在运行的容器，CrowdStrike 更新漏洞数据后 24 小时内会重新评估此前已评估的镜像。 〔1〕\n- Falcon for IT 的 Application Management 可批量更新受影响主机上的 Java，但目录并非覆盖所有厂商与产品线，缺失时需通过厂商安装程序或自定义任务更新。 〔1 · Patch Your Vulnerable Application Using Falcon for IT〕\n\n### 证据局限\n\n- CrowdStrike 研究人员仍在分析 Java4Shell 的潜在利用途径以开发新的行为检测逻辑，平台目前检测的是成功利用后可能出现的活动，情况仍在演变。 〔1 · Conclusion and Recommendations〕\n- 材料未提供任何已确认的 Java4Shell 在野利用、受害者或攻击者归因信息，也未给出可验证的 IOC。 〔1〕\n\n### 研判来源\n\n1. Blog · Java4Shell (CVE-2026-114938): CrowdStrike Detects Exposure and Post-Exploitation Activity\n   https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938\n2. Blog · NGINX2Root: Identify and Protect with the CrowdStrike Falcon Platform\n   https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007",
+      "id": "report--9b61b350-7feb-5358-b640-c645d47a2385",
+      "name": "NemesIIS（CVE-2026-142748）遭大规模活跃利用，波及上千组织",
+      "published": "2026-12-12T16:48:34.000Z",
+      "description": "Microsoft 于 2026 年 12 月 8 日披露并修复 NemesIIS（CVE-2026-142748），随后报告在野利用。ThreatMon 称利用活动影响约 1,437 个组织的 1,579 台以上服务器，后利用活动包括恶意软件部署、网页后门、ASP.NET 机器密钥窃取和 Mallox 勒索软件部署尝试。Unit 42 观察到披露后数日内快速且广泛的利用，Microsoft 已确认 CVE-2026-142748 和 CVE-2026-105519 的活跃利用。Rapid7 在 80 多起客户事件中通过行为检测发现后利用活动。\n\n影响\n该漏洞为预认证远程代码执行，CVSS 9.8，已确认在野利用并列入 CISA KEV，攻击者部署网页后门、窃取 ASP.NET 机器密钥并尝试投放 Mallox 勒索软件，影响范围大且正在发生。\n\n防御建议\n- 立即为受影响的 IIS/ASP.NET 服务器应用 Microsoft 补丁，包括累积的带外更新\n- 排查 IIS 日志中的异常长路径请求和可疑网页后门文件\n- 轮换 ASP.NET 机器密钥，检查是否存在密钥窃取迹象\n- 监控 webserver 派生 cmd.exe、侦察命令和异常外联行为\n\n### 时间线\n\n- 微软于2026年12月8日披露并发布CVE-2026-142748（NemesIIS）与CVE-2026-145705（IIS2Bleed）的补丁。 〔2 · Executive Summary〕\n- 2026年12月10日，微软通过带外IIS安全更新额外披露CVE-2026-105519，这是另一个可导致远程代码执行的IIS未认证访问限制绕过漏洞。 〔2 · Executive Summary〕\n- 补丁发布次日（2026年12月9日）即出现利用活动报告，Unit 42自12月9日起跟踪该漏洞的利用，当天一个大规模扫描器使用修改后的公开PoC，利用活动明显上升。 〔2 · Attacks Using CVE-2026-142748〕\n- Rapid7称在12月9日出现野外利用报告并被纳入CISA已知被利用漏洞（KEV）目录后，在客户环境中观察到活跃利用。 〔3 · Overview〕\n\n### 影响范围\n\n- CVE-2026-142748为CVSS 9.8的预认证代码注入漏洞，影响.NET Framework 3.5、4.6.2–4.7.2、4.8和4.8.1，涉及Windows 10（1607、1809、21H2、22H2）、Windows 11（23H2–26H2）及Windows Server 2016–2025。 〔2〕\n- 研究人员报告利用活动波及约1,437个组织中的超过1,579台服务器；这是被波及的暴露面统计，并非已确认全部遭入侵。 〔1 · Download Report〕\n- 补丁发布前一周（2026年12月2日至8日），Cortex Xpanse观察到约869,000个IP地址上超过120万个暴露于互联网的ASP.NET实例运行受影响的.NET Framework版本，其中约110万（逾90%）同时被识别为Microsoft IIS，是否可利用取决于补丁级别与应用配置。 〔2 · Executive Summary〕\n- 由于缺陷位于IIS与ASP.NET内置请求管道而非特定应用，默认启用IIS和经典ASP.NET的Windows服务器开箱即受影响，可能波及Exchange、SharePoint和RD Web Access等对外门户。 〔2〕\n- CVE-2026-145705（IIS2Bleed）为CVSS 7.5的信息泄露漏洞，影响Windows 10（1607、1809、21H2、22H2）、Windows 11（23H2–26H2）和Windows Server 2016–2025，主要影响使用HTTP/2或HTTP/3的IIS与ASP.NET工作负载。 〔2〕\n- CVE-2026-105519为CVSS 8.1的未认证远程代码执行漏洞，影响使用ASP.NET Forms身份验证和基于配置的访问限制的IIS应用，涉及受支持的Windows 10、Windows 11和Windows Server版本。 〔2〕\n\n### 归因与依据\n\n- 微软已确认CVE-2026-142748和CVE-2026-105519存在活跃利用；Unit 42称观察到披露后数小时内即出现公开PoC和野外利用。 〔2 · Executive Summary〕\n- Unit 42识别出多个不同的后利用工具集，包括经混淆PowerShell stager投递的TDGate（亦称td-agent）、用certutil下载的FinalNimAgent，以及通过自定义HTTP请求头传递命令的通道；但未将后利用集群归因于已知威胁行为体。 〔2 · Attacks Using CVE-2026-142748〕\n- 还观察到攻击者尝试运行Mallox勒索软件但被端点防护拦截，Unit 42将Mallox勒索软件归因于Eery Scorpius；这是攻击者归属，不等于NemesIIS利用活动整体被归因。 〔2 · Attacks Using CVE-2026-142748〕\n- 攻击趋势显示自动化扫描、AI辅助利用尝试与人工键盘操作混合；攻击者使用多个利用变体，分别通过WScript.Shell、System.Diagnostics.Process.Start或自定义HTTP请求头执行命令。 〔2 · Attacks Using CVE-2026-142748〕\n\n### 检测线索\n\n- 由于利用成功时IIS仍可能记录HTTP 500错误，威胁狩猎应审计Web日志中过长的URI，关注多点路径穿越（/.../）、无Cookie会话令牌（/(X(...))/）以及指向WinSxS路径的编码Unicode分隔符。 〔2〕\n- 端点侧应监控w3wp.exe出现异常的vbc.exe编译器调用、子shell或异常文件写入，这些可能指示后利用持久化。 〔2〕\n- Rapid7在80多起客户事件中，依靠既有行为检测（如Webshell - Discovery and User Enumeration、Webshell - IIS Spawns CMD For Reconnaissance、Webshell - Commands Launched by Webserver）在初始载荷执行后立即发现后利用活动，无需CVE专用规则更新。 〔3 · Overview〕\n- Rapid7观察到攻击者从w3wp.exe执行whoami等侦察命令，并用自定义输出分隔符（如cmd /c whoami&echo RCE:和NEMESIIS-RCE:）确认执行。 〔3 · Webshell - Discovery and User Enumeration〕\n- 后利用活动还包括内网子网侦察扫描、搜索配置文件中的ASP.NET machineKey值，以及用PowerShell和certutil下载第二阶段载荷。 〔2 · Attacks Using CVE-2026-142748〕\n\n### 响应与修复\n\n- 建议立即按微软指引修补三个漏洞，并同步轮换ASP.NET machineKey，因为三个漏洞均可能被用来泄露密钥，且已观察到后利用阶段的machineKey窃取。 〔2 · Interim Guidance〕\n- CVE-2026-105519是与NemesIIS不同的独立缺陷，需要2026年12月10日发布的额外补丁才能缓解；Cisco Talos称该带外补丁设计为累积性。 〔2〕\n- Cisco Talos已更新Snort规则覆盖，因与NemesIIS相关，现有覆盖被修改以同时覆盖两个漏洞，Snort2 SID为67595、67594、67593，Snort3 SID为301787、301786、67594、67593。 〔4 · Coverage〕\n\n### 证据局限\n\n- 1,579台服务器、1,437个组织的数字来自安全研究人员报告，属被波及暴露面统计，材料未说明其中多少为确认遭入侵的受害者。 〔1 · Download Report〕\n- 材料未将NemesIIS后利用集群归因于已知威胁行为体，也未说明TDGate此前针对Linux服务器的访问方式；相关归因仍属未知。 〔2 · Attacks Using CVE-2026-142748〕\n\n### 研判来源\n\n1. ThreatMon · NemesIIS CVE-2026-142748 Technical Analysis Report\n   https://threatmon.io/nemesiis-cve-2026-142748-technical-analysis-report\n2. Unit 42 · NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11)\n   https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748\n3. Rapid7 Cybersecurity Blog · Exploit-Agnostic WebShell Detections: How Rapid7 Caught NemesIIS (CVE-2026-142748) on Day Zero\n   https://www.rapid7.com/blog/post/ra-exploit-agnostic-webshell-detections-how-rapid7-caught-nemesiis-cve-2026-142748-on-day-zero\n4. Cisco Talos Blog · Microsoft Releases Update to Address CVE-2026-105519\n   https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519",
       "lang": "zh",
       "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
       "report_types": [
@@ -21524,73 +21802,48 @@
       ],
       "labels": [
         "c:threat-intel",
-        "source:crowdstrike",
+        "source:cisco-talos-blog",
+        "source:rapid7",
+        "source:threatmon",
+        "source:unit42-blog",
         "archive-analysis",
         "daily-analysis",
-        "priority-medium",
+        "priority-critical",
         "rss-sec-stix",
         "vulnerability",
-        "t:malware",
-        "t:supply-chain",
-        "t:vulnerability"
+        "t:cloud",
+        "t:malware"
       ],
       "object_refs": [
-        "identity--ede174b1-16a2-5bd4-8af5-3f0420eff795",
-        "vulnerability--6b1ade2b-6e52-5cb1-abac-9cb0c0faf683"
+        "identity--3a49e5c1-37b8-59b6-85b3-088d98346bda",
+        "identity--78917f36-470d-5b54-9bff-786691363d19",
+        "identity--b3973642-b68e-5642-be78-ac7127235432",
+        "identity--e253d3e8-5383-5e99-af6f-52adf5e5633a",
+        "vulnerability--38b173ee-d48b-58a7-8030-413d31f5528f",
+        "vulnerability--8efeb737-6fa7-5070-8636-df6afb768f6b",
+        "vulnerability--afb7c31a-0650-5302-b8ec-b67675a7e392"
       ],
       "external_references": [
         {
-          "source_name": "Blog",
-          "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938"
+          "source_name": "Cisco Talos Blog",
+          "url": "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519"
         },
         {
-          "source_name": "Blog",
-          "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-28T16:47:58.000Z",
-      "modified": "2026-11-28T16:47:58.000Z"
-    },
-    {
-      "type": "report",
-      "id": "report--9ccdbeba-d644-57f6-a34d-8226bfc67060",
-      "name": "疑似越南关联黑客组织WeaveLotus针对东南亚发动南中国海间谍活动",
-      "published": "2026-11-28T16:47:58.000Z",
-      "description": "SOCRadar披露了一个此前未记录的入侵活动集，命名为WeaveLotus，被评估为越南支持的 hacking 组织，针对东南亚军事、政府和立法组织。活动包括在泰国和菲律宾的五起入侵以及对印度尼西亚政府组织的侦察。初始访问主要通过利用开源软件（包括GeoServer、JasperReports、osTicket和暴露的Laravel调试模式配置）中的Web应用漏洞和默认凭据实现，攻击者使用反向SSH隧道建立持久内部网络访问，并横向移动到下游网络和应用。与越南的关联基于代码中存在越南语注释等因素。\n\n影响\n该活动针对东南亚军事、政府和立法机构，旨在收集南中国海防务和军事协议情报，已确认在泰国和菲律宾发生五起入侵，并对印尼政府组织进行侦察，具有明确的地缘政治动机。\n\n防御建议\n- 检查GeoServer、JasperReports、osTicket和Laravel调试模式配置的安全状态，修复已知漏洞并更改默认凭据\n- 监控反向SSH隧道等异常持久化行为\n- 对东南亚相关政府、军事和立法机构网络加强威胁狩猎\n\n### 时间线\n\n- SOCRadar 于周四发布分析，披露代号 WeaveLotus 的攻击活动；该活动被命名为 RedOps，观察期为 2026 年 8 月至 9 月。 〔1〕\n- 针对印尼政府机构的广泛侦察同样发生在 2026 年 8 月至 9 月期间。 〔1〕\n\n### 影响范围\n\n- 活动涉及泰国和菲律宾的五起已确认入侵，并对印尼政府组织进行侦察；印尼方向未超出侦察阶段。 〔1〕\n- 受害目标限于菲律宾、泰国和印尼的政府、军事与立法机构，未发现私营部门被针对的证据，报告据此认为活动符合国家主导的情报收集特征。 〔1〕\n- 泰国一军事机构疑似利用 GeoServer 严重漏洞 CVE-2024-36401（CVSS 9.8）部署 SOCKS5 代理并建立反向 SSH 隧道，随后进行人工侦察、持久化，并通过 Directus CMS API 枚举和下载记录，还对 PNG 图片做英泰双语 OCR，并试图访问 Wowza 监控视频流但未成功。 〔1〕\n- 泰国一立法机构利用默认管理员凭据的 JasperReports 服务器上传恶意报表，经 xp_cmdshell 建立反向 SSH SOCKS 隧道，并针对第三方文档管理系统用真实员工姓名加国民身份证号做密码喷洒，最终获取完整系统配置、含 1,502 条记录的用户目录、审计日志及 5,000 个 ZIP 压缩包。 〔1〕\n- 泰国一政府机构获得运行 Keycloak 3.4 服务器的 root SSH 访问并导出凭据库，离线破解 PBKDF2-SHA256 哈希后实时验证，有效账户涉及多个部委机构，其中两个具管理员权限，并据此从下游应用拉取 349,782 条记录。 〔1〕\n- 菲律宾政府机构 A 遭利用 osTicket 未认证 SQL 注入漏洞 CVE-2021-42235（CVSS 9.8），数据库模式及员工账户的用户名、邮箱和 bcrypt 哈希被导出。 〔1〕\n- 菲律宾政府机构 B 的 Laravel 应用被探测，攻击者获取服务器路径和部分源码片段，暴露出内部项目管理与预算系统相关目录。 〔1〕\n\n### 归因与依据\n\n- 越南关联判断依据包括原生越南语代码注释、与 UTC+07:00 工作时间吻合的活动、区域战略目标选择及自定义脚本；但报告同时称现有证据支持将其作为独立活动集群跟踪，尚未确证国家支持。 〔1〕\n- 攻击者还开展开源情报活动，设置自动化 Bing 搜索脚本抓取菲、中、美军事协议相关新闻与文件，重点聚焦南中国海。 〔1〕\n\n### 检测线索\n\n- 对印尼 30 多个组织的侦察从被动收集 CertSpotter 与 crt.sh 的证书透明度日志开始，继而进行 Nmap 端口扫描、针对 Palo Alto GlobalProtect、Ivanti Connect Secure/Pulse Secure、Cisco ASA、Fortinet FortiGate 的 VPN 指纹识别及 IMAP/POP3 横幅抓取。 〔1〕\n- 泰国立法机构事件中，反向 SSH SOCKS 代理隧道经 443 端口连向 WeaveLotus 基础设施地址 172.235.245[.]49，可作为网络侧排查线索。 〔1〕\n\n### 响应与修复\n\n- 报告将初始访问主要归因于 Web 应用漏洞与开源软件默认凭据，涉及 GeoServer、JasperReports、osTicket 及暴露的 Laravel 调试模式配置，指向修补与凭据加固方向。 〔1〕\n\n### 证据局限\n\n- 报道未说明各受害机构的修复状态、数据外泄的最终确认范围，也未给出确证国家支持的证据，越南关联仍属评估性判断。 〔1〕\n\n### 研判来源\n\n1. The Hacker News · Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign\n   https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-      "lang": "zh",
-      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
-      "report_types": [
-        "threat-report"
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:the-hacker-news",
-        "archive-analysis",
-        "daily-analysis",
-        "priority-high",
-        "rss-sec-stix",
-        "vulnerability",
-        "t:credential-theft",
-        "t:vulnerability"
-      ],
-      "object_refs": [
-        "identity--434d01fd-3775-5527-9fca-ff22a37b90ea",
-        "indicator--792efe3c-2d6b-5ca3-a58e-da42bfe1ea41",
-        "ipv4-addr--1e0810dd-3682-5527-b023-1445587ad7dc",
-        "relationship--ee28e490-b4f9-5ec5-b7b9-ed6a014d7d2b",
-        "vulnerability--c7684c8b-db7f-5b53-8530-d566c1ca17f6",
-        "vulnerability--e18258e3-f2ec-564c-8ef9-80d42af8dae5"
-      ],
-      "external_references": [
+          "source_name": "ThreatMon",
+          "url": "https://threatmon.io/nemesiis-cve-2026-142748-technical-analysis-report"
+        },
         {
-          "source_name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html"
+          "source_name": "Unit 42",
+          "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748"
+        },
+        {
+          "source_name": "Rapid7 Cybersecurity Blog",
+          "url": "https://www.rapid7.com/blog/post/ra-exploit-agnostic-webshell-detections-how-rapid7-caught-nemesiis-cve-2026-142748-on-day-zero"
         }
       ],
       "spec_version": "2.1",
-      "created": "2026-11-28T16:47:58.000Z",
-      "modified": "2026-11-28T16:47:58.000Z"
+      "created": "2026-12-12T16:48:34.000Z",
+      "modified": "2026-12-12T16:48:34.000Z"
     },
     {
       "type": "report",
@@ -23046,48 +23299,6 @@
     },
     {
       "type": "report",
-      "id": "report--d77e1093-e81a-5cd8-a28a-23ff15f80831",
-      "name": "Cacti零日漏洞4HTTP2SHELL/4HTTP2ROOT公开PoC，未认证RCE且已出现利用尝试",
-      "published": "2026-11-28T16:47:58.000Z",
-      "description": "Cacti网络监控平台存在一个未修补的零日漏洞，研究人员公开了名为4HTTP2SHELL（此前称4HTTP2ROOT）的利用链，可在仅启用guest访问的Cacti 1.2.31上通过四个普通HTTP请求执行操作系统命令。该利用链结合了用户显示设置中的二阶SQL注入和实时绘图功能执行poller命令的方式。代码于2026年11月26日发布在GitHub，截至报道时尚未分配CVE ID或CVSS评分，且已有利用尝试在代码公开后不到一天内开始。\n\n影响\n该漏洞无需认证即可通过四个HTTP请求在Cacti服务器上执行命令，PoC已公开且据报出现利用尝试，目前无补丁和CVE编号，Cacti常用于监控网络设备并存储凭据，一旦失陷可能横向影响其他系统。\n\n防御建议\n- 限制Cacti的guest访问权限，或暂时禁用guest账户\n- 监控针对Cacti的异常HTTP请求，尤其是涉及用户显示设置和实时绘图功能的请求\n- 关注厂商补丁和CVE分配进展，及时应用更新\n- 审查Cacti服务器上存储的凭据和SNMP口令，评估暴露风险\n\n### 时间线\n\n- 2026年11月26日（感恩节），研究人员 ek0ms savi0r 在 GitHub 仓库“Sad Girls 0day Club”公开了 4HTTP2SHELL（原名 4HTTP2ROOT）的技术分析、PoC 和演示视频。 〔2 · Summary〕\n- 2026年11月27日，安全公司 Previdian 称其 Cacti 蜜罐在开始监控后约14小时内记录了来自单一 IP 的22次 SQL 注入尝试，但未确认命令执行成功。 〔2〕\n- 截至2026年11月28日，Cacti 项目未发布安全公告、补丁版本或公开声明，禁用 guest 访问是唯一缓解措施。 〔2 · Summary〕\n\n### 影响范围\n\n- 仅 Cacti 1.2.31（2026年6月15日发布）被确认存在漏洞，watchTowr 和 Previdian 均表示完整受影响版本范围尚未确定，更早的 1.2.x 版本可能同样受影响但无公开测试证实。 〔2 · Which Cacti Versions Are Affected by 4HTTP2ROOT〕\n\n### 归因与依据\n\n- 研究者称该漏洞在发布前未报告给 Cacti 项目；其在 GitHub 帖子中表达了对厂商漏洞披露处理方式的不满。 〔1 · Summary〕\n\n### 检测线索\n\n- 最清晰的痕迹是 graph_view.php 相关的非数值 PHP 警告，应重点检查来自从未登录地址对 auth_profile.php 和 graph_realtime.php 的请求所触发的警告。 〔2 · How to Check a Cacti Server for Signs of Attack〕\n- 数据库中 preview_graphs_per_page 设置若不为纯数字即可疑，同时应审查 poller_item 表的 arg1 列是否存在未配置的命令。 〔2 · How to Check a Cacti Server for Signs of Attack〕\n- 文件系统上应查找由 Web 服务器或 poller 账户新写入的 PHP 文件或其他文件；若发现迹象，Previdian 建议轮换 Cacti 中存储的 SNMP community string 和设备凭据。 〔2 · How to Check a Cacti Server for Signs of Attack〕\n\n### 响应与修复\n\n- 应将 Cacti Web 界面限制在可信管理网络或 VPN 内，确保 Web 服务器和 poller 不以 root 运行，并可通过 SELECT cacti FROM version; 查询已安装版本。 〔2 · What Cacti Admins Should Do Now〕\n\n### 证据局限\n\n- 尚无 CVE 编号或 CVSS 评分分配给 4HTTP2ROOT，尽管至少一个 exploit-database 列表带有 CVE 编号，但代码自身注释说明并未分配。 〔2〕\n- watchTowr 称截至11月27日未收到在野利用报告，4HTTP2ROOT 未被列入 CISA 已知被利用漏洞目录；Previdian 将其列入自家利用漏洞列表 VULN-2026-0010，但蜜罐尝试均未确认命令执行成功。 〔2〕\n\n### 研判来源\n\n1. BleepingComputer · Unpatched Cacti zero-day with public PoC gives remote code execution\n   https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution\n2. Security – Cyber Kendra · Cacti 4HTTP2ROOT Zero-Day Enables RCE via Guest Access\n   https://www.cyberkendra.com/2026/11/cacti-4http2root-zero-day-rce.html",
-      "lang": "zh",
-      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
-      "report_types": [
-        "threat-report"
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:bleepingcomputer",
-        "source:cyberkendra-security",
-        "archive-analysis",
-        "daily-analysis",
-        "priority-critical",
-        "rss-sec-stix",
-        "vulnerability",
-        "t:credential-theft",
-        "t:malware",
-        "t:vulnerability"
-      ],
-      "object_refs": [
-        "identity--7b46b8c6-c0d2-5abf-935a-dc85b6f291ca",
-        "identity--ff7db49d-3869-5117-985e-f616dabbe30a"
-      ],
-      "external_references": [
-        {
-          "source_name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution"
-        },
-        {
-          "source_name": "Security – Cyber Kendra",
-          "url": "https://www.cyberkendra.com/2026/11/cacti-4http2root-zero-day-rce.html"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-28T16:47:58.000Z",
-      "modified": "2026-11-28T16:47:58.000Z"
-    },
-    {
-      "type": "report",
       "id": "report--d8710c79-2f8a-57e8-81e3-131ce669c1a8",
       "name": "JetBrains TeamCity严重漏洞在披露一天后即遭利用，攻击者试图劫持构建代理",
       "published": "2026-12-05T16:48:06.000Z",
@@ -23310,41 +23521,6 @@
       "spec_version": "2.1",
       "created": "2026-12-01T16:50:41.000Z",
       "modified": "2026-12-01T16:50:41.000Z"
-    },
-    {
-      "type": "report",
-      "id": "report--dd088271-6cb5-50bc-ae6b-b8bce76dfe22",
-      "name": "Boston Scientific数据泄露：语音钓鱼致云环境失陷，约11.7万人受影响",
-      "published": "2026-11-28T16:47:58.000Z",
-      "description": "Boston Scientific向受影响个人发送数据泄露通知，攻击者通过语音钓鱼（vishing）获取公司云基础设施访问权限，暴露了云应用和云托管数据，时间范围为5月7日至1日（原文如此）。公司于5月12日发现未授权访问，调查确定数据泄露发生于11月5日。根据德州总检察长泄露门户，事件暴露了117,789人的信息，包括全名、地址、社会安全号码、政府身份证号、医疗信息、健康保险信息和出生日期。\n\n影响\n医疗科技公司因语音钓鱼导致云基础设施被访问，暴露姓名、SSN、医疗信息等敏感数据，影响人数约11.7万，显示社会工程攻击对云环境的现实威胁。\n\n防御建议\n- 加强针对语音钓鱼的社会工程攻击意识培训，特别是针对云管理权限人员\n- 审查云基础设施的访问控制和多因素认证配置\n- 对受影响用户提供身份监控和钓鱼防范指导\n\n### 时间线\n\n- 波士顿科学于2026年11月27日向受影响的个人发送数据泄露通知。 〔1 · Summary〕\n- 攻击者于5月7日至5月11日期间访问了云应用和云托管数据。 〔1 · Summary〕\n- 公司于5月12日发现未经授权的访问，调查认定数据泄露发生于11月5日。 〔1 · Summary〕\n\n### 影响范围\n\n- 事件影响美国多个州的个人，泄露了个人详细信息和医疗信息。 〔1 · Summary〕\n- 据得克萨斯州总检察长泄露门户，该事件暴露了117,789人的信息。 〔1 · Summary〕\n- 泄露信息包括实际地址、社会安全号码、政府签发的身份证件号码、医疗信息及健康保险信息。 〔1 · Summary〕\n- 通知信明确表示，患者病历以及来自远程监测系统、联网医疗设备、临床病例管理或工作流应用的数据未被泄露。 〔1 · Summary〕\n- 公司称该事件未影响制造、订购、分销或对患者和医疗保健提供者的服务。 〔1 · Summary〕\n\n### 归因与依据\n\n- 根据波士顿科学向美国当局提供的通知样本，黑客通过语音钓鱼（vishing）社会工程手段获取了公司云基础设施的访问权限。 〔1 · Summary〕\n\n### 响应与修复\n\n- 波士顿科学表示已遏制事件，与外部网络安全专家共同调查，并通知了执法部门。 〔1 · Summary〕\n- 通知未向受影响个人提供免费信用监测，但建议使用免费信用报告并考虑设置欺诈警报和信用冻结。 〔1 · Summary〕\n\n### 证据局限\n\n- 这是2026年第二起网络安全事件；8月25日披露的攻击导致网络中断和全球运营 disruption，CrowdStrike调查认定攻击者入侵了一台面向互联网的网络设备并转向本地IT环境的有限部分，未发现云应用被入侵的证据。 〔1 · Second breach in 2026〕\n- 波士顿科学发言人向BleepingComputer确认，最近这起事件与2026年8月的入侵无关，但拒绝分享更多细节。 〔1 · Second breach in 2026〕\n\n### 研判来源\n\n1. BleepingComputer · New Boston Scientific data breach exposes personal, medical info\n   https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info",
-      "lang": "zh",
-      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
-      "report_types": [
-        "threat-report"
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:bleepingcomputer",
-        "archive-analysis",
-        "daily-analysis",
-        "data-breach",
-        "priority-high",
-        "rss-sec-stix",
-        "t:cloud",
-        "t:phishing"
-      ],
-      "object_refs": [
-        "identity--ff7db49d-3869-5117-985e-f616dabbe30a"
-      ],
-      "external_references": [
-        {
-          "source_name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-28T16:47:58.000Z",
-      "modified": "2026-11-28T16:47:58.000Z"
     },
     {
       "type": "report",
@@ -23888,6 +24064,45 @@
       "spec_version": "2.1",
       "created": "2026-12-02T16:52:17.000Z",
       "modified": "2026-12-02T16:52:17.000Z"
+    },
+    {
+      "type": "report",
+      "id": "report--f99252fa-fef3-531a-b286-bc5a96a1242b",
+      "name": "Vite 关键漏洞被利用投递 Havoc C2 框架",
+      "published": "2026-12-12T16:48:34.000Z",
+      "description": "攻击者利用 Vite 前端构建工具中的 CVE-2026-140097（CVSS 9.1）漏洞，通过向开发服务器发送 HTTP 请求实现任意文件读取和远程代码执行，投递基于 Rust 的 shellcode 加载器以部署 Havoc C2 框架。Unit 42 称攻击者滥用虚拟模块注入，将 shellcode 隐写在电池化学数据表中。攻击链以暴露的 Vite 开发服务器为入口执行任意操作系统命令，随后进行系统侦察。\n\n影响\nCVE-2026-140097 为 CVSS 9.1 的 Vite 漏洞，攻击者利用暴露的开发服务器投递基于 Rust 的 shellcode 加载器并部署 Havoc C2，技术手法隐蔽（隐写于电池化学数据表），且已有真实 IOC。\n\n防御建议\n- 升级 Vite 至已修复版本\n- 限制暴露在互联网的 Vite 开发服务器访问\n- 监控异常 HTTP 请求和可疑 Rust 加载器执行\n\n### 时间线\n\n- 报道发布于2026年12月11日，披露攻击者正利用Vite漏洞投递Havoc C2框架。 〔1〕\n- Vite方面已于报道前一个月（即2026年11月）发布该漏洞的修复版本，但报道未给出具体版本号。 〔1〕\n\n### 影响范围\n\n- 受影响对象为暴露在外的Vite开发服务器，攻击者以其作为入口执行任意操作系统命令；Vite是前端构建工具与开发服务器。 〔1〕\n- 漏洞编号为CVE-2026-140097，CVSS评分9.1，属于转义不当问题，可通过向开发服务器发送HTTP请求实现任意文件读取与远程代码执行。 〔1〕\n- 最终载荷为Havoc C2框架的后渗透植入体Havoc Demon，运行于Windows主机；报道未列出具体受害组织或确认受害者。 〔1〕\n\n### 归因与依据\n\n- Palo Alto Networks Unit 42称攻击者滥用虚拟模块注入，将shellcode隐藏在电池化学数据表中，形成隐写式Rust加载器。 〔1〕\n- 报道明确表示该活动尚未归因于任何已知威胁行为者或组织，因此归因置信度低。 〔1〕\n\n### 检测线索\n\n- 利用成功后，攻击者进行系统侦察，并用curl与PowerShell测试对167.254.242.39:80的出站HTTP访问，随后下载并执行名为cellbudget.exe的可执行文件。 〔1〕\n- cellbudget.exe为Rust编译的加载器，从内嵌的伪造电池化学TSV数据集中提取加密的下一阶段shellcode，在内存中解码执行。 〔1〕\n- 植入体通过WinHTTP每30秒在443端口向伪装成Kubernetes API流量的域名verify.windows-upgrade[.]app/api/v1/pods发起信标。 〔1〕\n- C2通道用于取回DLL载荷shell.dll，并通过进程镂空注入合法Windows系统进程dllhost.exe；该DLL的具体功能尚不明确。 〔1〕\n- 同一活动基础设施还托管了名为80.exe的投放器/内核模式驱动安装程序，以及经混淆的GodPotato本地提权工具的*.bin构建。 〔1〕\n\n### 响应与修复\n\n- 鉴于CVE-2026-140097正被在野利用，建议用户将Vite实例更新至最新版本以获得防护。 〔1〕\n\n### 证据局限\n\n- 报道未说明受影响的具体Vite版本、修复版本号、受害规模与地区，也未提供可验证的日志或主机检测规则，第三阶段DLL功能未知。 〔1〕\n\n### 研判来源\n\n1. The Hacker News · Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data\n   https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+      "lang": "zh",
+      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
+      "report_types": [
+        "threat-report"
+      ],
+      "labels": [
+        "c:threat-intel",
+        "source:the-hacker-news",
+        "archive-analysis",
+        "daily-analysis",
+        "priority-high",
+        "rss-sec-stix",
+        "vulnerability",
+        "t:malware",
+        "t:vulnerability"
+      ],
+      "object_refs": [
+        "domain-name--ab4edcbe-6202-51ab-adfa-4c1cb063e25c",
+        "identity--434d01fd-3775-5527-9fca-ff22a37b90ea",
+        "indicator--d6515218-1454-56be-8ef2-f446f38c0f0f",
+        "relationship--10b8c4d3-e814-5dea-860a-5134c8ca4563",
+        "vulnerability--ad3748d7-dc7c-5056-9aae-f17a0bd36989"
+      ],
+      "external_references": [
+        {
+          "source_name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-12T16:48:34.000Z",
+      "modified": "2026-12-12T16:48:34.000Z"
     },
     {
       "type": "report",
@@ -24833,6 +25048,20 @@
         "malware",
         "cve",
         "exploitation"
+      ],
+      "spec_version": "2.1"
+    },
+    {
+      "type": "url",
+      "id": "url--e177b28e-8e92-5e11-8602-f2724552011b",
+      "value": "https://x132v.com/",
+      "x_opencti_labels": [
+        "c:threat-intel",
+        "source:socket-dev",
+        "t:supply-chain",
+        "t:malware",
+        "t:vulnerability",
+        "t:github-actions"
       ],
       "spec_version": "2.1"
     },
@@ -26562,6 +26791,21 @@
     },
     {
       "type": "vulnerability",
+      "id": "vulnerability--ad3748d7-dc7c-5056-9aae-f17a0bd36989",
+      "name": "CVE-2026-140097",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-140097",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-140097"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-12T16:48:34.000Z",
+      "modified": "2026-12-12T16:48:34.000Z"
+    },
+    {
+      "type": "vulnerability",
       "id": "vulnerability--ad595dc5-f6ae-57dc-aefc-9b551f63c4b9",
       "name": "CVE-2024-44000",
       "external_references": [
@@ -26862,21 +27106,6 @@
     },
     {
       "type": "vulnerability",
-      "id": "vulnerability--c7684c8b-db7f-5b53-8530-d566c1ca17f6",
-      "name": "CVE-2024-36401",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2024-36401",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2024-36401"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-28T16:47:58.000Z",
-      "modified": "2026-11-28T16:47:58.000Z"
-    },
-    {
-      "type": "vulnerability",
       "id": "vulnerability--c902d890-2d5a-598e-a1aa-40412f9eaa9a",
       "name": "CVE-2026-61500",
       "external_references": [
@@ -27024,21 +27253,6 @@
       "spec_version": "2.1",
       "created": "2026-12-02T16:52:17.000Z",
       "modified": "2026-12-02T16:52:17.000Z"
-    },
-    {
-      "type": "vulnerability",
-      "id": "vulnerability--e18258e3-f2ec-564c-8ef9-80d42af8dae5",
-      "name": "CVE-2021-42235",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2021-42235",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2021-42235"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-11-28T16:47:58.000Z",
-      "modified": "2026-11-28T16:47:58.000Z"
     },
     {
       "type": "vulnerability",
