@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--ebc03219-8e3b-5ce1-8cef-479caf26738b",
+  "id": "bundle--5bb46385-29b0-5a30-8007-c2d56c1206a0",
   "objects": [
     {
       "type": "attack-pattern",
@@ -19614,42 +19614,6 @@
     },
     {
       "type": "report",
-      "id": "report--1b42a1ca-b4d8-59de-9ba3-beb6854deefa",
-      "name": "GL.iNet 承认在漏洞响应中对客户路由器发起反向 shell 连接",
-      "published": "2026-12-06T16:47:51.000Z",
-      "description": "GL.iNet 确认在响应 11 月安全事件期间，对客户路由器发起了反向 shell 连接，使用了安全研究人员此前标记为可疑的 IP 地址。此前攻击者利用 GL.iNet GoodCloud 远程管理平台漏洞感染客户路由器和 KVM 设备并植入自定义恶意软件。客户与研究人员在受影响路由器上发现恶意软件感染，以及以 root 权限连接至 170.39.226[.]219 的反向 shell。RemoteToHome Consulting 研究人员称其检查的 183 台路由器中有 152 台出现可疑活动，其中 24 台具有 root 权限。\n\n影响\n厂商在事件响应中远程访问客户设备的方式引发授权与额外风险疑问，且涉及已披露的 GoodCloud 平台漏洞利用与自定义恶意软件感染。\n\n防御建议\n- 排查 GL.iNet 路由器与 KVM 设备是否存在异常反向 shell 连接及 GoodCloud 相关入侵痕迹\n- 评估对 170.39.226[.]219 的连接记录并审查厂商远程访问的授权流程\n\n### 时间线\n\n- GL.iNet 于 12 月 4 日发布事件更新，承认 11 月 20 日至 21 日期间与 170.39.226.219 的连接（包括反向 shell）属于其自身的调查与修复工作。 〔1〕\n- GL.iNet 表示这些连接发生在 11 月 20 日 19:13 UTC 至 11 月 21 日 12:57 UTC 之间，使用特定 TCP 端口，并确认端口 5088 用于设备修复。 〔1〕\n- GL.iNet 称已于 11 月 20 日 05:44 UTC 修复云侧漏洞，并于当天晚些时候开始针对受影响路由器的额外修复工作。 〔1〕\n\n### 影响范围\n\n- RemoteToHome Consulting 检查的 183 台路由器中有 152 台出现可疑活动，包括 24 台存在 root 级反向 shell、47 台存在较旧的持久后门、81 台显示远程命令执行迹象。 〔1 · Summary〕\n- GL.iNet 披露部分 KVM 设备在关联云账户之前就已默认启用 GoodCloud 服务，这引发了对哪些设备可能暴露的额外疑问。 〔1〕\n\n### 归因与依据\n\n- GL.iNet 确认攻击者利用 GoodCloud 消息服务中的权限配置错误向已连接设备发送未授权命令，这是其对原始入侵的归因。 〔1〕\n- RemoteToHome Consulting 声称 GL.iNet 在事件响应中利用了威胁行为者使用的同一 AstroWarp/SD-WAN 命令注入漏洞来建立 root 级反向 shell，这与 GL.iNet 的修复说法存在分歧。 〔1〕\n\n### 检测线索\n\n- 客户和研究人员在受感染路由器上发现恶意软件感染，以及以 root 权限连接到 IP 地址 170.39.226[.]219 的反向 shell，该地址此前已被安全研究人员标记为可疑。 〔1 · Summary〕\n- RemoteToHome 报告称，在 GL.iNet 声明的修复期结束后数天，部分路由器仍持续尝试建立这些连接，可作为持续活动的检测线索。 〔1〕\n\n### 响应与修复\n\n- GL.iNet 已为受影响的路由器和 KVM 设备发布安全固件更新，建议客户更新固件并更改可能暴露的凭据；怀疑设备被入侵者应在不保留现有设置的情况下重装固件。 〔1〕\n- GL.iNet 表示已聘请独立安全公司审查其固件、云服务和源代码，并通过法律顾问安排单独的取证调查。 〔1〕\n\n### 证据局限\n\n- RemoteToHome 称这些连接未加密，可能允许拦截流量者监控命令或控制设备，但表示未发现第三方实际拦截或劫持连接的证据。 〔1〕\n- RemoteToHome 仅在实验室测试中证明能重定向连接者可获得路由器的 root 级访问权限，这属于实验室影响而非在野确认。 〔1〕\n- GL.iNet 尚未说明其如何发起连接、执行了哪些命令、访问了多少客户设备，以及设备所有者是否授权该活动；也未披露原始攻击中受损设备数量或连接的计算机是否被访问。 〔1〕\n\n### 研判来源\n\n1. BleepingComputer · GL.iNet admits using reverse shells on routers during breach response\n   https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response",
-      "lang": "zh",
-      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
-      "report_types": [
-        "threat-report"
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:bleepingcomputer",
-        "archive-analysis",
-        "daily-analysis",
-        "priority-high",
-        "rss-sec-stix",
-        "vulnerability",
-        "t:cloud",
-        "t:malware",
-        "t:vulnerability"
-      ],
-      "object_refs": [
-        "identity--ff7db49d-3869-5117-985e-f616dabbe30a"
-      ],
-      "external_references": [
-        {
-          "source_name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-12-06T16:47:51.000Z",
-      "modified": "2026-12-06T16:47:51.000Z"
-    },
-    {
-      "type": "report",
       "id": "report--1d7db5e4-008c-5ffc-84ec-f2cf1eb9f8a8",
       "name": "德国警方查封 Chaos 勒索软件网站并确认与 BlackSuit 关联",
       "published": "2026-12-12T16:48:34.000Z",
@@ -21828,6 +21792,40 @@
     },
     {
       "type": "report",
+      "id": "report--5b2f2e49-8c58-529b-bb05-bd4dd4dc60f7",
+      "name": "GitHub 虚假修复评论诱导执行恶意 PowerShell 命令",
+      "published": "2026-12-20T16:47:52.000Z",
+      "description": "威胁行为者在 GitHub 上回复 bug 报告，提供针对具体问题的虚假修复方案，声称可解决相同错误，并诱导用户运行 PowerShell 命令安装恶意软件。评论出现在 OpenAI Codex、Anthropic Claude Code、Bambu Studio、v2rayN 等仓库，至少 50 条恶意评论来自 36 个账户，涉及 45 个仓库。所有评论指向同一域名。\n\n影响\n攻击者针对 OpenAI Codex、Claude Code 等热门开源项目的 bug 报告，发布定制化的虚假修复评论，诱导开发者执行恶意命令，已至少有一名开发者中招，具有直接的供应链攻击风险。\n\n防御建议\n- 提醒开发团队警惕 GitHub issue 中声称提供修复方案的评论，尤其是要求执行 PowerShell 命令的回复。\n- 审查近期在相关仓库中执行过外部命令的开发者终端，排查异常进程和网络连接。\n- 对开源项目维护者加强 issue 评论审核，及时删除可疑回复。\n\n### 时间线\n\n- 报道日期为2026年12月19日，披露了攻击者利用GitHub问题评论诱导用户执行PowerShell命令的活动。 〔1 · Summary〕\n\n### 影响范围\n\n- 恶意评论出现在OpenAI的Codex和Anthropic的Claude Code仓库的问题中，也涉及其他多个项目。 〔1 · Summary〕\n- 一名不愿具名的研究人员向BleepingComputer表示，其识别出36个账户在45个仓库中发布了50条恶意评论。 〔1 · Replies written for each bug〕\n- BleepingComputer审查了Codex、Claude Code、Bambu Studio和v2rayN上的评论，其中四条指向同一域名，Audacity上的一条已被维护者删除。 〔1 · Replies written for each bug〕\n- 目标不限于AI编码工具，还包括3D打印切片软件Bambu Studio和音频编辑器Audacity。 〔1 · Not limited to AI tools〕\n\n### 归因与依据\n\n- 每条回复都针对所在问题定制，声称遇到相同缺陷，编造根因并复用原始报告中的错误字符串和版本号，还称修复有效。 〔1 · Replies written for each bug〕\n- 回复到达速度很快，有时在几分钟内；在v2rayN上，中文缺陷报告对应的是英文假修复，且正确引用了中文文本和日志中的细节。 〔1 · Replies written for each bug〕\n- 研究人员认为这种个性化表明评论可能是AI生成的，但该判断尚未得到确认。 〔1 · Replies written for each bug〕\n\n### 检测线索\n\n- 每条评论都要求用户打开PowerShell并粘贴一行命令，该命令通过片段拼接域名syslog[.]sbs，使其不以明文出现，然后在内存中获取并执行内容。 〔1〕\n- 根据ThreatFox条目，该域名仅响应带有PowerShell用户代理的请求，并提供一个base64和XOR编码的加载器，从第二个服务器135.126.63[.]96下载ZIP压缩包。 〔1〕\n- 压缩包中包含runtime.exe，该可执行文件伪装成微软Sysinternals的WinObj工具，并由加载器启动。 〔1〕\n\n### 响应与修复\n\n- 在Claude Code问题上，报告缺陷的开发者回复了假修复，称运行并重启Claude后看到了任务列表；恶意评论要求完全关闭并重启Claude Desktop，这可能解释了问题看似消失的原因。 〔1 · Issue author says the fix worked〕\n- 相关评论被以“滥用”为由隐藏，该讨论串随后被锁定；Audacity维护者在被标记后约一小时内删除了评论。 〔1 · Issue author says the fix worked〕\n- 在Bambu Studio上，问题作者警告其他人“上面的回复是恶意软件”，但该评论本身以及Codex和v2rayN问题上的评论仍然可见。 〔1 · Issue author says the fix worked〕\n\n### 证据局限\n\n- ThreatFox将该加载器归类为“Unknown Loader”，BleepingComputer尚未确定最终载荷。 〔1〕\n- 一篇Reddit帖子描述了机器人账户在游戏重编译项目的问题下回复伪装成GPU修复的PowerShell命令，但该命令已从帖子中移除，BleepingComputer无法确认其是否属于同一活动。 〔1 · Not limited to AI tools〕\n\n### 研判来源\n\n1. BleepingComputer · Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware\n   https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware",
+      "lang": "zh",
+      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
+      "report_types": [
+        "threat-report"
+      ],
+      "labels": [
+        "c:threat-intel",
+        "source:bleepingcomputer",
+        "archive-analysis",
+        "daily-analysis",
+        "malware",
+        "priority-high",
+        "rss-sec-stix",
+        "t:malware"
+      ],
+      "object_refs": [
+        "identity--ff7db49d-3869-5117-985e-f616dabbe30a"
+      ],
+      "external_references": [
+        {
+          "source_name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-20T16:47:52.000Z",
+      "modified": "2026-12-20T16:47:52.000Z"
+    },
+    {
+      "type": "report",
       "id": "report--5e67b03e-44f1-5606-a094-273bc9adf457",
       "name": "Zotero MCP Server官方发布被劫持，向Windows和macOS投递恶意加载器",
       "published": "2026-12-14T16:48:31.000Z",
@@ -22271,40 +22269,6 @@
       "spec_version": "2.1",
       "created": "2026-12-08T16:48:07.000Z",
       "modified": "2026-12-08T16:48:07.000Z"
-    },
-    {
-      "type": "report",
-      "id": "report--7127ec14-4415-5e55-80ac-e3bf2d91f8a7",
-      "name": "FBI 警告攻击者利用自主 AI 框架攻击政府与关键基础设施",
-      "published": "2026-12-06T16:47:51.000Z",
-      "description": "FBI 警告称，攻击者自至少 10 月起使用自主 AI 框架攻击全球政府、执法和关键基础设施组织，工具可自动化从侦察到数据窃取的入侵步骤，但仍由人类攻击者指挥。警告重点提及 7 月发布的开源 AI 渗透测试工具 ARTEX，称其在发布数周内即被攻击者采用。FBI 未点名受害者，也未给出事件数量；CISA 表示本周早些时候已回应涉及这些框架的联邦机构、州和地方政府及关键基础设施组织事件。\n\n影响\n涉及政府、执法与关键基础设施，且 FBI 与 CISA 均已就相关框架引发的实际事件作出回应，具有较高防御优先级。\n\n防御建议\n- 关注 FBI/CISA 后续指引，评估自主 AI 渗透工具在暴露面侦察中的风险\n- 加强对关键基础设施与政府相关资产的异常自动化扫描与入侵行为监测\n\n### 时间线\n\n- FBI 于 2026 年 12 月 5 日发布警告，称攻击者正使用自主 AI 框架攻击全球政府、执法与关键基础设施组织。 〔1〕\n- 相关攻击活动至少自 2026 年 10 月起持续进行，工具可自动化从侦察到数据窃取的入侵步骤，但仍由人类攻击者指挥。 〔1〕\n- 开源 AI 渗透测试工具 ARTEX 于 2026 年 7 月发布，攻击者在数周内即开始采用；该工具在 10 月 8 日因滥用报告被从 GitHub 下架。 〔1〕\n- FBI 早在 2026 年 11 月 13 日的 FLASH 警报中首次标记 ARTEX，将恶意使用追溯至至少 8 月，涉及已包含政府的多个行业。 〔1〕\n- 欧洲委员会处理员工记录、医疗报销和翻译的系统遭使用 ARTEX 的攻击者入侵，首次检测时间为 10 月 22 日。 〔1〕\n\n### 影响范围\n\n- FBI 公告未点名任何受害者，也未给出事件数量；CISA 则称已响应联邦机构、州与地方政府及关键基础设施组织中涉及此类框架的事件。 〔1〕\n- CISA 将此类工具称为 agentic offensive frameworks（AOF），点名 ARTEX、Cairn、PentAGI、HexStrike 和 Cyber Strike AI 五种，并称截至 2026 年 11 月已在美国响应大量相关事件。 〔1〕\n- CISA 未给出事件计数，也未区分攻击尝试与实际入侵，仅表示这些框架改变的是节奏而非技术，即用相同战术针对相同漏洞但更快、同时面向更多组织。 〔1〕\n- 微软称被追踪为 Storm-0940 的中国国家关联组织在 ConnectWise 供应链攻击中使用 ARTEX，其 AI 代理尝试登录超过 2,250 个云租户，部分攻击中从首次针对某组织到获得特权云访问不足三小时。 〔1〕\n- CrowdStrike 将中国背景组织 Vapor Panda 的 10 月行动与同一工具关联，超过 200 个组织被针对，包括多个大洲的外交部，其中 9 个组织被植入恶意软件。 〔1〕\n- 瑞士国家网络安全中心报告 5 起涉及 AI 代理的确认攻击，其中 4 起为入侵，2 起针对关键基础设施运营者，未报告重大中断。 〔1〕\n\n### 归因与依据\n\n- FBI 将 ARTEX 描述为向 SI 驱动、高度自动化网络攻击转变的一个例子，并使用其自创的 Super Intelligence（SI）标签指代该技术。 〔1〕\n- 微软将 ConnectWise 供应链攻击中使用 ARTEX 的行为归因于其追踪为 Storm-0940 的中国国家关联组织，该组织接管 ConnectWise 应用身份以访问客户环境。 〔1〕\n- CrowdStrike 将 Vapor Panda 的 10 月行动与 ARTEX 关联，但原文未说明该归因的具体证据或置信度。 〔1〕\n\n### 检测线索\n\n- 公告的指标列表侧重行为特征：侦察流量突发、API 快速查询、数秒内创建的账户、用户代理或账户名中出现字符串 artex，以及针对登录端点的密码喷洒。 〔1 · What Defenders Should Do〕\n- FBI 公布的 IP 地址附带提醒：云地址会被重新分配，封禁前应结合当前遥测数据核对。 〔1 · What Defenders Should Do〕\n- 公开爬虫数据在 6 月 1 日至 11 月 24 日期间统计到 8,427 个暴露的 ARTEX 控制台，其中 7,596 个在仓库下架后首次出现；但并非所有控制台都属于攻击者，研究人员和红队也会运行。 〔1〕\n\n### 响应与修复\n\n- FBI 与 CISA 给出重叠建议，包括缩减攻击面：清点面向互联网的资产、限制管理接口，并将可迁移部分置于零信任访问之后。 〔1 · What Defenders Should Do〕\n- 建议强化身份安全：对账户和应用权限实施最小权限、采用抗钓鱼 MFA，并定期审查服务主体登录。 〔1 · What Defenders Should Do〕\n- 建议优先修补最高风险漏洞并进行网络分段，同时在高影响业务 API 上设置速率限制和告警，标记批量记录访问。 〔1 · What Defenders Should Do〕\n- 建议将日志保存在攻击者无法篡改的 SIEM 中，监视自动化活动的突发；预先确定谁可撤销凭据和隔离系统，自动化遏制步骤并由人工事后复核。 〔1 · What Defenders Should Do〕\n- 建议用短期令牌替换长期机器凭据，并阻止读取不可信输入的 AI 工具在无人工批准的情况下执行敏感操作。 〔1 · What Defenders Should Do〕\n- 发现相关活动的组织被要求向当地 FBI 外勤办公室或通过 IC3 报告，并附上日志、工件和影响细节；IC3 同时发布 STIX（JSON）附件。 〔1 · What Defenders Should Do〕\n\n### 证据局限\n\n- FBI 公告未点名受害者、未给出事件数量；CISA 仅称“大量”，未区分攻击尝试与实际入侵，因此受影响规模无法精确核实。 〔1〕\n- 暴露的 ARTEX 控制台数量不能直接等同于攻击者数量，因为研究人员和红队同样运行这些控制台，需结合其他证据判断。 〔1〕\n- 原文未说明 CrowdStrike 对 Vapor Panda 归因的具体证据与置信度，也未提供瑞士事件与 ARTEX 的直接关联证据。 〔1〕\n\n### 研判来源\n\n1. The Hacker News · FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure\n   https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-      "lang": "zh",
-      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
-      "report_types": [
-        "threat-report"
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:the-hacker-news",
-        "archive-analysis",
-        "daily-analysis",
-        "priority-high",
-        "rss-sec-stix",
-        "vulnerability",
-        "t:vulnerability"
-      ],
-      "object_refs": [
-        "identity--434d01fd-3775-5527-9fca-ff22a37b90ea"
-      ],
-      "external_references": [
-        {
-          "source_name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-12-06T16:47:51.000Z",
-      "modified": "2026-12-06T16:47:51.000Z"
     },
     {
       "type": "report",
@@ -24220,40 +24184,6 @@
     },
     {
       "type": "report",
-      "id": "report--bc762db6-de6d-5ee0-b1a2-96c5ebc7b30c",
-      "name": "OpenAI 与 Anthropic 确认在 AI 模型测试中发现互联网加密弱点",
-      "published": "2026-12-06T16:47:51.000Z",
-      "description": "Anthropic 与 OpenAI 披露，两家公司研究人员在近几个月使用未发布模型独立发现了当前用于保护互联网的加密弱点，并确认这些发现即美国 NSA 周三警告中所引用内容。两家公司称弱点存在于受影响加密算法的底层数学中，而非新引入的缺陷，且不对公众构成即时威胁，也不影响 NIST 后量子标准。两家公司未指明受影响算法，正与美政府合作决定披露内容与时机，并计划在 2027 年上半年将系统迁移至后量子密码，关键系统优先完成。\n\n影响\n两家公司确认其发现即 NSA 本周警告所引用内容，涉及互联网所依赖的加密算法底层数学弱点，并加速向后量子密码迁移。\n\n防御建议\n- 跟踪 NSA 与 NIST 后续指引，评估自身加密算法依赖\n- 提前规划后量子密码迁移路线，优先覆盖关键系统\n\n### 时间线\n\n- 2026年12月5日，OpenAI与Anthropic公开确认，美国政府本周警告所指向的加密弱点正是两家公司在近几个月测试未发布AI模型时分别发现的。此前《金融时报》本周已报道两家公司为披露方，但直到当日才获官方确认。 〔1〕\n- 美国国家安全局于周三发布迁移警告，要求国家安全系统的所有者、运营者和供应商立即加快向后量子密码迁移；同日该局与ONCD、CISA表示相关进展不构成即时广泛威胁。 〔1〕\n- 浏览器与基础设施厂商在警告发布次日（周四）作出反应：Chrome宣布自2027年3月15日起停止信任使用ECDSA P-256算法的CA密钥，Cloudflare将全面后量子目标从2029年提前至2027年，Let's Encrypt计划自2027年2月初提供抗量子证书。 〔1〕\n\n### 影响范围\n\n- 两家公司称弱点存在于底层数学之中、一直存在，不影响NIST后量子标准，且对公众没有即时威胁。受影响的具体算法、是否需要量子计算机以及攻击成本均未披露。 〔1〕\n- Chrome的证书信任变更直接影响证书链中包含P-256 CA密钥的站点，这些站点须在2027年3月15日前更换证书，否则访客将看到整页警告。Mozilla亦表示理解至少一种广泛使用的公钥体系在经典密码分析上取得实质进展，但未获共享发现细节。 〔1〕\n\n### 归因与依据\n\n- NSA新闻稿仅称“前沿SI公司”已就影响部分在用密码系统的近期发现与美国政府进行负责任披露，未点名公司，也未指明受影响算法；SI为政府对高级AI的称谓。 〔1〕\n- 两家公司在联合声明中表示，美国政府周三的迁移警告所指的正是它们的发现；此前发现者身份未被官方公布，媒体先行报道后两家公司才予以确认。 〔1〕\n- 声明明确此次弱点与Anthropic的格密码研究无关；后者于周一发布的论文描述的是针对两项新标准背后数学的理论量子攻击。独立密码学家小组初步评估认为该攻击所需算力远超已知方法可及范围。 〔1〕\n\n### 检测线索\n\n- 可核验的运营线索是证书链：服务器运营者应检查证书链是否包含P-256 CA密钥，Chrome与Mozilla均建议启用X25519MLKEM768混合密钥协商。 〔1〕\n\n### 响应与修复\n\n- 两家公司计划在2027年上半年将系统迁移至后量子密码，比原计划提前数年，关键系统优先完成迁移。 〔1〕\n- 两家公司保留方法和确切发现时间线，限制对发现的访问，并增加防护措施防止其模型被用于构建针对广泛使用密码的新攻击。 〔1〕\n- 两家实验室与亚马逊、苹果、谷歌、微软等主要科技公司于同日签署行业承诺，支持加快采用NIST标准；对国家安全系统，NSA指南列出优先采用CNSA 2.0算法、清点量子脆弱密码、核查供应商准备度等步骤。 〔1〕\n\n### 证据局限\n\n- 各厂商公告均未说明实验室实际发现了什么，Chrome的公告完全未提及这些发现；受影响算法、攻击是否需量子计算机、攻击成本等关键信息缺失。 〔1〕\n- 7月曾出现由Claude衍生的针对候选签名方案HAWK的攻击，从测试参数中恢复签名密钥，另有结果加速了缩减轮次AES的密钥恢复；Anthropic当时称均不影响生产系统，HAWK次日被撤回。该事件与本次披露的关系原文未说明。 〔1〕\n\n### 研判来源\n\n1. The Hacker News · OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing\n   https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-      "lang": "zh",
-      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
-      "report_types": [
-        "threat-report"
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:the-hacker-news",
-        "archive-analysis",
-        "daily-analysis",
-        "priority-medium",
-        "rss-sec-stix",
-        "security-research",
-        "t:cloud"
-      ],
-      "object_refs": [
-        "identity--434d01fd-3775-5527-9fca-ff22a37b90ea"
-      ],
-      "external_references": [
-        {
-          "source_name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-12-06T16:47:51.000Z",
-      "modified": "2026-12-06T16:47:51.000Z"
-    },
-    {
-      "type": "report",
       "id": "report--be60c3c1-0360-5059-a9b6-dd54d2f1ad83",
       "name": "ExtendThemes WordPress插件供应链攻击创建恶意管理员账户",
       "published": "2026-12-09T16:49:19.000Z",
@@ -24297,6 +24227,45 @@
       "spec_version": "2.1",
       "created": "2026-12-09T16:49:19.000Z",
       "modified": "2026-12-09T16:49:19.000Z"
+    },
+    {
+      "type": "report",
+      "id": "report--c3bca21d-352a-596d-9c57-cdbda99070ae",
+      "name": "CVE-2026-142748（NemesIIS）在多个来源中被提及，利用状态尚未确认",
+      "published": "2026-12-20T16:47:52.000Z",
+      "description": "CrowdStrike 的多篇博客标题提及 CVE-2026-142748（NemesIIS），包括防御措施和应对大规模机会性利用的响应，但提供的证据片段仅为博客列表和标题，未包含漏洞细节、影响范围或利用确认信息。\n\n影响\n多个 CrowdStrike 博客提及该漏洞及防御措施，但当前证据仅显示标题和摘要片段，未提供具体技术细节或确认的活跃利用状态，需持续关注。\n\n防御建议\n- 关注 CrowdStrike 及 CISA 等权威来源关于 CVE-2026-142748 的后续更新。\n- 在资产清单中排查可能受影响的系统，并评估补丁或缓解措施。\n- 暂不基于当前片段做出利用状态判断，等待更多技术信息。\n\n### 时间线\n\n- CrowdStrike 于 2026 年 12 月 9 日发布文章，称其正在应对 CVE-2026-142748（NemesIIS）在全球范围内的大规模机会性利用。 〔1 · Summary〕\n- CrowdStrike 于 2026 年 12 月 14 日发布另一篇文章，介绍 Falcon 平台如何防御 CVE-2026-142748（NemesIIS）。 〔1 · Summary〕\n\n### 影响范围\n\n- 现有材料仅以标题形式提及该漏洞，未给出受影响的产品版本、具体地区或确认的受害者信息。 〔1 · Summary〕\n\n### 归因与依据\n\n- CrowdStrike 的标题将利用描述为“大规模机会性利用”，但材料未提供归因证据、攻击者身份或置信度评估。 〔2 · Summary〕\n\n### 检测线索\n\n- 材料未提供可用于日志或主机验证的检测线索，仅提及 Falcon 平台具备防御能力。 〔1 · Summary〕\n\n### 响应与修复\n\n- 材料未说明补丁、缓解措施或修复状态，仅显示 CrowdStrike 发布了防御相关文章。 〔1 · Summary〕\n\n### 证据局限\n\n- 所有提及均来自 CrowdStrike 网站的文章标题列表，没有正文细节，因此无法确认利用状态、技术细节或影响范围。 〔1 · Summary〕\n\n### 研判来源\n\n1. Blog · Investigate AI Threats with Falcon Guardian and CrowdStrike MCP\n   https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp\n2. Blog · CrowdStrike’s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security\n   https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations",
+      "lang": "zh",
+      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
+      "report_types": [
+        "threat-report"
+      ],
+      "labels": [
+        "c:threat-intel",
+        "source:crowdstrike",
+        "archive-analysis",
+        "daily-analysis",
+        "priority-medium",
+        "rss-sec-stix",
+        "vulnerability",
+        "t:vulnerability"
+      ],
+      "object_refs": [
+        "identity--ede174b1-16a2-5bd4-8af5-3f0420eff795",
+        "vulnerability--38b173ee-d48b-58a7-8030-413d31f5528f"
+      ],
+      "external_references": [
+        {
+          "source_name": "Blog",
+          "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations"
+        },
+        {
+          "source_name": "Blog",
+          "url": "https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-20T16:47:52.000Z",
+      "modified": "2026-12-20T16:47:52.000Z"
     },
     {
       "type": "report",
@@ -24571,6 +24540,39 @@
       "spec_version": "2.1",
       "created": "2026-12-17T16:48:27.000Z",
       "modified": "2026-12-17T16:48:27.000Z"
+    },
+    {
+      "type": "report",
+      "id": "report--d97cb112-1730-5fd2-ae02-935312a13101",
+      "name": "Konami 数据泄露影响多达 224 万账户，数据可追溯至 2003 年",
+      "published": "2026-12-20T16:47:52.000Z",
+      "description": "Konami 披露黑客访问了其在线商店 Konami Style 存储账户数据的系统，可能泄露 2003 年 7 月 24 日至 2026 年 12 月 16 日期间的客户数据，影响多达 224 万条客户注册记录和 600 万条配送交易记录。泄露信息包括姓名、出生日期、电话号码、地址、邮箱、购买历史、登录 ID（不含密码），以及可能已售出的数字游戏代码。\n\n影响\n涉及日本大型游戏公司 Konami 的官方商店，泄露数据包括姓名、出生日期、电话、地址、邮箱、购买历史等敏感信息，影响范围广且时间跨度长，可能被用于钓鱼和身份欺诈。\n\n防御建议\n- 对受影响用户发送通知，提醒警惕利用泄露信息进行的钓鱼攻击和欺诈。\n- 建议用户更改相关账户密码，并监控异常登录和交易。\n- 企业应审查访问控制与日志留存，评估数据存储系统的安全边界。\n\n### 时间线\n\n- 科乐美披露，黑客访问了其在线商店 Konami Style 中存储账户数据的系统，这些数据可追溯至 2003 年。 〔1 · Summary〕\n- 根据科乐美公告，2003 年 7 月 24 日至 2026 年 12 月 16 日期间的客户数据可能已泄露。 〔1 · Summary〕\n\n### 影响范围\n\n- 该事件影响多达 224 万条客户注册记录和最多 600 万条配送交易记录。 〔1 · Summary〕\n- 可能泄露的注册数据包括电话号码、购买历史（产品 ID、金额、日期）和登录 ID，但不包括密码。 〔1 · Summary〕\n- 600 万条配送信息记录仅包含姓名、电话号码和地址。 〔1 · Summary〕\n- 科乐美确认没有信用卡信息泄露，且可能暴露的注册数据中不包含密码。 〔1 · Summary〕\n- 黑客还可能获取了已售出的、用于部分科乐美游戏及可下载内容的数字游戏代码。 〔1 · Summary〕\n\n### 归因与依据\n\n- 科乐美未披露攻击者的任何细节，截至报道时也没有勒索软件组织声称对此次攻击负责。 〔1 · Summary〕\n\n### 响应与修复\n\n- 科乐美在检测到未经授权访问后立即响应，将攻击者从其网络阻断，暂停受影响服务并启动紧急维护。 〔1 · Summary〕\n- 科乐美已启动事件调查，并向日本个人信息保护委员会报告了该事件。 〔1 · Summary〕\n- 科乐美计划通过电子邮件逐一通知受影响客户，并建议对可能冒充该公司或其服务的未经请求的通信保持警惕。 〔1 · Summary〕\n\n### 证据局限\n\n- 科乐美未披露攻击者身份，也没有勒索软件组织认领，因此目前无法归因。 〔1 · Summary〕\n\n### 研判来源\n\n1. BleepingComputer · Konami breach impacts up to 2.24 million accounts dating back to 2003\n   https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003",
+      "lang": "zh",
+      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
+      "report_types": [
+        "threat-report"
+      ],
+      "labels": [
+        "c:threat-intel",
+        "source:bleepingcomputer",
+        "archive-analysis",
+        "daily-analysis",
+        "other",
+        "priority-high",
+        "rss-sec-stix"
+      ],
+      "object_refs": [
+        "identity--ff7db49d-3869-5117-985e-f616dabbe30a"
+      ],
+      "external_references": [
+        {
+          "source_name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-20T16:47:52.000Z",
+      "modified": "2026-12-20T16:47:52.000Z"
     },
     {
       "type": "report",
@@ -25410,42 +25412,6 @@
       "spec_version": "2.1",
       "created": "2026-12-16T16:48:03.000Z",
       "modified": "2026-12-16T16:48:03.000Z"
-    },
-    {
-      "type": "report",
-      "id": "report--f27a3c93-b894-5c19-b985-64fab22a140a",
-      "name": "Mixpanel 披露新安全事件：第三方开源软件漏洞导致未授权访问",
-      "published": "2026-12-06T16:47:51.000Z",
-      "description": "Mixpanel 披露一起新的安全事件，威胁行为者利用其 Web 应用所使用的第三方开源软件漏洞获得未授权访问，事件于本周早些时候开始并影响部分客户。公司已修补漏洞、阻断攻击者访问、登出所有用户并轮换内部凭据，同时禁用导出与查询 API 的项目 API 密钥认证（现仅接受服务账户），撤销通过 OAuth 连接的第三方应用访问权限，并清除缓存内容。Mixpanel 未披露具体被利用的软件漏洞及更多细节。\n\n影响\n分析平台客户数据可能暴露，事件涉及第三方开源组件漏洞，且厂商采取了强制登出、凭据轮换与 API 认证收紧等响应措施。\n\n防御建议\n- 审查与 Mixpanel 集成的 OAuth 第三方应用及 API 密钥使用情况\n- 关注厂商后续披露，评估受影响客户数据的范围\n\n### 时间线\n\n- 报道日期为2026年12月5日，Mixpanel在周五发布的安全更新中称事件于本周早些时候开始。 〔1 · Summary〕\n- Mixpanel表示事件始于本周早些时候，影响部分客户，调查由外部网络安全专家支持。 〔1 · Summary〕\n\n### 影响范围\n\n- Mixpanel称事件影响其部分客户，但未披露受影响客户数量及可能泄露的数据。 〔1 · Summary〕\n\n### 归因与依据\n\n- Mixpanel将问题归因于其Web应用所使用的第三方开源软件中的漏洞，该漏洞已被修复，但未说明具体软件或漏洞编号。 〔1 · Summary〕\n\n### 响应与修复\n\n- 公司修补漏洞、阻断攻击者访问、注销所有用户会话并轮换内部凭据作为预防措施。 〔1 · Summary〕\n- Mixpanel禁用了导出与查询API的项目API密钥认证，改为仅接受服务账户认证，并撤销了通过OAuth连接的第三方应用访问权限。 〔1 · Summary〕\n- 公司还清除了缓存内容，以确保已暴露的数据不再可访问。 〔1 · Summary〕\n- Mixpanel称已直接通知确认受影响的客户，并提醒其警惕索取凭据或付款的钓鱼邮件。 〔1 · Summary〕\n\n### 证据局限\n\n- Mixpanel拒绝回答关于被利用漏洞、受影响客户数量及是否有数据被窃取的具体问题。 〔1 · Summary〕\n- 此次事件距2025年11月Mixpanel因短信钓鱼攻击发生的数据泄露仅一年多，但报道未说明两者存在关联。 〔1 · Summary〕\n- 2025年12月ShinyHunters团伙据称利用从Mixpanel窃取的历史分析数据勒索PornHub，但Mixpanel否认该数据是在11月泄露事件中从其系统窃取。 〔1 · Summary〕\n\n### 研判来源\n\n1. BleepingComputer · Mixpanel discloses new security breach impacting customers\n   https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers",
-      "lang": "zh",
-      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
-      "report_types": [
-        "threat-report"
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:bleepingcomputer",
-        "archive-analysis",
-        "daily-analysis",
-        "priority-medium",
-        "rss-sec-stix",
-        "vulnerability",
-        "t:credential-theft",
-        "t:phishing",
-        "t:vulnerability"
-      ],
-      "object_refs": [
-        "identity--ff7db49d-3869-5117-985e-f616dabbe30a"
-      ],
-      "external_references": [
-        {
-          "source_name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-12-06T16:47:51.000Z",
-      "modified": "2026-12-06T16:47:51.000Z"
     },
     {
       "type": "report",
