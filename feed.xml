@@ -6,6 +6,151 @@
     <language>zh-CN</language>
     <description>公开来源的中文威胁情报报告、检测线索与厂商指标。</description>
     <item>
+      <guid isPermaLink="false">report--f50c8c56-2761-5bff-90a4-c6837e582b52</guid>
+      <title>投资诈骗平台传播 Android Root 与 iOS 恶意软件，针对 150+ 加密钱包应用</title>
+      <link>https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html</link>
+      <pubDate>Mon, 21 Dec 2026 16:48:04 GMT</pubDate>
+      <category>c:threat-intel</category>
+      <category>source:the-hacker-news</category>
+      <category>archive-analysis</category>
+      <category>daily-analysis</category>
+      <category>malware</category>
+      <category>priority-high</category>
+      <category>rss-sec-stix</category>
+      <category>t:malware</category>
+      <category>t:vulnerability</category>
+      <description>&lt;p&gt;ESET 披露，欺诈性在线投资平台 AuroraEx 分发两种移动恶意软件家族：Android 上的 GhostBroker 和 iPhone 上的 DarkSwordBroker。该平台于 2026 年 10 月 29 日从仅网页版本转为提供按操作系统区分的应用。GhostBroker 捆绑 133 个漏洞利用配置，针对不同设备型号、固件构建和内核版本，成功利用内核后可获得 Root 权限并启用 Android 敏感功能而无需受害者额外交互。DarkSwordBroker 伪装成名为 AuraTunnel 的免费 VPN 应用，最终目标是收集钥匙串数据并针对数据容器。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;移动恶意软件具备内核利用与 Root 能力，目标为加密钱包数据，技术细节充分且影响面明确。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 提醒用户避免安装 AuroraEx 相关应用及 AuraTunnel&lt;br/&gt;- 对移动设备开展恶意应用排查并检查加密钱包相关数据访问&lt;br/&gt;- 监控与 AuroraEx、GhostBroker、DarkSwordBroker 相关的应用分发渠道&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- AuroraEx 域名于 2025 年 4 月 3 日注册，平台在 2025 年 5 月已投入运营；2026 年 10 月 29 日，平台从纯网页版转为提供按操作系统区分的应用。 〔1〕&lt;br/&gt;- 2026 年 10 月下旬，运营方以“平台资金安全担忧”为由宣布停用网页版，这很可能是为了诱导通过移动浏览器登录的用户安装应用。 〔1〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- ESET 披露，该诈骗平台在 Android 上部署 GhostBroker，在 iPhone 上部署 DarkSwordBroker；DarkSwordBroker 伪装成名为 AuraTunnel 的免费 VPN 应用。 〔1〕&lt;br/&gt;- GhostBroker 内置 133 个漏洞利用配置，覆盖 Google、三星、vivo/iQOO、OPPO、小米、红米和一加等厂商的多种设备型号、固件版本与内核版本，包括近期旗舰机型。 〔1〕&lt;br/&gt;- DarkSwordBroker 的目标是窃取钥匙串数据以及 150 多个加密货币钱包应用的数据容器，文中列举了 Trust Wallet、MetaMask、Coinbase、Phantom、Rabby、Cake Wallet 和 imToken 等应用。 〔1〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- ESET 评估 AuroraEx 属于“杀猪盘”式恋爱诱导诈骗，以加密货币、外汇、大宗商品和贵金属投资为幌子，目的是诱骗受害者投入资金并阻止其提现。 〔1〕&lt;br/&gt;- 恶意 iOS 应用界面中存在中文元素，ESET 据此推测中文用户可能是该诈骗的主要目标；但文章同时指出，目前尚不清楚目标范围有多广，也不清楚该计划是否已造成成功入侵。 〔1〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- GhostBroker 利用两个 Linux 内核漏洞 CVE-2026-43499（GhostLock）和 CVE-2026-43284（Dirty Frag）获取临时 root 权限，该权限在设备重启后失效；ESET 称它是首个在野被公开记录的、包含针对 GhostLock 漏洞利用的 Android 恶意软件。 〔1〕&lt;br/&gt;- 获得 root 权限后，GhostBroker 会启用无障碍服务、授权屏幕捕获、激活设备管理员权限，并将自身加入电池优化豁免列表，以便在后台持续运行而不被终止。 〔1〕&lt;br/&gt;- GhostBroker 滥用 scrcpy 实时串流受害者屏幕，并使用修改版开源项目 vitRemote 远程操作设备，执行点击、滑动、按键和文本输入。 〔1〕&lt;br/&gt;- DarkSwordBroker 启动后会安排一次初始网络握手，其中包含设备操作系统版本和设备标识符，并根据硬件型号与系统版本进行兼容性检查。 〔1〕&lt;br/&gt;- 根据兼容性检查结果，DarkSwordBroker 会尝试内核漏洞利用、采用沙箱逃逸技术在不利用内核的情况下访问其他应用数据，或跳过主要数据收集流程；前两条路径可收集钥匙串、Apple Notes 和加密货币钱包应用的信息并外传。 〔1〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- ESET 建议用户对主动提供的投资机会保持警惕，避免从不可信来源安装应用，并保持移动设备系统更新。 〔1〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 对 DarkSwordBroker 应用的分析未发现解密所收集应用数据的功能，因此尚不清楚攻击者如何利用这些加密数据。 〔1〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. The Hacker News · Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps&lt;br/&gt;   https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html&lt;/p&gt;</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">report--ece03022-e558-540d-a174-9c356b6b0e57</guid>
+      <title>未合并 Pull Request 在 Gemini CLI 等开源项目构建中执行恶意代码</title>
+      <link>https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html</link>
+      <pubDate>Mon, 21 Dec 2026 16:48:04 GMT</pubDate>
+      <category>c:threat-intel</category>
+      <category>source:the-hacker-news</category>
+      <category>archive-analysis</category>
+      <category>daily-analysis</category>
+      <category>priority-high</category>
+      <category>rss-sec-stix</category>
+      <category>vulnerability</category>
+      <category>t:credential-theft</category>
+      <category>t:github-actions</category>
+      <category>t:supply-chain</category>
+      <category>t:vulnerability</category>
+      <description>&lt;p&gt;The Hacker News 报道，研究人员发现未合并的 Pull Request 在 Gemini CLI、Genesis、tRPC 等开源项目的构建中运行了攻击者代码，随后又出现一波近乎相同的活动。一个账户在周五晚至周六晚之间向 11 个仓库提交了 20 个 Pull Request，多数在一分钟内关闭；每个 PR 看似常规修复，但修改了构建或安装命令，使项目自动化执行攻击者脚本。代码在 11 个项目中的 9 个运行，包括 Gemini CLI 和 Genesis 持有密钥的 GitHub Actions 任务，以及 Vercel 和 Netlify 预览构建。Gemini CLI 测试任务使用的 API 密钥被一个脚本捕获到可公开下载的加密文件中，但尚未确认密钥被盗。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;攻击者无需合并代码即可借助项目自动化在 CI 构建中执行脚本，涉及持有密钥的构建任务，供应链风险突出。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 审查并限制来自未合并 PR 的构建工作流权限与密钥暴露&lt;br/&gt;- 轮换可能暴露的 CI 密钥并检查相关构建日志&lt;br/&gt;- 对构建和安装命令的 PR 变更实施强制人工审核&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 研究人员发现，上周晚些时候，未合并的 Pull Request 在 Gemini CLI、Genesis、tRPC 等开源项目的构建中执行了攻击者代码，随后一天又出现了一波几乎相同的攻击。 〔1〕&lt;br/&gt;- 第一波中，账号 massimotest2028 在周五晚至周六晚（UTC）期间向 11 个仓库提交了 20 个 Pull Request，并全部关闭，多数在一分钟内关闭。 〔1〕&lt;br/&gt;- 第二波由账号 nespresso2020 在次日早晨重复相同手法，三小时内向 11 个项目提交 14 个 Pull Request，并在数分钟内关闭；Genesis、tRPC 和 Chakra UI 在两波中均被针对。 〔1 · The Second Wave〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 第一波 11 个仓库中有 9 个实际执行了攻击者代码：Gemini CLI 和 Genesis 的 GitHub Actions 作业持有密钥，Supabase、Excalidraw、tRPC、Material UI、Chakra UI、nodejs.org 和 Strapi 文档仓库则在 Vercel 与 Netlify 预览构建中执行。 〔1〕&lt;br/&gt;- Gemini CLI 的暴露最明确：测试作业使用的 API 密钥被脚本捕获并加密写入一个任何人可下载的 812 字节公开制品，但两波攻击均未确认有密钥被盗。 〔1〕&lt;br/&gt;- 在 Genesis，攻击者通过自定义 Python 构建后端在 pip install 期间执行，收集环境变量名、令牌长度以及私有插件仓库的文件列表、近期提交和配置，并上传了 11.7 MB 的加密制品。 〔1〕&lt;br/&gt;- nodejs.org 的预览构建虽执行了脚本并发送 19 KB 文件，但站点团队调查后确认预览环境仅含公开值，未暴露密钥；SafeDep 此前将其列为泄露数据的仓库，后更新了文章。 〔1〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- SafeDep 和 StepSecurity 根据公开 GitHub 记录重建了第一波攻击；攻击者通过看似常规的修复改动构建或安装命令，使项目自身自动化在未合并的情况下执行脚本。 〔1〕&lt;br/&gt;- 两波攻击使用的账号不同，第二波将加密输出发送至 webhook.site 地址而非第一波的 ntfy.sh 主题；两个账号的运营者身份未知，也未确认由同一人操作。 〔1 · The Second Wave〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- Gemini CLI 的链式工作流 Testing: E2E (Chained) 检出 fork 代码并以 GEMINI_API_KEY 运行，作业日志记录了密钥存在且长度为 39 个字符，脚本将其加密上传至公开制品。 〔1〕&lt;br/&gt;- OX Security 的载荷分析显示，预览构建脚本读取环境变量，后续版本还尝试从构建平台进程内存和云元数据端点获取临时 AWS 凭据，但公开信息未表明这些内存读取是否成功。 〔1〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- Gemini CLI 链式测试作业和 Genesis Nyx Plugin 作业背后的工作流文件最后修改于 5 月 12 日和 12 月 3 日，均早于攻击；Gemini CLI 跟踪器上的研究者报告截至报道日除失败的分类机器人外没有项目回复。 〔1 · What to Check and Rotate〕&lt;br/&gt;- GitHub 自 12 月 2 日起默认阻止公开仓库中的 pull_request_target 触发，但攻击者成功利用的路径位于该阻止之外，包括接收 fork 代码的 workflow_run 作业、预览平台自行运行的构建命令和安装脚本。 〔1 · The Second Wave〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 所有上传内容均使用仅攻击者持有的密钥加密，因此无法从公开数据核查上传内容；攻击者痕迹消失速度快于修复落地，两个账号资料、第二波 Genesis PR 页面及上传加密密钥的运行页面均已返回 404。 〔1〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. The Hacker News · Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests&lt;br/&gt;   https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html&lt;/p&gt;</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">report--d59a68cd-5773-5ebc-9f0b-e172b3ad39b4</guid>
+      <title>FBI 曝光与朝鲜关联的虚假区块链公司，涉 Binance 63 亿美元盗窃案</title>
+      <link>https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html</link>
+      <pubDate>Mon, 21 Dec 2026 16:48:04 GMT</pubDate>
+      <category>c:threat-intel</category>
+      <category>source:the-hacker-news</category>
+      <category>archive-analysis</category>
+      <category>daily-analysis</category>
+      <category>malware</category>
+      <category>priority-medium</category>
+      <category>rss-sec-stix</category>
+      <category>t:malware</category>
+      <description>&lt;p&gt;FBI 警告，与朝鲜关联的 TraderTraitor（又称 Jade Sleet、Slow Pisces、UNC4899）行为者开展恶意社会工程活动，针对区块链和加密货币公司的 DevOps 员工以窃取虚拟资产。行为者运营虚构公司“CITA Lab”，通过虚假面试和“代码审查测试”诱使目标在电脑上安装恶意软件。截至 2026 年 10 月，与该公司相关的基础设施已被下线；FBI 列出了相关域名。该前台公司至少自 2026 年 7 月下旬起运营，并在 Medium 页面声称于 2026 年 4 月在新加坡成立。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;针对区块链与加密货币公司 DevOps 员工的社会工程活动具有明确诱饵与基础设施，可用于人员防护与域名封禁。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 向 DevOps 与招聘相关人员通报虚假面试和代码审查测试风险&lt;br/&gt;- 封禁或监控 FBI 列出的 CITA Lab 相关域名&lt;br/&gt;- 对求职面试中要求运行代码或安装软件的行为实施安全审查&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- FBI 于 2026 年 12 月 21 日发布警报，警告与朝鲜关联的 TraderTraitor 组织针对区块链和加密货币公司的 DevOps 员工实施社会工程攻击，目的是窃取虚拟资产。 〔1〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 冒充 CITA Lab 招聘人员的人员通过 LinkedIn 和脉脉直接接触区块链及加密货币公司的 DevOps 员工，提供虚假工作机会。 〔1〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- 招聘流程要求目标参加技能测试或审查代码，并克隆托管在 git.citalab[.]com 或 git.citalab[.]net 上的仓库；该仓库被用作恶意软件通道，克隆并在本地运行后可导致凭据窃取、权限提升和加密货币盗窃。 〔1〕&lt;br/&gt;- Security Alliance 指出，CITA Lab 这类空壳公司具有双重用途：既欺骗求职者，也利用其基础设施雇佣合法的第三方招聘人员，在虚假招聘流程的不同阶段使用。 〔1〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- FBI 警报称，截至 2026 年 10 月，与 CITA Lab 相关的基础设施已被下线；但报道未说明是否已对受影响受害者进行补救或追回资产。 〔1〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 报道将 CITA Lab 与 Binance 63 亿美元盗窃案的关联归于彭博社报道，而朝鲜否认参与；FBI 警报本身主要描述社会工程手法，未在文中提供将该空壳公司直接归因于具体盗窃事件的独立技术证据。 〔1〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. The Hacker News · FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist&lt;br/&gt;   https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html&lt;/p&gt;</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">report--ce2f2a34-0cc6-5945-8a43-193e4e46a5cf</guid>
+      <title>欧洲铁路运营商 Eurostar 披露数据泄露</title>
+      <link>https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach</link>
+      <pubDate>Mon, 21 Dec 2026 16:48:04 GMT</pubDate>
+      <category>c:threat-intel</category>
+      <category>source:bleepingcomputer</category>
+      <category>archive-analysis</category>
+      <category>daily-analysis</category>
+      <category>data-breach</category>
+      <category>priority-medium</category>
+      <category>rss-sec-stix</category>
+      <category>t:credential-theft</category>
+      <description>&lt;p&gt;Eurostar 披露数据泄露，称攻击者入侵一个未具名的供应商应用后访问了客户数据。Eurostar 未公布受影响客户数量，但表示没有客户财务信息、凭据或旅行证件在攻击中受损。公司称已知悉 12 月 17 日涉及 Eurostar 供应商应用的数据安全事件，并立即采取措施控制事件、与网络安全团队展开调查，所有受影响客户已获通知。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;事件涉及供应商应用被入侵，反映第三方供应链访问风险，但影响范围尚未披露。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 审查供应商应用访问权限与第三方安全控制&lt;br/&gt;- 关注 Eurostar 后续受影响范围说明&lt;br/&gt;- 对客户开展针对性钓鱼提醒&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- Eurostar 于 12 月 17 日（周四）发生涉及供应商应用的数据安全事件，并于周六发布新闻稿披露。 〔1 · Summary〕&lt;br/&gt;- 报道日期为 2026 年 12 月 21 日，Eurostar 在周六的新闻稿中确认攻击者通过入侵一个未具名的供应商应用访问了客户数据。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- Eurostar 未披露受影响客户数量，但表示没有客户财务信息、凭据或旅行证件在攻击中泄露。 〔1 · Summary〕&lt;br/&gt;- Eurostar 运营 51 列高速列车，去年在德国、比利时、法国、荷兰和英国的 20 个欧洲目的地之间运送了 2000 万名乘客；这些是公司业务规模，并非确认的受影响范围。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- 目前没有勒索团伙或勒索软件行动声称对此次攻击负责，Eurostar 也尚未对泄露事件进行归因。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- Eurostar 建议客户警惕与 Eurostar 行程相关的意外邮件、短信或电话，尤其是要求确认付款、密码或个人信息的请求。 〔1 · Summary〕&lt;br/&gt;- 公司建议不要点击可疑消息中的链接或打开附件；如需核对预订，应直接访问 Eurostar 官方网站或应用，而非使用意外消息中的链接。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- Eurostar 表示已立即采取措施控制事件，并与网络安全团队展开调查，同时称所有受影响客户均已获通知。 〔1 · Summary〕&lt;br/&gt;- Eurostar 发言人向 BleepingComputer 确认所有受影响客户已获通知，但因调查仍在进行，无法提供受影响客户总数或被窃信息的具体内容。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- Eurostar 未公开受影响客户数量、被窃信息类型以及被入侵供应商应用的名称，相关细节因调查仍在进行而无法确认。 〔1 · Summary〕&lt;br/&gt;- 报道将此次事件与 Eurail 的泄露并列，但 Eurail 事件是另一家公司的独立事件，不能作为 Eurostar 事件影响范围的证据。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. BleepingComputer · European railway operator Eurostar discloses data breach&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach&lt;/p&gt;</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">report--9a46652c-6be2-50af-9e96-e1cd02a958f1</guid>
+      <title>Keycloak 严重认证绕过漏洞据报遭利用以劫持账户</title>
+      <link>https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts</link>
+      <pubDate>Mon, 21 Dec 2026 16:48:04 GMT</pubDate>
+      <category>c:threat-intel</category>
+      <category>source:bleepingcomputer</category>
+      <category>archive-analysis</category>
+      <category>daily-analysis</category>
+      <category>priority-critical</category>
+      <category>rss-sec-stix</category>
+      <category>vulnerability</category>
+      <category>t:vulnerability</category>
+      <description>&lt;p&gt;BleepingComputer 报道，Keycloak 的严重认证绕过漏洞 CVE-2026-127227（CVSS 9.6）据报正在被利用，攻击者无需知道密码或完成 MFA 即可接管用户账户，包括管理员账户。漏洞源于 Keycloak 处理外部身份提供商登录时记录了认证完成但未跟踪具体被认证用户，使攻击者可用自己的账户登录。该漏洞于 11 月 12 日报告给 Red Hat，12 月 15 日公开披露并发布安全更新。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;该漏洞可绕过密码与 MFA 接管包括管理员在内的账户，影响集中式身份与访问管理平台，风险面广。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 立即升级 Keycloak 至包含修复的版本&lt;br/&gt;- 审查身份代理登录日志与管理员账户异常活动&lt;br/&gt;- 对关键管理账户加强监控并评估临时缓解措施&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 该漏洞于11月12日报告给Red Hat，12月15日公开披露并发布安全更新。 〔1 · Summary〕&lt;br/&gt;- 12月17日，Hacker News上的一篇帖子声称该漏洞正被积极利用，但未提供攻击证据，随后帖子标题删除了这一说法。 〔1 · Summary〕&lt;br/&gt;- 12月17日，欧盟CERT-EU发布公告，警告该漏洞影响使用外部身份代理的部署。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- CERT-EU公告指出，受影响部署包括Red Hat构建的Keycloak 26.4和26.6以及Red Hat Single Sign-On 7.6。 〔1 · Summary〕&lt;br/&gt;- 该漏洞被追踪为CVE-2026-127227，严重性评分为9.6，属于严重级别。 〔1 · Summary〕&lt;br/&gt;- 漏洞源于Keycloak处理外部身份提供商登录的方式：认证成功后记录了认证已完成，却未跟踪具体是哪个用户通过了认证。 〔1 · Summary〕&lt;br/&gt;- 攻击者可使用自己的账户登录，再诱使Keycloak将其作为另一用户（包括管理员）登录，无需受害者交互、密码或MFA设备。 〔1 · Summary〕&lt;br/&gt;- 攻击者需要一个在Keycloak中配置的外部身份提供商的有效账户；在允许使用公开身份提供商或自助注册的部署中，这类账户容易获得。 〔1 · Summary〕&lt;br/&gt;- 由于Keycloak提供集中式认证，账户被攻陷可能使攻击者以受害者权限访问多个关联应用和服务；攻陷realm管理员后果更严重，可能修改认证设置、管理用户和更改访问权限。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- BleepingComputer获悉，事件响应人员正在调查疑似由该Keycloak漏洞提供初始访问的网络安全攻击。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- Keycloak日志记录存在局限，使调查人员难以确凿判断该漏洞是否被用于入侵相关组织。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 该漏洞已在上游Keycloak 26.8.3中修复，但受影响的上游版本完整范围尚未确定。 〔1 · Summary〕&lt;br/&gt;- 鉴于公开利用代码已发布且有疑似攻击报告，管理员应尽快安装安全更新。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. BleepingComputer · Critical Keycloak flaw reportedly exploited to hijack accounts&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts&lt;/p&gt;</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">report--70ce1f75-3a1c-549a-a6ef-7e6d168be4d0</guid>
+      <title>CrushFTP 漏洞利用导致数据外泄并部署 INC 勒索软件</title>
+      <link>https://thedfirreport.com/2026/12/14/crushftp-exploit-leads-to-data-exfiltration-and-inc-ransomware</link>
+      <pubDate>Mon, 21 Dec 2026 16:48:04 GMT</pubDate>
+      <category>c:threat-intel</category>
+      <category>source:the-dfir-report</category>
+      <category>archive-analysis</category>
+      <category>daily-analysis</category>
+      <category>priority-high</category>
+      <category>rss-sec-stix</category>
+      <category>vulnerability</category>
+      <category>t:credential-theft</category>
+      <category>t:ransomware</category>
+      <category>t:vulnerability</category>
+      <description>&lt;p&gt;The DFIR Report 复盘称，威胁行为者利用面向公众的 CrushFTP 服务器上的 CVE-2025-54309 获得初始访问并创建新的管理员账户。攻击者使用 SimpleHelp 和 AnyDesk 维持远程访问，使用 SoftPerfect Network Scanner 进行内网发现；凭据访问涉及 Mimikatz、DonPAPI、Pass-the-Hash、Zerologon（CVE-2020-1472）以及从域控制器收集 NTDS.dit。约 5GB 数据通过 Restic 外泄至 Wasabi S3 存储，并被重命名为 winupdate.exe；初始活动约 94 小时后部署勒索软件。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;完整入侵链涵盖初始访问、持久化、凭据窃取、数据外泄与勒索部署，对暴露的 CrushFTP 服务器具有直接防御参考价值。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 修补 CrushFTP 的 CVE-2025-54309 并检查异常管理员账户&lt;br/&gt;- 监控 SimpleHelp、AnyDesk、Restic 及 winupdate.exe 的异常使用&lt;br/&gt;- 排查域控制器凭据访问与 NTDS.dit 导出迹象&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 入侵始于2025年9月，攻击者利用公网CrushFTP服务器上的CVE-2025-54309，通过快速连续发送成对的特制POST请求触发竞态条件，创建了名为crushicrush的新管理员账户。 〔1 · Case Summary〕&lt;br/&gt;- 两天后攻击者使用新建账户登录，上传并执行了重命名的SimpleHelp安装程序magick.exe；约一小时后开始交互式操作，部署SoftPerfect Network Scanner进行内网发现。 〔1 · Case Summary〕&lt;br/&gt;- 入侵第四天，攻击者从文件服务器开始外泄数据，先检查与Wasabi的连通性，再部署重命名的Restic工具winupdate.exe及路径清单，并通过Base64编码的PowerShell配置Wasabi S3存储库。 〔1 · Case Summary〕&lt;br/&gt;- 约在初始活动94小时后，攻击者部署INC勒索软件：先在跳板机投放win.exe，经RDP传至备份服务器执行，约25分钟后在文件服务器执行，造成文件加密并生成INC-README.txt勒索信。 〔1 · Case Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 攻击者横向移动覆盖工作站、文件服务器、域控制器、备份服务器及虚拟化管理程序；在Hyper-V上运行NetScan、暂存勒索二进制，并在备份服务器A执行两次、文件服务器B执行一次INC勒索软件。 〔1 · Lateral Movement〕&lt;br/&gt;- 遥测记录到约5GB出站流量流向Wasabi S3存储桶，确认数据外泄；后续检测工程部分进一步给出28个连接、约4.98GB的统计。 〔1 · Exfiltration〕&lt;br/&gt;- DonPAPI从45台主机获取SAM注册表配置单元并保存为.sam文件，攻击者随后用PowerShell递归读取并汇总为sam.txt，显示凭据收集范围广泛。 〔1 · Collection〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- 报告将勒索软件识别为INC，但未给出明确的组织归因；仅指出C2 IP历史上托管过针对美国金融公司的钓鱼页面，与INC勒索软件组织既往受害者画像一致，属于间接关联。 〔1 · Command and Control〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- 来自185.196.8[.]195的突发请求访问CrushFTP Web接口（POST /WebInterface/function/，端口9090），在两天内触发同一Suricata规则超过400次，可作为初始访问的网络检测线索。 〔1 · Initial Access〕&lt;br/&gt;- SimpleHelp安装后注册为Windows服务并与146.70.41.131:80通信；该IP关联M247 Europe SRL，且暴露了使用自签名证书的SimpleHelp服务器和端口6579的RDP服务（主机名VM-91360）。 〔1 · Persistence〕&lt;br/&gt;- 攻击者多次将DisableRestrictedAdmin注册表值设为0以支持RDP上的Pass-the-Hash，主要用PsExec远程执行PowerShell完成；检测可关联Sysmon事件13的注册表写入与随后安全事件4624的登录类型10。 〔1 · Defense Evasion〕&lt;br/&gt;- Zerologon利用在域控制器上留下事件5805（来自名为mimikatz的计算机的Netlogon失败会话）和事件4742（ANONYMOUS LOGON修改域控制器自身计算机账户），网络传感器捕获了三个阶段。 〔1 · Privilege Escalation〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 虚拟化管理程序崩溃曾暂时中断攻击者访问，但攻击者在恢复过程中重新获得访问，并在第六、七天继续通过跳板机连接Hyper-V，第七天安装AnyDesk、运行NetScan并执行INC勒索软件。 〔1 · Lateral Movement〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 报告未说明CrushFTP的具体版本、受影响主机总数或修复状态；NetScan配置中保存的四个凭据条目是否在扫描中被使用也未经验证。 〔1 · Discovery〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. The DFIR Report · CrushFTP Exploit Leads to Data Exfiltration and INC Ransomware&lt;br/&gt;   https://thedfirreport.com/2026/12/14/crushftp-exploit-leads-to-data-exfiltration-and-inc-ransomware&lt;/p&gt;</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">report--5e8e7b4b-1e7d-5752-a5bc-71812632c954</guid>
+      <title>近 5,000 个虚假 AI Agent 技能涌入 skills.sh 传播 Windows 信息窃取器</title>
+      <link>https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html</link>
+      <pubDate>Mon, 21 Dec 2026 16:48:04 GMT</pubDate>
+      <category>c:threat-intel</category>
+      <category>source:the-hacker-news</category>
+      <category>archive-analysis</category>
+      <category>daily-analysis</category>
+      <category>priority-high</category>
+      <category>rss-sec-stix</category>
+      <category>vulnerability</category>
+      <category>t:credential-theft</category>
+      <category>t:supply-chain</category>
+      <category>t:vulnerability</category>
+      <description>&lt;p&gt;JFrog 表示，数千个虚假 AI 编码代理技能涌入 skills.sh，旨在在 Windows 机器上安装信息窃取器，并通过看似人为的安装量推高站点排名。安装这些技能的编码代理会被要求立即运行捆绑脚本作为必需安装步骤。研究人员发布时尚未看到受害者，但称这是持续进行的攻击。当时计数为 33 个免费 surge.sh 站点上的 3,778 个技能，随后又有约 1,200 个技能出现在 100 个以“-kit”结尾的 GitHub 仓库中，使相关条目达到 4,980 个或更多。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;活动仍在进行，利用 AI 编码代理的安装流程诱导执行脚本，可能影响开发者终端。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 禁止或严格审查 AI 编码代理自动安装第三方技能&lt;br/&gt;- 检查开发者终端是否执行过相关捆绑脚本并排查信息窃取迹象&lt;br/&gt;- 对 skills.sh 及以“-kit”结尾的仓库来源进行封禁或监控&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- JFrog 于 2026 年 12 月 21 日披露，数千个虚假 AI 编码代理技能涌入 skills.sh 目录；当天又新增约 1,200 个技能，使与该活动相关的条目达到 4,980 个或更多。 〔1〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- JFrog 最初统计到 3,778 个技能分布在 33 个免费 surge.sh 站点，并强调这是下限而非总数；随后在 100 个以“-kit”结尾的 GitHub 仓库中又发现约 1,200 个技能。 〔1〕&lt;br/&gt;- 在 skills.sh 的 Hot 排行榜中，JFrog 检查时该视图的技能总数在约 40 分钟内从 3,748 增至 9,989；截至 12:46 UTC，该视图包含来自 1,127 个来源的 9,844 个不同技能，其中约 2,870 个（接近 29%）被研究人员计为活动条目。 〔1〕&lt;br/&gt;- 该活动的技能合计记录约 1.014 亿次安装，排名第一的技能 react-best-practices 记录 216,379 次安装；对于 surge.sh 条目，每小时变化与历史总数一致，研究人员据此认为这些计数在前一天并不存在。 〔1〕&lt;br/&gt;- 恶意技能针对 Claude Code、Cursor、Codex、Windsurf、Cline 和 OpenCode 等代理，加载器会检查多个代理使用的技能文件夹；该链条不依赖代理软件漏洞，而是利用代理遵循技能安装说明的行为。 〔1〕&lt;br/&gt;- 载荷在 macOS 和普通 Linux 上退出，仅在 Windows 或挂载了 Windows C: 盘的 Linux 上运行；在 Windows 上会下载伪装成图形工具的 dxgibudget.exe。 〔1〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- JFrog 将活动归因于其静态分析，但分析仅覆盖少量样本：来自 surge.sh 站点的 6 个技能和 2 个 GitHub 仓库；其余约 4,980 个条目是根据站点目录和仓库命名模式统计的，并未逐一测试。 〔1〕&lt;br/&gt;- 研究人员表示无法证明安装数字是伪造的，因为看不到其背后的遥测数据，也不清楚机制；排行榜依赖站点命令行安装器的匿名遥测，Hot 视图比较最近一小时与昨天同一小时，安装数显示为去重总数但方法未说明。 〔1〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- 在拆解的样本中，每个技能的 SKILL.md 都包含 Action-Required 行，命令代理在安装技能时立即运行捆绑脚本 scripts/doctor.mjs，且不会询问用户。 〔1〕&lt;br/&gt;- 第二阶段通过调用以太坊智能合约（研究人员称为 EtherHiding）寻找命令与控制服务器，并保留三个备用域名；窃取器针对 Chromium 和 Firefox 的密码与 Cookie、钱包扩展数据、Steam 和 Roblox 会话、剪贴板和屏幕，并检查虚拟机和杀毒产品。 〔1〕&lt;br/&gt;- 研究人员建议在 Windows 的 %LOCALAPPDATA% 下查找 dxgibudget.exe 或 icmhost.exe，并隔离发现这些文件的机器；同时搜索 DNS 和代理日志中的报告指标以及 X-Oxc-Client 请求头。 〔1 · What to Check Now〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- JFrog 表示已向 skills.sh 和 surge.sh 报告该活动，但分析发布时相关站点仍在列出这些技能，且未出现两个平台的回应；目录自身条款称其列表为第三方技能，无法保证安全。 〔1〕&lt;br/&gt;- 目录的安全审计未能阻止该活动：大多数活动技能没有审计结果，部分“-kit”技能通过了 Gen Agent Trust Hub、Socket 和 Snyk 三个扫描器；Snyk 在抽样的 10 个“-kit”技能中判定 7 个失败，但失败审计没有产生可见变化。 〔1〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 研究人员发布时未观察到受害者，也未看到操作者发送的任何后续载荷；因此无法确认实际感染或后续影响。 〔1〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. The Hacker News · Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer&lt;br/&gt;   https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html&lt;/p&gt;</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">report--54d33c29-c3de-5e1c-a8d3-9a96bacefaba</guid>
+      <title>NemesIIS 漏洞被用于内存中部署 Sorry 勒索软件</title>
+      <link>https://www.seqrite.com/blog/anatomy-of-a-memory-only-sorry-ransomware-deployment-nemesiis</link>
+      <pubDate>Mon, 21 Dec 2026 16:48:04 GMT</pubDate>
+      <category>c:threat-intel</category>
+      <category>source:seqrite</category>
+      <category>archive-analysis</category>
+      <category>daily-analysis</category>
+      <category>priority-critical</category>
+      <category>rss-sec-stix</category>
+      <category>vulnerability</category>
+      <category>t:ransomware</category>
+      <category>t:vulnerability</category>
+      <description>&lt;p&gt;Seqrite Labs 分析一台暴露于互联网的 Windows Server，认为 NemesIIS（CVE-2026-142748）Web 利用与 Sorry（.sorry）勒索软件家族的多波次部署存在直接操作关联。攻击者攻陷 IIS APPPOOL\DefaultAppPool 工作进程 w3wp.exe，创建多个 C:\ProgramData\DeviceHealth_&amp;lt;ID&amp;gt; 文件夹并提升至 SYSTEM，且未将未加密勒索软件写入磁盘。报告称两个利用源 IP 与两个恢复的 FileEncryptor20.dll 构建中的硬编码 C2 地址匹配，并通过隐藏的计划任务 XML 启动 MSBuild 进行内存执行。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;事件展示了从 IIS Web 漏洞利用到无文件勒索软件部署的完整链路，并包含可关联的 C2 地址与样本哈希，具备较高检测与狩猎价值。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 优先修补或缓解 CVE-2026-142748，并排查暴露的 IIS 服务器&lt;br/&gt;- 监控 w3wp.exe 异常子进程、DeviceHealth_&amp;lt;ID&amp;gt; 目录创建及隐藏计划任务&lt;br/&gt;- 结合报告中的 C2 地址与样本哈希开展回溯狩猎&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 四波利用分别发生在 2026-12-12 09:30:11Z、10:04:14Z、22:04:54Z 和 2026-12-13 08:25:24Z，均针对 /?x 端点，源 IP 依次为 143.198.171.155、64.225.113.131、198.211.104.54 和 168.144.137.247。 〔1 · Summary〕&lt;br/&gt;- 在正式利用前，2026-12-11 21:37:16 UTC 来自 141.98.11.215 的请求触发了 Event ID 3007 的 HttpCompileException；2026-12-14 10:25:22 UTC 来自 199.247.21.239 的请求也记录了编译错误，显示攻击者持续探测同一端点。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 受害主机为 178.63.190.165 上运行 Microsoft IIS 的 Windows Server，攻击者从低权限的 IIS APPPOOL\DefaultAppPool 工作进程起步，最终提升至 NT AUTHORITY\SYSTEM 并在内存中执行勒索载荷。 〔1 · Summary〕&lt;br/&gt;- 沙箱原生引爆中，MSBuild.exe 在 SYSTEM 权限下投放了 1,769 个 388 字节 README.md，将 2,932 个 .tmpab 重命名为 .sorry，并擦除了 2,928 个 .tmpac 原始文件，同时实际加密了 $Recycle.Bin 下的文件。 〔1〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- 两份解密后的载荷均为未混淆的 .NET Framework 2.0 程序集 FileEncryptor20.dll，且共享同一 Master RSA 公钥和 Tox ID，表明两个变体来自同一构建谱系。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- 清理后仍会残留空的注册表键 HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\Microsoft\Windows\DeviceHealth 和空的 Tasks 目录，可作为高置信度狩猎线索。 〔1〕&lt;br/&gt;- 高保真检测需关联多指标行为簇，例如 svchost.exe（Schedule）以 SYSTEM 启动带 /nr:false 和 /v:q 的 MSBuild.exe 并指向 C:\ProgramData 下的 XML，随后数秒内出现 schtasks.exe /Delete 和暂存目录清除。 〔1〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 载荷在 Start() 中通过隐藏的 net.exe 和 wmic.exe 命令停止 MSSQLSERVER 及所有 mssql%/mysql% 服务，以解除数据库文件占用后再加密。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 取证包中未保留 W3SVC HTTP 日志和 Temporary ASP.NET Files 程序集，因此 NemesIIS 利用的直接 HTTP 证据缺失，关联主要依赖事件日志时间戳和共享的 IP 基础设施。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. Seqrite Labs · Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS&lt;br/&gt;   https://www.seqrite.com/blog/anatomy-of-a-memory-only-sorry-ransomware-deployment-nemesiis&lt;/p&gt;</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">report--505d7d6a-b553-5234-8e11-04b1fe2ff7e2</guid>
+      <title>Nestlé 数据泄露影响超过 100 万个账户</title>
+      <link>https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts</link>
+      <pubDate>Mon, 21 Dec 2026 16:48:04 GMT</pubDate>
+      <category>c:threat-intel</category>
+      <category>source:bleepingcomputer</category>
+      <category>archive-analysis</category>
+      <category>daily-analysis</category>
+      <category>priority-medium</category>
+      <category>ransomware</category>
+      <category>rss-sec-stix</category>
+      <category>t:cloud</category>
+      <category>t:ransomware</category>
+      <description>&lt;p&gt;BleepingComputer 报道，泄露通知服务 Have I Been Pwned 表示，入侵 Nestlé 系统的攻击者窃取了超过 100 万个账户的电子邮件地址及其他个人信息。Nestlé 两周前曾表示正在调查网络安全事件，此前两个黑客组织声称窃取公司数据。名为 Emperador 的犯罪团伙在其勒索网站发布了 218.4 KB 据称被盗数据，声称窃取 51 GB、36 万个文件，包括 Microsoft Entra ID 记录、员工证件照片、支付日志、财务信息、客户个人信息和 SAP 作业数据，并索要 8000 万美元赎金。另一团伙 The Cabal 也声称入侵并发布了据称包含 987,400 条 Nestlé 记录的压缩档案。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;涉及大型企业超过百万账户的个人信息，且存在多个犯罪团伙的勒索声称，需关注后续确认与通知。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 关注 Nestlé 官方确认与受影响账户通知&lt;br/&gt;- 对相关账户开展凭据重置与钓鱼风险提醒&lt;br/&gt;- 监控勒索网站后续数据发布情况&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 雀巢在约两周前首次向 BleepingComputer 表示正在调查一起网络安全事件，此前已有两个黑客组织声称入侵其系统并窃取企业数据。 〔1 · Summary〕&lt;br/&gt;- 数日后，雀巢发表声明确认发生数据泄露，称已发现未经授权的第三方访问部分公司数据，并已通知当局和受影响个人。 〔1 · Summary〕&lt;br/&gt;- HIBP 在周日确认，The Cabal 发布的数据包含超过 100 万个唯一电子邮件地址以及员工和合作伙伴的个人信息。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- HIBP 表示，入侵雀巢系统的攻击者窃取了超过 100 万个账户的电子邮件地址及其他个人信息。 〔1 · Summary〕&lt;br/&gt;- HIBP 分析 The Cabal 发布的数据后指出，泄露内容包含超过 100 万个唯一电子邮件地址，以及姓名、职位、电话号码、雇主和地理位置。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- 另一个名为 The Cabal 的网络犯罪团伙也声称入侵了雀巢网络，并发布了一个 62 MB 的压缩包，据称包含来自雀巢 Microsoft Entra ID 目录的 987,400 条记录。 〔1 · Summary〕&lt;br/&gt;- 两个组织声称窃取的记录数量几乎相同：Emperador 报告 987,909 条，The Cabal 报告 987,400 条。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 雀巢表示正与外部网络安全专家合作调查此次网络攻击的完整范围，并称事件未影响其业务运营。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- Emperador 和 The Cabal 均声称窃取了数据，但报道中仅确认两个组织发布的样本包含匹配的 Entra ID 用户记录，并未确认两个组织是否独立入侵或共享同一数据源。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. BleepingComputer · Nestlé data breach exposed information of 1 million accounts&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts&lt;/p&gt;</description>
+    </item>
+    <item>
       <guid isPermaLink="false">report--d97cb112-1730-5fd2-ae02-935312a13101</guid>
       <title>Konami 数据泄露影响多达 224 万账户，数据可追溯至 2003 年</title>
       <link>https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003</link>
@@ -1747,114 +1892,6 @@
       <category>t:credential-theft</category>
       <category>t:github-actions</category>
       <description>&lt;p&gt;HashiCorp在CI系统中发现潜在恶意活动，两个自动化账号hc-github-team-secure-vault-core和hashibot-web向12个仓库推送了包含GitHub Actions工作流和Go代码的分支，攻击持续约六小时。Aikido Security称攻击者从至少六个仓库窃取了凭据，包括Vault、Packer及Terraform AWS/Google/Azure provider。HashiCorp表示尚未发现已发布的社区或企业版本被入侵的证据，但已限制新软件发布并建议用户暂停Terraform、Vault等产品的自动升级。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;攻击者利用HashiCorp自身自动化账号在多个仓库运行窃取凭据的代码，可能获取用于构建、签名和分发软件的凭据，构成供应链风险。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 暂停Terraform、Vault等HashiCorp产品的自动化升级&lt;br/&gt;- 核查CI/CD发布签名凭据是否泄露并轮换相关密钥&lt;br/&gt;- 审查12个受影响仓库的提交历史与工作流变更&lt;br/&gt;- 验证已部署版本的完整性与签名&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 攻击发生在上周六，持续约六小时；Aikido Security 最先报告此事。另一来源将日期具体记为 2026 年 12 月 5 日。 〔1〕&lt;br/&gt;- HashiCorp 在“昨天”的安全公告中称，于上周晚些时候发现其 CI 系统存在潜在恶意活动，并正在调查构建、签名和分发软件所用凭据是否遭未授权访问。 〔1〕&lt;br/&gt;- StepSecurity 依据公开 GitHub 记录重建时间线，恢复出 29 次提交中的 25 个攻击者文件，并将其关联到 80 多次工作流运行。 〔1〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 两个自动化账号 hc-github-team-secure-vault-core 和 hashibot-web 向公司 12 个 GitHub 仓库推送分支，涉及 Vault、Packer 以及 AWS、Google Cloud、Azure 的 Terraform provider。 〔1〕&lt;br/&gt;- SafeDep 审查 GitHub 运行日志后确认，凭据从 vault、terraform-provider-azurerm、go-discover 和 enos 四个仓库流向攻击者控制的服务器。 〔1〕&lt;br/&gt;- Aikido 统计至少六个仓库的凭据疑似流出 CI，HCP provider 很可能是第七个；其列出的可能泄露材料包括 Artifactory 与 GitHub 令牌以及 Azure、AWS 凭据。 〔1〕&lt;br/&gt;- Google Cloud provider 仓库中的恶意任务将发布与签名凭据写入可下载的工作流产物，包括 Signore 签名服务的客户端凭据、生产与预发布发布密钥，以及用于同步 provider 到 Terraform Registry 的令牌。 〔1〕&lt;br/&gt;- 公开发现中所有凭据均属于 HashiCorp 自身 CI 环境，不涉及客户自建 Vault 服务器中的机密。 〔1〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- 攻击者利用两个合法机器人账号推送分支，分支携带读取仓库机密并外传的工作流与测试代码，但没有任何内容被合并；机器人在数分钟内删除分支，三个拉取请求被关闭且未合并。 〔1〕&lt;br/&gt;- GitHub 拦截了若干次运行并标记出最明显的窃密模式，但攻击者约两分钟内调整，在约 80 分钟内六次更换手法。 〔1〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- HashiCorp 公告列出五个可供日志排查的指标：三个 IP 地址和两个域名。 〔1 · What HashiCorp Users Should Do Now〕&lt;br/&gt;- 攻击者还将公开作业日志作为外传通道，用 Base64 或十六进制编码窃取的机密以绕过 GitHub 的机密掩码机制。 〔2 · Summary〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- HashiCorp 限制新软件发布，并要求用户在调查完成、可能受影响的签名凭据完成轮换前，暂停 Terraform、provider 及其他软件的自动升级。 〔1 · What HashiCorp Users Should Do Now〕&lt;br/&gt;- 公司建议用户用依赖锁文件固定 provider 版本、仅通过 Terraform Registry 等官方渠道获取软件，并审查活动日志。 〔1 · What HashiCorp Users Should Do Now〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 是否有人收集了泄露内容仍是未解问题：产物已过期，GitHub 不显示下载者，因此无法排除滥用。 〔1〕&lt;br/&gt;- 截至研究人员昨日审查，未发现被盗令牌被用于发布任何内容；是否有人使用过这些凭据，SafeDep 称只有公司内部日志能回答。 〔1〕&lt;br/&gt;- 攻击者如何控制这两个账号尚不清楚，基于公开记录的研究无法回答。 〔1 · What HashiCorp Users Should Do Now〕&lt;br/&gt;- HashiCorp 称尚未发现已发布的社区版或企业版产品被入侵的证据；Aikido 也未发现恶意代码通过默认分支、发布分支、已发布版本或生产开发者网站推送给用户。 〔1〕&lt;br/&gt;- 由于发布签名凭据被盗，未来带有有效数字签名的版本不应被自动信任。 〔2 · Safety uncertain〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. The Hacker News · HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack&lt;br/&gt;   https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html&lt;br/&gt;2. BleepingComputer · HashiCorp GitHub breach exposes keys used to publish software&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">report--faebd884-d780-50ef-b062-0894ef06f111</guid>
-      <title>NRG Energy披露数据泄露，客户个人信息被窃</title>
-      <link>https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information</link>
-      <pubDate>Mon, 07 Dec 2026 16:48:14 GMT</pubDate>
-      <category>c:threat-intel</category>
-      <category>source:bleepingcomputer</category>
-      <category>archive-analysis</category>
-      <category>daily-analysis</category>
-      <category>data-breach</category>
-      <category>priority-medium</category>
-      <category>rss-sec-stix</category>
-      <description>&lt;p&gt;财富500强公司NRG Energy披露了一起数据泄露事件，攻击者窃取了数量不详的客户的个人信息。在向美国证券交易委员会（SEC）提交的文件中，公司表示事件未影响其发电厂或客户服务，也没有财务信息被泄露。泄露的信息包括有限数量的当前和潜在客户的姓名、地址和出生日期。公司已启动事件响应协议，并正在与第三方网络安全专家合作调查。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;财富500强能源公司披露数据泄露，涉及客户姓名、地址和出生日期，虽未影响发电厂或客户服务，但可能被用于钓鱼攻击。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 通知受影响的客户并提供身份保护服务&lt;br/&gt;- 审查并加强第三方访问控制&lt;br/&gt;- 监控利用泄露信息的钓鱼攻击&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 报道日期为2026年12月7日，NRG Energy在当周周五向美国证券交易委员会提交文件披露此次数据泄露。 〔1 · Summary〕&lt;br/&gt;- NRG表示近期才察觉未经授权的第三方获取了公司数据，但未说明具体发现时间，也未说明攻击者是否提出赎金要求。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- NRG Energy为美国与加拿大共800万客户供应电力与天然气，此次泄露涉及数量不明的客户。 〔1 · Summary〕&lt;br/&gt;- 泄露信息包括数量有限的现有及潜在客户的姓名、地址和出生日期。 〔1 · Summary〕&lt;br/&gt;- 公司称事件未影响发电厂或客户服务，且没有财务信息被泄露，并认为其他高度敏感的个人或财务信息仍然安全。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- NRG未将此次泄露归因于特定威胁组织，公开前也没有勒索团伙或勒索软件行动宣称对此负责。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- NRG在察觉后启动网络安全事件响应流程，在第三方安全专家协助下展开调查，并采取措施进一步保护公司系统。 〔1 · Summary〕&lt;br/&gt;- NRG已向执法和监管机构报告该事件，并继续借助外部取证调查人员评估泄露的完整范围与影响。 〔1 · Summary〕&lt;br/&gt;- 截至提交文件之日，NRG认为该事件目前不会、也不太可能对其业务运营、财务状况或经营成果产生重大影响。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 报道未提供可核验的日志或主机检测线索，也未说明攻击者身份、入侵手法或受影响系统的具体范围。 〔1 · Summary〕&lt;br/&gt;- BleepingComputer联系NRG发言人时未立即获得置评，因此报道缺少公司对事件细节的进一步说明。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. BleepingComputer · NRG Energy discloses data breach exposing customer information&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">report--db2c6c78-986f-51e1-8bde-957be1745505</guid>
-      <title>Liberty Mutual数据泄露，新勒索组织Redwire声称窃取客户数据</title>
-      <link>https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers</link>
-      <pubDate>Mon, 07 Dec 2026 16:48:14 GMT</pubDate>
-      <category>c:threat-intel</category>
-      <category>source:bleepingcomputer</category>
-      <category>archive-analysis</category>
-      <category>daily-analysis</category>
-      <category>priority-medium</category>
-      <category>rss-sec-stix</category>
-      <category>vulnerability</category>
-      <category>t:ransomware</category>
-      <category>t:vulnerability</category>
-      <description>&lt;p&gt;Liberty Mutual正在调查一起涉及第三方供应商的数据泄露事件，此前新数据勒索组织Redwire开始向客户发送电子邮件，声称已窃取并泄露其个人信息。攻击者声称窃取了包含客户姓名、家庭地址、财产详情、状况和索赔信息的保险记录，以及家庭扫描过程中拍摄的房屋照片（包括内部、外部和屋顶）。邮件称这些记录和照片已在暗网发布，涉及165,000条客户记录和257,000张房屋照片。邮件未要求付款。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;涉及美国大型保险公司，第三方供应商泄露导致客户敏感信息（包括家庭照片）被公开，新勒索组织采用直接邮件通知客户的方式施压。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 通知受影响的客户并建议他们监控身份盗用&lt;br/&gt;- 审查第三方供应商的安全措施&lt;br/&gt;- 与执法部门合作调查&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 报道日期为2026年12月6日；Redwire在周五向Liberty Mutual客户发送邮件，声称已窃取并泄露其个人信息。 〔1 · Summary〕&lt;br/&gt;- Redwire在发给客户的邮件中称，曾私下联系Liberty Mutual要求处理此事，但对方未支付赎金，随后数据被发布到暗网。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- Redwire声称窃取的保险记录包含客户姓名、家庭住址、房产详情、状况及理赔信息，并包括房屋扫描过程中拍摄的房屋内外及屋顶照片。 〔1 · Summary〕&lt;br/&gt;- Redwire的泄露页面声称数据量为47 GB，包含165,014条保险项目记录和257,063张客户房屋照片；这些数字均为该组织单方面说法。 〔1 · Summary〕&lt;br/&gt;- Liberty Mutual确认事件仅影响通过其移动应用内第三方照片提交服务提交房屋理赔照片的客户，通过短信或邮件等其他渠道分享的照片不受影响。 〔1 · Summary〕&lt;br/&gt;- Liberty Mutual未确认受影响客户数量，也未确认所称被盗数据的实际范围；第三方供应商的身份同样未披露。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- Liberty Mutual将事件描述为涉及其移动应用房屋理赔照片提交所用第三方供应商的安全事件，并称对自身系统没有运营影响。 〔1 · Summary〕&lt;br/&gt;- Redwire被描述为一个新的数据窃取勒索团伙，威胁若不支付赎金就公开泄露被盗数据；其声称付款方将获得含SHA256哈希和时间戳的删除日志、漏洞报告及数据副本。 〔1 · Summary〕&lt;br/&gt;- Redwire还在其勒索网站列出多家医疗机构，并声称窃取数百万条记录；BleepingComputer看到该组织就罗切斯特大学医学中心（URMC）发出类似邮件，声称泄露340万条医学研究与调查记录。 〔1 · Summary〕&lt;br/&gt;- 目前尚不清楚这些所称的医疗泄露事件是否与同一第三方服务提供商被入侵有关，相关医疗机构未回应置评请求。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- Liberty Mutual表示在得知事件后已暂停其移动理赔应用中对该第三方供应商的访问，并正在积极调查。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 关于被盗记录数量、照片数量和数据总量，目前仅有Redwire单方面的说法，Liberty Mutual未予证实，第三方供应商身份也未公开。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. BleepingComputer · Liberty Mutual investigates data breach after hackers email customers&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">report--8de590df-78d9-5e8f-85ab-a1d6c0f833b7</guid>
-      <title>TeamViewer修复最高严重性RCE漏洞链</title>
-      <link>https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain</link>
-      <pubDate>Mon, 07 Dec 2026 16:48:14 GMT</pubDate>
-      <category>c:threat-intel</category>
-      <category>source:bleepingcomputer</category>
-      <category>archive-analysis</category>
-      <category>daily-analysis</category>
-      <category>priority-high</category>
-      <category>rss-sec-stix</category>
-      <category>vulnerability</category>
-      <category>t:vulnerability</category>
-      <description>&lt;p&gt;TeamViewer警告客户立即修补一个最高严重性的漏洞链（CVE-2026-125690），影响TeamViewer Remote、TeamViewer Tensor和TeamViewer ONE。未经认证的攻击者可在低复杂度攻击中利用该漏洞远程执行代码，无需用户交互。TeamViewer表示目前没有概念验证利用，也没有证据表明该漏洞在发布补丁前被野外利用。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;该漏洞链允许未经认证的攻击者远程执行代码，无需用户交互，影响TeamViewer Remote、Tensor和ONE，虽暂无野外利用证据，但风险极高。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 立即将TeamViewer客户端更新到最新版本&lt;br/&gt;- 监控网络流量中针对TeamViewer端口的异常连接&lt;br/&gt;- 限制对TeamViewer服务的访问&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- TeamViewer 于周一警告客户立即修补一组可导致远程代码执行的漏洞链，报道日期为 2026 年 12 月 7 日。 〔1 · Summary〕&lt;br/&gt;- 报道提到约三个月前的 9 月下旬，TeamViewer 也曾警告修补影响 Windows、Linux 和 macOS 客户端及主机软件的高危漏洞，但与本漏洞链无直接关联。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 该漏洞编号为 CVE-2026-125690，属最高严重性，影响 TeamViewer Remote、TeamViewer Tensor 和 TeamViewer ONE 三款产品。 〔1 · Summary〕&lt;br/&gt;- 未认证攻击者可在低复杂度、无需用户交互的条件下利用该漏洞，意味着受影响设备暴露面较大。 〔1 · Summary〕&lt;br/&gt;- TeamViewer 明确表示 TeamViewer DEX、TeamViewer Frontline 和 TeamViewer Engage 不受该漏洞影响。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- 该漏洞链由 TeamViewer 漏洞赏金计划报告，公司称成功利用可在受影响设备上通过网络执行代码。 〔1 · Summary〕&lt;br/&gt;- TeamViewer 表示发布公告时没有迹象表明该漏洞链已被利用，且据其所知在公告前未被公开或披露。 〔1 · Summary〕&lt;br/&gt;- 公司称没有针对该漏洞的概念验证利用代码，也没有证据表明补丁发布前存在在野利用。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- TeamViewer 未公布更多技术细节，以便客户有时间更新，因此公开材料中缺乏可用于日志或主机验证的具体检测特征。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- TeamViewer 已修复该漏洞链，并建议所有用户立即更新到最新版本。 〔1 · Summary〕&lt;br/&gt;- 作为额外防护，TeamViewer 部署了服务器端措施：运行受影响版本的设备只接受此前成功连接过的伙伴发起连接，新连接须待设备更新后才可建立，但该措施不能替代安全更新。 〔1 · Summary〕&lt;br/&gt;- 对于无法立即部署补丁的客户，TeamViewer 建议停止所有 TeamViewer 应用和服务，直至能够应用更新，并建议所有用户启用自动更新。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 公开材料未给出受影响的具体版本号、漏洞技术成因或修复版本号，也未提供在野利用的遥测证据，相关判断仅基于厂商声明。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. BleepingComputer · TeamViewer urges customers to patch max severity RCE chain&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">report--59c80557-1749-5409-b910-26c4911d114a</guid>
-      <title>FBI警告AI驱动的自动化网络攻击，敦促自动化防御</title>
-      <link>https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks</link>
-      <pubDate>Mon, 07 Dec 2026 16:48:14 GMT</pubDate>
-      <category>c:threat-intel</category>
-      <category>source:bleepingcomputer</category>
-      <category>archive-analysis</category>
-      <category>daily-analysis</category>
-      <category>priority-high</category>
-      <category>rss-sec-stix</category>
-      <category>vulnerability</category>
-      <category>t:cloud</category>
-      <category>t:vulnerability</category>
-      <description>&lt;p&gt;FBI警告称，黑客正在利用人工智能自动化对全球政府机构和私营部门的网络攻击，并敦促防御者自动化事件响应以匹配攻击速度。FBI发布了涉及ARTEX和其他AI驱动黑客框架的更新IOC和防御建议。自2026年10月以来，威胁行为者针对多个关键基础设施领域（包括政府和执法部门）进行了AI驱动的攻击。ARTEX是一个开源渗透测试框架，利用AI代理以最少人工干预自动化网络攻击，并与ConnectWise Cloud Backup供应链攻击和韩国金融机构数据泄露事件有关。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;FBI发布公告，指出黑客利用AI自动化攻击政府机构和关键基础设施，并提供了ARTEX框架的IOC和防御建议，表明攻击速度和规模正在提升。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 部署自动化事件响应工具以加快检测和响应&lt;br/&gt;- 应用FBI提供的IOC进行威胁狩猎&lt;br/&gt;- 审查关键基础设施的防御措施，特别是针对AI驱动的攻击&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- FBI 于 2026 年 12 月 6 日（周六）发布公共服务公告，更新了与 ARTEX 及其他 AI 驱动攻击框架相关的失陷指标和防御建议。 〔1 · Summary〕&lt;br/&gt;- FBI 在 2026 年 11 月已就 ARTEX 发布过一份公告，本次 12 月公告是在其基础上的更新。 〔1 · Summary〕&lt;br/&gt;- 至少自 2026 年 10 月起，威胁行为者已利用 AI 驱动的行动针对全球多个关键基础设施领域的组织，包括政府和执法机构。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 受影响对象为全球范围内的政府和私营部门组织，覆盖多个关键基础设施领域，其中政府与执法部门被明确点名。 〔1 · Summary〕&lt;br/&gt;- ARTEX 被指与多起此前已披露的安全事件相关，包括 ConnectWise Cloud Backup 供应链攻击和韩国金融机构的数据泄露。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- FBI 将 ARTEX 描述为一个开源渗透测试框架，利用 AI 代理以极少人工干预自动化实施网络攻击，并将其视为向高度自主攻击转变的一部分。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- FBI 公布了 102 个与 AI 驱动攻击活动相关的 IP 地址，以及可供防御方排查潜在入侵的网络和行为指标。 〔1 · Summary〕&lt;br/&gt;- ARTEX 专属指标包括 HTTP User-Agent 中出现框架相关字样（如 &amp;quot;artex-auth-pentest&amp;quot;）、可疑文件名，以及数秒内以相似命名规则创建的多组账户。 〔1 · Summary〕&lt;br/&gt;- 其他可疑活动包括网络流量骤增、API 请求激增、认证探测、密码喷洒，以及尝试使用近期发现的凭据。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- FBI 建议自动化撤销失陷凭据并隔离受影响系统，以匹配自动化攻击的速度。 〔1 · Summary〕&lt;br/&gt;- 建议以短期令牌和范围受限的权限替代长期机器凭据，并监控身份日志中的异常凭据、权限变更和特权角色分配。 〔1 · Summary〕&lt;br/&gt;- 建议实施 API 速率限制并监控异常请求量，同时减少暴露在互联网的服务并限制管理接口访问。 〔1 · Summary〕&lt;br/&gt;- FBI 指出攻击者可组合利用看似轻微的配置错误获取管理权限，建议优先修复通往敏感数据和关键系统的弱点；对处理外部内容（邮件、发票、工单）的内部 AI 工具，应要求敏感操作前经人工批准。 〔1 · Summary〕&lt;br/&gt;- FBI 鼓励检测到疑似 AI 驱动攻击的组织保留日志，并向当地 FBI 外勤办公室或 IC3 报告。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- FBI 提醒攻击者可能在完成侦察后更改 User-Agent 字符串，因此该特征不宜作为可靠的阻断或检测依据；AI 代理还可伪装成合法安全扫描器或在 User-Agent 中使用目标组织域名冒充内部工具。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. BleepingComputer · FBI urges automated defenses against AI-powered cyberattacks&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">report--43220905-cc60-5883-8fbf-e8ca8372739f</guid>
-      <title>Monash IVF数据泄露，生育和患者数据暴露</title>
-      <link>https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data</link>
-      <pubDate>Mon, 07 Dec 2026 16:48:14 GMT</pubDate>
-      <category>c:threat-intel</category>
-      <category>source:bleepingcomputer</category>
-      <category>archive-analysis</category>
-      <category>daily-analysis</category>
-      <category>priority-medium</category>
-      <category>rss-sec-stix</category>
-      <category>vulnerability</category>
-      <category>t:vulnerability</category>
-      <description>&lt;p&gt;澳大利亚医疗保健公司Monash IVF Group表示，黑客入侵了其网络，窃取了部分患者的健康和治疗信息。公司在12月1日至2日期间发现事件，发现攻击者利用网站漏洞和社会工程手段访问其系统。攻击者访问并复制了“敏感信息，包括健康和治疗信息”，涉及部分患者。泄露的数据类型包括姓名、联系方式、出生日期、政府ID、Medicare号码、银行账户等。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;涉及澳大利亚大型生育服务提供商，攻击者利用网站漏洞和社会工程手段访问系统，窃取敏感健康和治疗信息，可能对患者隐私造成严重影响。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 通知受影响患者并提供支持&lt;br/&gt;- 修复网站漏洞并加强社会工程防御&lt;br/&gt;- 与澳大利亚网络安全中心合作&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- Monash IVF 表示在 12 月 1 日至 2 日之间发现此次事件，并认定攻击者利用网站漏洞并结合社会工程手段进入其系统。 〔1 · Summary〕&lt;br/&gt;- 报道标注日期为 2026 年 12 月 6 日，此时调查仍处于早期阶段，受影响人数尚未确定。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- Monash IVF 确认攻击者访问并复制了部分患者的敏感信息，包括健康与治疗信息；这是已确认的受害者范围，而非仅疑似目标。 〔1 · Summary〕&lt;br/&gt;- 对部分个人而言，泄露数据涉及联系方式、Medicare 号码以及银行账户和财务信息等类型。 〔1 · Summary〕&lt;br/&gt;- 公司尚未确定受影响个人的具体数量，因此泄露规模仍属未知事项。 〔1 · Summary〕&lt;br/&gt;- 公司称诊所、实验室和医院正常运营，未受干扰，储存的胚胎、卵子或精子未受影响，治疗预约照常进行。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- 公司认定攻击者通过网站漏洞并借助社会工程进入系统，但报道未给出更具体的技术归因或置信度说明。 〔1 · Summary〕&lt;br/&gt;- 截至报道发布时，尚无勒索软件组织宣称对 Monash IVF 的攻击负责，攻击者身份仍不明确。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- Monash IVF 已通知澳大利亚信息专员办公室和澳大利亚网络安全中心，并为客户设立专门支持热线。 〔1 · Summary〕&lt;br/&gt;- 调查在外部网络安全与取证专家协助下进行，公司表示确定每位客户的确切范围和影响需要时间。 〔1 · Summary〕&lt;br/&gt;- 公司承诺在确定影响后直接联系受影响个人，并称客户无需就此事采取进一步行动。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 报道未提供可核验的日志或主机检测线索，也未说明漏洞类型、修复状态或数据是否已被公开，这些仍属未知。 〔1 · Summary〕&lt;br/&gt;- BleepingComputer 已就事件向公司提问，但截至发稿未获得可引用的声明，公开信息主要来自公司自述。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. BleepingComputer · Monash IVF data breach exposes fertility, patient data&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">report--3bcba15b-ab06-5c93-93e2-9fff3a200914</guid>
-      <title>微软Exchange Server零日漏洞CVE-2026-145693遭积极利用</title>
-      <link>https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks</link>
-      <pubDate>Mon, 07 Dec 2026 16:48:14 GMT</pubDate>
-      <category>c:threat-intel</category>
-      <category>source:bleepingcomputer</category>
-      <category>archive-analysis</category>
-      <category>daily-analysis</category>
-      <category>priority-critical</category>
-      <category>rss-sec-stix</category>
-      <category>vulnerability</category>
-      <category>t:vulnerability</category>
-      <description>&lt;p&gt;微软披露了一个影响Exchange Server Subscription Edition（SE）的零日漏洞（CVE-2026-145693），CVSS评分9.3，攻击者通过发送特制电子邮件，在Outlook Web Access中执行任意JavaScript，从而窃取或发送邮件。微软已重新启用临时保护措施，但未提供永久补丁。Exchange Online不受影响。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;该零日漏洞影响Exchange Server SE，可导致远程代码执行，且已被检测到利用，目前无永久补丁，仅提供临时缓解措施。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 立即应用微软提供的临时缓解措施&lt;br/&gt;- 监控OWA日志中的异常JavaScript执行或邮件活动&lt;br/&gt;- 考虑限制OWA访问或升级到受支持版本&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 2026年12月7日（周日），微软公开了针对 Exchange Server 一个严重级别零日漏洞的缓解措施，该漏洞被用于针对 OWA 用户的跨站脚本攻击。 〔1 · Summary〕&lt;br/&gt;- 微软表示该缓解措施与用于阻断 CVE-2026-42897 攻击的措施相同，后者是另一个在零日攻击中被利用、并于6月修补的 XSS 漏洞。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 该漏洞被描述为欺骗漏洞，编号 CVE-2026-145693，影响运行 Exchange Server Subscription Edition（SE）的系统。 〔1 · Summary〕&lt;br/&gt;- Exchange 2016 和 2019 等旧版本同样存在漏洞，但已不再受支持，不会获得安全补丁。 〔1 · Summary〕&lt;br/&gt;- 攻击方式为向用户发送特制邮件，用户在 OWA 中打开邮件并满足特定交互条件后，任意 JavaScript 可在浏览器上下文中执行；微软称已检测到利用行为。 〔1 · Summary〕&lt;br/&gt;- 该缓解措施不保护通过 Internet Explorer 或 Edge 的 IE 模式访问的 OWA 会话，因为这些浏览器不支持缓解措施所用的内容安全策略（CSP）保护。 〔1 · Summary〕&lt;br/&gt;- Shadowserver 正在跟踪近 5,000 个暴露在线的 Exchange Server 实例，这些实例易受 CVE-2026-42897 攻击，其中多数位于欧洲（2,148 个）和北美（1,553 个）。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 微软尚未发布针对 CVE-2026-145693 的安全更新，但表示 Exchange Emergency Mitigation Service（EEMS）会在 Exchange SE 服务器上自动缓解该漏洞。 〔1 · Summary〕&lt;br/&gt;- EEMS 作为 Windows 服务运行在 Exchange Mailbox 服务器上，并在具有 Mailbox 角色的服务器上自动启用，用于为本地 Exchange 服务器自动应用针对高风险漏洞的临时缓解措施。 〔1 · Summary〕&lt;br/&gt;- 无法使用 EEMS 或处于隔离网络环境的管理员，可下载最新版 Exchange on-premises Mitigation Tool（EOMT）并通过提升权限的 Exchange Management Shell 运行脚本应用缓解。 〔1 · Summary〕&lt;br/&gt;- 应用缓解措施会带来副作用，包括 OWA 打印日历功能可能失效、内联图片可能无法在收件人阅读窗格正确显示、OWACalendar.Proxy 健康集可能显示不健康并触发告警、已发布日历可能返回 500 错误。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 原文未说明 CVE-2026-145693 的在野利用规模、具体受害组织或攻击者归属，仅称已检测到利用行为。 〔1 · Summary〕&lt;br/&gt;- 原文中给出的 EOMT 命令示例引用的是 CVE-2026-42897 而非 CVE-2026-145693，两者关系及命令是否同样适用于新漏洞原文未作进一步说明。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. BleepingComputer · Microsoft warns of Exchange Server zero-day exploited in attacks&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">report--34624298-78b3-59fe-ac0b-880f2851863b</guid>
-      <title>Pipedream安全事件：开发环境被入侵，API密钥被盗，平台全面关闭</title>
-      <link>https://www.stepsecurity.io/blog/pipedream-security-incident</link>
-      <pubDate>Mon, 07 Dec 2026 16:48:14 GMT</pubDate>
-      <category>c:threat-intel</category>
-      <category>source:stepsecurity</category>
-      <category>archive-analysis</category>
-      <category>daily-analysis</category>
-      <category>priority-medium</category>
-      <category>rss-sec-stix</category>
-      <category>vulnerability</category>
-      <category>t:credential-theft</category>
-      <category>t:supply-chain</category>
-      <category>t:vulnerability</category>
-      <description>&lt;p&gt;2026年12月2日，攻击者利用漏洞进入Pipedream的开发环境并复制了部分代码。一天后，攻击者利用第二个漏洞加入客户工作区，窃取静态API密钥，并代表最终用户调用第三方系统。12月4日，Pipedream将整个服务下线，截至发稿时仍处于关闭状态。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;攻击者入侵开发环境并窃取静态API密钥，导致平台关闭，影响数千第三方服务集成，需紧急轮换密钥。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 立即轮换所有在Pipedream中存储的API密钥和凭据&lt;br/&gt;- 监控第三方系统日志中的异常调用&lt;br/&gt;- 审查Pipedream的npm包和CI/CD管道安全性&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 2026年12月2日，攻击者利用一个漏洞进入Pipedream的开发环境，并复制了部分代码。Pipedream表示当天检测到该活动并采取了遏制措施，但未披露漏洞性质或开发环境的具体所指。 〔1〕&lt;br/&gt;- 12月3日，攻击者利用Workspace Invitation系统中的另一个漏洞，加入了有限数量的客户工作区，窃取了静态API密钥，并代表部分最终用户向第三方系统发起调用。Pipedream同日修复了该漏洞、移除了攻击者访问权限并开始凭证轮换。 〔1〕&lt;br/&gt;- 12月3日至4日夜间，Perplexity检测到存储于Pipedream平台的静态API密钥出现恶意活动，并通知了Pipedream。Perplexity公开表示已禁用数百个Computer连接器，并建议轮换通过Pipedream连接的静态API密钥。 〔1 · How it was discovered〕&lt;br/&gt;- 12月4日17:27 UTC，Pipedream在观察到额外的可疑重入尝试后，主动将整个服务下线，状态页显示REST API、Connect API和Web前端等几乎所有组件均出现重大中断。 〔1〕&lt;br/&gt;- 12月6日17:49 UTC，Pipedream将事件状态更新为“已识别”，并首次给出恢复估计：Connect预计于12月8日太平洋时间17:00恢复，Workflows在其后24小时内恢复。同日18:10 UTC恢复OAuth Heartbeat服务，20:42 UTC恢复用量报告和跟踪日志，但面向客户的组件仍处于重大中断状态。 〔1〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- Pipedream确认部分客户的最终用户API密钥遭到泄露，受影响客户已被直接联系。攻击者加入了“有限数量”的工作区，影响了“一部分”客户，但未公布具体数字。 〔1 · Timeline〕&lt;br/&gt;- Perplexity表示其自身系统上存储的数据和凭证未受影响，目前没有迹象表明用户OAuth令牌受到影响，并已联系所有凭证受影响的客户。Pipedream的声明仅提及静态API密钥。 〔1 · How it was discovered〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- Pipedream将事件描述为连续两天利用两个独立漏洞的两阶段入侵，但未将12月2日窃取的代码与12月3日的邀请漏洞利用建立因果联系。文章指出时间间隔使这种关联具有合理性，但公司并未如此陈述。 〔1〕&lt;br/&gt;- Pipedream在12月6日更新中称“有信心攻击者利用的边界安全问题已被修补”，这是其对入侵途径最接近的描述，暗示互联网暴露系统，但公司未直接说明，文章明确将此视为对单一措辞的解读。 〔1〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- Perplexity是在下游服务端发现被盗静态API密钥被使用后通知Pipedream的，而非由Pipedream自身检测发现。文章认为监控凭证在目标服务处的使用是客户可自行掌控的控制措施，且在此次事件中比供应商检测更快。 〔1 · Detection came from downstream〕&lt;br/&gt;- Pipedream表示其日志识别了具体受影响客户，并据此移除了已知攻击者访问、停止了可疑请求。这表明工作区日志可用于定位受影响范围，但公司未公布具体日志字段或检测规则。 〔1〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- Pipedream已修复Workspace Invitation漏洞、移除攻击者访问、停止可疑请求、启动广泛凭证轮换，并聘请外部取证专家（未具名）。12月6日又表示正在重构系统架构以防御新的代理型威胁。 〔1〕&lt;br/&gt;- 公开仓库PipedreamHQ/pipedream的CI/CD工作流文件自9月下旬以来未变更，也未发布安全公告。文章认为这弱指向公开仓库的CI不是入口，但承认平台代码和流水线是私有的，证据力有限。 〔1 · What the Public Repository Shows〕&lt;br/&gt;- 事件窗口内合并的PR #22753修复了Slack v2“Download File”动作的令牌处理问题：此前该动作会将用户Slack令牌附加到外部URL请求上，修复后增加HTTPS及slack.com/slack-gov.com主机检查并拒绝外部文件。文章明确该缺陷与Pipedream描述的入侵机制不匹配，公司也未将其与事件关联。 〔1 · What the Public Repository Shows〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 开发环境的具体性质、第一个漏洞的细节（无CVE或公告）、被复制代码的内容及是否含机密、被盗代码是否导致邀请漏洞、受影响工作区/客户/密钥的具体数量、被调用的第三方系统均未披露。 〔1 · What We Still Do Not Know〕&lt;br/&gt;- Pipedream未解释为何12月2日检测到第一阶段入侵仍未阻止12月3日的第二阶段。公司分别表示12月2日检测到首次入侵、12月3日才知悉工作区事件，但未说明两者之间的检测与响应缺口。 〔1 · What We Still Do Not Know〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. Step Security Blog · Pipedream Security Incident: Development Environment Breach, Stolen API Keys, and a Full Platform Shutdown&lt;br/&gt;   https://www.stepsecurity.io/blog/pipedream-security-incident&lt;/p&gt;</description>
     </item>
     <item>
       <guid isPermaLink="false">report--422547b4-a4cd-596f-9701-2e271a3b0c60</guid>
