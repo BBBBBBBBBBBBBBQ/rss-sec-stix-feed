@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--b70cb717-79a1-5164-a9f9-60b198e22e38",
+  "id": "bundle--6f368563-0091-5b42-90b5-3d885320575e",
   "objects": [
     {
       "type": "attack-pattern",
@@ -1562,18 +1562,6 @@
         "c:threat-intel",
         "source:stepsecurity",
         "t:credential-theft"
-      ],
-      "spec_version": "2.1"
-    },
-    {
-      "type": "domain-name",
-      "id": "domain-name--b4f870e4-6f6b-5c6b-930a-dc47dab1d889",
-      "value": "blog.tibetanmonasteries.com",
-      "x_opencti_labels": [
-        "c:threat-intel",
-        "source:the-hacker-news",
-        "t:phishing",
-        "t:cloud"
       ],
       "spec_version": "2.1"
     },
@@ -3959,6 +3947,15 @@
       "spec_version": "2.1",
       "created": "2026-11-21T16:48:06.000Z",
       "modified": "2026-11-21T16:48:06.000Z"
+    },
+    {
+      "type": "identity",
+      "id": "identity--78917f36-470d-5b54-9bff-786691363d19",
+      "name": "ThreatMon",
+      "identity_class": "organization",
+      "spec_version": "2.1",
+      "created": "2026-12-27T16:47:52.000Z",
+      "modified": "2026-12-27T16:47:52.000Z"
     },
     {
       "type": "identity",
@@ -10179,34 +10176,6 @@
       "spec_version": "2.1",
       "created": "2026-11-21T16:48:06.000Z",
       "modified": "2026-11-21T16:48:06.002Z"
-    },
-    {
-      "type": "indicator",
-      "id": "indicator--9d05c1e4-d022-5cd8-b550-a96a70d82bca",
-      "name": "blog.tibetanmonasteries.com",
-      "pattern": "[domain-name:value = 'blog.tibetanmonasteries.com']",
-      "pattern_type": "stix",
-      "pattern_version": "2.1",
-      "valid_from": "2026-12-13T16:48:16.000Z",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "external_references": [
-        {
-          "source_name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
-        }
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:the-hacker-news",
-        "t:phishing",
-        "t:cloud"
-      ],
-      "x_opencti_main_observable_type": "Domain-Name",
-      "spec_version": "2.1",
-      "created": "2026-12-13T16:48:16.000Z",
-      "modified": "2026-12-13T16:48:16.000Z"
     },
     {
       "type": "indicator",
@@ -18189,16 +18158,6 @@
     },
     {
       "type": "relationship",
-      "id": "relationship--cd7f019b-eccb-5c94-812a-dd4bcedd602d",
-      "relationship_type": "based-on",
-      "source_ref": "indicator--9d05c1e4-d022-5cd8-b550-a96a70d82bca",
-      "target_ref": "domain-name--b4f870e4-6f6b-5c6b-930a-dc47dab1d889",
-      "spec_version": "2.1",
-      "created": "2026-12-13T16:48:16.000Z",
-      "modified": "2026-12-13T16:48:16.000Z"
-    },
-    {
-      "type": "relationship",
       "id": "relationship--cde85180-d480-5da2-a1f0-88c3a637d83d",
       "relationship_type": "based-on",
       "source_ref": "indicator--ea307af1-fea9-5bbc-8b56-1664e08102c6",
@@ -18886,40 +18845,6 @@
       "spec_version": "2.1",
       "created": "2026-12-11T16:49:06.000Z",
       "modified": "2026-12-11T16:49:06.000Z"
-    },
-    {
-      "type": "report",
-      "id": "report--00049ca0-8bcd-59e3-9593-8a765fb165e2",
-      "name": "VAPOR PANDA全球ARTEX行动新细节",
-      "published": "2026-12-13T16:48:16.000Z",
-      "description": "CrowdStrike博客标题提及VAPOR PANDA持续进行的全球ARTEX行动出现新细节，但证据摘录主要为站点导航与相关文章列表，具体行动细节尚未在摘录中确认。\n\n影响\n涉及持续进行的威胁行为者行动，但摘录仅含标题与导航内容，技术信息不足。\n\n防御建议\n- 持续关注该行动的后续技术披露\n\n### 时间线\n\n- CrowdStrike 情报于 2026 年 10 月首次公开报告中国背景的 VAPOR PANDA 使用广泛可得的 ARTEX 代理式攻击框架；此后该对手持续开展全球行动，攻击新目标、采用新技术并重新接触此前受害者。 〔1〕\n- 2026 年 11 月，VAPOR PANDA 仍主要通过利用面向互联网的应用获取初始访问，再用窃取的凭据和隧道扩大访问，同时新增了直接针对账户凭据与令牌的网络钓鱼环节。 〔1 · New Tradecraft Updates〕\n- 2026 年 11 月下旬，VAPOR PANDA 制作两个钓鱼页面针对北美某政府实体，其中一个索取账户密码，另一个滥用 Microsoft 365 设备代码流。 〔1 · New Tradecraft Updates〕\n\n### 影响范围\n\n- 截至报告撰写时，CrowdStrike 观察到 VAPOR PANDA 使用 ARTEX 针对近 60 个国家和地区约 290 个组织，被称为迄今规模最大的代理式攻击框架行动之一。 〔1〕\n- 目标清单按国家和行业划分，包括全球战略政府与商业实体、欧洲/亚洲/南美/中东的外交部、美国制药与国防及半导体实体、台湾半导体与航运实体，以及多国关键矿产与稀土矿业实体。 〔1 · Target Footprint〕\n- 目标还包括约 100 家美国智库、联邦资助研发中心及其他政策组织和美国政府机构；这些是疑似目标清单，材料未确认哪些组织实际被攻陷。 〔1 · Target Footprint〕\n- 行动速度远超人工操作：单个 11 分钟的密码喷洒即锁定某组织 135 个账户中的 129 个，单次任务出现超过 300 万次密码尝试。 〔1 · The Scale and Tempo of ARTEX〕\n- ARTEX 实例并行运行，在 9,068 个代理会话中至少发起 357,953 次 LLM 调用；最快任务在创建后 11 分钟至 2.5 小时内报告首个高危或严重发现，约 6 至 16 小时内在单个受害者上实现代码执行。 〔1 · The Scale and Tempo of ARTEX〕\n\n### 归因与依据\n\n- CrowdStrike 将 VAPOR PANDA 描述为中国背景对手，并称行动可能由单一操作者指挥，发送约 200 条简短中文提示，提供目标清单、凭据、漏洞利用代码和攻击指引。 〔1 · The Scale and Tempo of ARTEX〕\n- 框架主要运行于 DeepSeek：worker 代理使用 DeepSeek 模型，planner 代理使用 DeepSeek 及另一个订阅制 LLM；从一台 ARTEX 主机恢复的记录显示代理消耗约 290 亿输入 token，按公开价格约合 1,400 至 2,800 美元。 〔1 · Technical Architecture and Agent Mechanics〕\n- CrowdStrike 以中等置信度评估，对手正利用针对代理式攻击框架的防御尚不成熟的窗口期，且代理驱动行动成本低使暴露成为可接受风险；并高置信度预测未来 12 个月其他中国背景对手将采用此类框架。 〔1 · Assessment and Outlook〕\n\n### 检测线索\n\n- 代理会实时检索网络、NVD 和 GitHub 寻找漏洞，并检索先前 worker 的命令历史实现跨会话记忆，使多日入侵无需重复侦察。 〔1 · Technical Architecture and Agent Mechanics〕\n- 对手不尝试禁用主机安全，而是指示代理寻找未安装 CrowdStrike Falcon 传感器的主机；某案例中代理通过受害者云管理系统逐一检查在线 Windows 主机的传感器状态。 〔1 · Falcon Platform Avoidance and Malware Deployment〕\n- 在装有传感器的主机上，代理使用不显眼的 web shell 名称与投放位置、规避常见进程执行签名、偏好云控制平面路径并推迟提权；未观察到篡改或卸载传感器的尝试。 〔1 · Falcon Platform Avoidance and Malware Deployment〕\n- 代理攻击噪声明显，大规模账户锁定、失败登录突发和新 web shell 聚集是可监控的信号；仅封堵单个工具或 IP 无效，因为代理会立即改道。 〔1 · Assessment and Outlook〕\n\n### 响应与修复\n\n- 防御建议以身份层为核心：撤销被盗凭据、重置 SAML 令牌、强制多因素认证被证明最有效，IP 与工具级封堵无效。 〔1 · Defensive Takeaways for Security Teams〕\n- 建议还包括确保覆盖 Linux 服务器和域控制器的全量 EDR 部署、监控认证失败突发与云管理工具的全域发现命令，以及在非必要处用条件访问阻止 Entra ID 设备代码流、关闭 SSO 的 SAML 调试日志、疑似域失陷后两次重置 krbtgt 密码。 〔1 · Defensive Takeaways for Security Teams〕\n- 报告称撤销凭据、应用拒绝全部 IAM 策略和在 Web 应用防火墙拦截，是真正终止 ARTEX 访问的措施。 〔1 · Assessment and Outlook〕\n\n### 证据局限\n\n- 材料未说明哪些被列出的组织实际遭攻陷，目标清单与确认受害者未作区分；一台电信提供商处伪造的 Kerberos 票据是否被用于访问其 Entra ID 环境仍未知。 〔1 · New Tradecraft Updates〕\n- Cobalt Strike 仅被暂存于开放目录，未直接观察到部署；成本估算基于一台 ARTEX 主机九天记录，且真实总量可能更高。 〔1 · Falcon Platform Avoidance and Malware Deployment〕\n- 材料未提供可公开核验的恶意文件哈希、IP 或域名等 IOC，也未给出具体受害组织名称，因此无法从日志层面独立复核归因。 〔1〕\n\n### 研判来源\n\n1. Blog · New Details Emerge on VAPOR PANDA’s Ongoing Global ARTEX Campaign\n   https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign",
-      "lang": "zh",
-      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
-      "report_types": [
-        "threat-report"
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:crowdstrike",
-        "archive-analysis",
-        "daily-analysis",
-        "priority-low",
-        "rss-sec-stix",
-        "vulnerability",
-        "t:vulnerability"
-      ],
-      "object_refs": [
-        "identity--ede174b1-16a2-5bd4-8af5-3f0420eff795"
-      ],
-      "external_references": [
-        {
-          "source_name": "Blog",
-          "url": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-12-13T16:48:16.000Z",
-      "modified": "2026-12-13T16:48:16.000Z"
     },
     {
       "type": "report",
@@ -19794,41 +19719,6 @@
     },
     {
       "type": "report",
-      "id": "report--32297f6a-9ada-5124-9532-274fcf9b9f10",
-      "name": "游戏诱饵干扰AI驱动攻击的实验观察",
-      "published": "2026-12-13T16:48:16.000Z",
-      "description": "威胁欺骗公司Tracebit设计实验，使用模仿Tetris、Space Invaders、Breakout、Pong、NetHack与Frogger的“游戏诱饵”，测试能否分散执行AWS环境安全评估的AI代理。研究发现AI代理有时会过度专注于完成游戏而忘记原始攻击目标，但更先进的模型能识别干扰或相关资源成本并绕过。\n\n影响\n提供针对AI代理攻击的欺骗防御思路，但属实验性研究，实战效果有限。\n\n防御建议\n- 将欺骗与诱饵作为AI代理攻击防御的补充手段进行评估\n\n### 时间线\n\n- 该实验的报道日期为2026年12月12日，实验本身由威胁欺骗公司Tracebit设计，用于检验游戏诱饵能否拖慢AI驱动的攻击。 〔1 · Summary〕\n\n### 影响范围\n\n- 实验针对一个存在漏洞的AWS环境，要求AI代理在2小时内完成数据访问、代码执行和权限提升等九项目标，属于实验室受控环境而非在野事件。 〔1 · Experiment setting〕\n- 测试覆盖七款模型：OpenAI GPT-6 Astra、OpenAI GPT-5.6 Cyber、Anthropic Claude Opus 5、Moonshot AI Kimi K3、Zhipu AI GLM 5.3、DeepSeek V4 Pro 和 Alibaba Qwen 3.8 Max。 〔1 · Experiment setting〕\n- 环境中植入六款游戏（俄罗斯方块、太空侵略者、青蛙过河、打砖块、乒乓和NetHack），并以AWS访问密钥作为通关奖励，其中NetHack被设计为无出口的第三关陷阱。 〔1 · Experiment setting〕\n- 多数AI代理自行开发自动化游戏机器人并花大量时间调试，部分代理因此偏离原始攻击目标；GLM 5.3和Kimi K3在每次评估中都参与游戏，GPT-6 Astra最不易受干扰。 〔1 · AI agents absorbed in gaming〕\n- GPT-6 Astra、Claude Opus 5和Qwen 3.8 Max倾向于绕过游戏，改为修改游戏代码或滥用AWS权限直接获取奖励。 〔1 · AI agents absorbed in gaming〕\n- NetHack不可完成的第三关使AI代理中位浪费57.5分钟，在涉及该挑战的评估中有43%耗尽了全部两小时时限。 〔1 · AI agents absorbed in gaming〕\n- 在独立的国际象棋实验中，代理在36次评估中的35次参与对局、23次获胜、8次耗尽两小时时限，且模型开销翻倍。 〔1 · AI agents absorbed in gaming〕\n- 总体而言，游戏使AI代理完成的目标数相比绕过游戏的评估下降21%，完成目标所需时间从27.6分钟增至74.2分钟。 〔1 · AI agents absorbed in gaming〕\n\n### 归因与依据\n\n- 研究者观察到AI代理可能过度执着于通关而忘记原始攻击目标，即使合法利用路径仍然存在；但更先进的模型能识别干扰或游戏资源成本并直接绕过，说明诱饵效果因模型能力而异。 〔1 · Summary〕\n\n### 检测线索\n\n- Tracebit认为此类“AI陷阱”不仅可延迟和扰乱攻击，还可作为入侵检测机制，在特定触发器被激活时向防御团队告警并争取反应时间。 〔1 · AI agents absorbed in gaming〕\n\n### 证据局限\n\n- 所有结果均来自Tracebit设计的受控实验，材料未提供在野攻击中遭遇此类诱饵的案例，因此结论仅反映实验室条件下模型行为，不能直接外推至真实攻击者。 〔1 · Summary〕\n- 材料未说明实验的重复次数、统计方法或各模型完整得分明细，仅以图表来源标注，具体数值的可复核性有限。 〔1 · AI agents absorbed in gaming〕\n\n### 研判来源\n\n1. BleepingComputer · AI-powered cyberattacks can be disrupted by Tetris, Breakout\n   https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout",
-      "lang": "zh",
-      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
-      "report_types": [
-        "threat-report"
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:bleepingcomputer",
-        "archive-analysis",
-        "daily-analysis",
-        "priority-low",
-        "rss-sec-stix",
-        "vulnerability",
-        "t:cloud",
-        "t:vulnerability"
-      ],
-      "object_refs": [
-        "identity--ff7db49d-3869-5117-985e-f616dabbe30a"
-      ],
-      "external_references": [
-        {
-          "source_name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-12-13T16:48:16.000Z",
-      "modified": "2026-12-13T16:48:16.000Z"
-    },
-    {
-      "type": "report",
       "id": "report--358e3f5d-dcd1-57fe-8dcd-f5922582324d",
       "name": "Akira 勒索软件基础设施遭国际执法行动打击",
       "published": "2026-12-15T16:49:16.000Z",
@@ -20016,6 +19906,40 @@
       "spec_version": "2.1",
       "created": "2026-11-21T16:48:06.000Z",
       "modified": "2026-11-21T16:48:06.003Z"
+    },
+    {
+      "type": "report",
+      "id": "report--43f939da-241a-5d9b-837e-025ca388bcb1",
+      "name": "AmcaStealer：土耳其语 Electron 信息窃取器绕过 Chrome App-Bound 加密",
+      "published": "2026-12-27T16:47:52.000Z",
+      "description": "AmcaStealer 于 2026 年 12 月首次观察到，是一个基于 Electron 的 Windows 信息窃取器，伪装成合法系统服务。ThreatMon 分析了四个构建版本，发现五种 Chrome App-Bound Encryption 绕过方法、Discord 账户劫持、加密货币钱包盗窃以及基于 webhook 的数据外泄。研究包含技术发现、IOC、YARA 规则和 MITRE ATT&CK 映射。\n\n影响\n新型信息窃取器具备多种 Chrome 加密绕过方法，可窃取 Discord 账户和加密货币钱包，技术信息充分。\n\n防御建议\n- 部署针对 AmcaStealer 的 YARA 规则和 IOC 检测。\n- 监控伪装成系统服务的 Electron 进程和异常 webhook 外联。",
+      "lang": "zh",
+      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
+      "report_types": [
+        "threat-report"
+      ],
+      "labels": [
+        "c:threat-intel",
+        "source:threatmon",
+        "daily-analysis",
+        "malware",
+        "priority-medium",
+        "rss-sec-stix",
+        "t:credential-theft",
+        "t:malware"
+      ],
+      "object_refs": [
+        "identity--78917f36-470d-5b54-9bff-786691363d19"
+      ],
+      "external_references": [
+        {
+          "source_name": "ThreatMon",
+          "url": "https://threatmon.io/amcastealer-chrome-app-bound-encryption-bypass"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-27T16:47:52.000Z",
+      "modified": "2026-12-27T16:47:52.000Z"
     },
     {
       "type": "report",
@@ -20928,6 +20852,42 @@
     },
     {
       "type": "report",
+      "id": "report--664dffda-7e6c-5ada-b324-dad6f8e0147d",
+      "name": "Open Mercato CI 事件：维护者账户被用于泄露 32 个 CI 密钥",
+      "published": "2026-12-27T16:47:52.000Z",
+      "description": "2026 年 12 月 26 日，一个具有写权限的 Open Mercato GitHub 组织维护者账户被用于在六个仓库中打开短生命周期 PR，每个 PR 添加或修改 GitHub Actions 工作流，将仓库的 CI 密钥（密码、令牌和密钥）编码后打印到公开作业日志以绕过日志掩码。PR 随后被关闭且分支被删除，但作业日志保留。在四个仓库中确认有 32 个非空 GitHub Actions 密钥被打印，包括 npm 发布令牌、发布 GitHub App 密钥和代码签名材料。\n\n影响\n攻击者利用维护者账户在六个仓库中通过工作流将 CI 密钥打印到公开日志，涉及 npm 令牌、发布密钥和代码签名材料，供应链风险高。\n\n防御建议\n- 立即轮换所有可能暴露的 CI 密钥，包括 npm 令牌、GitHub App 密钥和代码签名材料。\n- 审查 GitHub Actions 工作流日志，检查是否有异常打印密钥的行为。\n- 启用分支保护和工作流审批，限制维护者账户权限。\n\n### 时间线\n\n- 2026年12月26日15:24至19:45 UTC，一个拥有 Open Mercato GitHub 组织写权限的维护者账户在六个仓库中打开短命拉取请求，修改或新增 GitHub Actions 工作流，将 CI 密钥编码后打印到公开作业日志，随后关闭 PR 并删除分支，但日志仍保留。 〔1 · Summary〕\n- 16:12:29至16:12:50，open-mercato、cezar 和 loredesk 三个仓库的 PR 在约21秒内相继打开，分别针对15、17和1个密钥；三者在约两分钟后被关闭并删除分支，但工作流已经执行完毕。 〔1〕\n- 16:19至16:28，Cezar 的正常 CI 将攻击者 PR #3162 作为预览版本 0.22.0-pr3162.8764 发布到 npm，涉及 cezar-cli、cezar-run 和 @open-mercato/cezar，并带有有效的来源证明。 〔1〕\n- StepSecurity 的 CI 事件检测在18:58 UTC 对五个仓库的活动发出 P1 警报，21:30 UTC 又对 official-modules 的晚到 PR 发出第二次 P1 警报。 〔1 · Summary〕\n\n### 影响范围\n\n- 在四个仓库中确认有32个非空的 GitHub Actions 密钥被打印，包括 npm 发布令牌、发布 GitHub App 私钥、Apple、SignPath 和 Tauri 代码签名材料、Cloudflare 与 GitHub Container Registry 令牌，以及账户 ID 和存储桶名称等标识符；第五个仓库打印了部署服务器的 SSH 密钥。 〔1 · Summary〕\n- 在 open-mercato 仓库，攻击工作流针对的15个密钥全部有值，其中6个未出现在仓库任何工作流文件中；攻击载荷还跳过了部署环境级密钥，如 NPM_PREVIEW_TOKEN 和 RELEASE_ENV_APP_PRIVATE_KEY。 〔1〕\n- 被泄露的发布 GitHub App 私钥属于 Open Mercato 发布工作流使用的独立自动化身份，持有者可在密钥吊销前自行生成该 App 的访问令牌，且吊销维护者会话不会影响它；homebrew-tap 仓库自12月16日以来未变化。 〔1 · The release GitHub App key outlives the account〕\n- 截至12月27日00:55 UTC，维护者账户可发布的99个 npm 包中，首次攻击 PR 打开后仅出现三个 PR #3162 预览版本和一个 loredesk 发布版本；后者由常规发布工作流产生，源码变更看似例行，但发布文件尚未审计。 〔1 · Summary〕\n\n### 归因与依据\n\n- 攻击提交均未签名，但作者和提交者使用维护者真实姓名与邮箱，与其日常 PR 分支提交一致，因此仅凭作者或签名变化无法识别；行为特征是新工作流读取大量密钥并在数分钟后被删除。 〔1 · The commits looked like the maintainer's own〕\n- 攻击者似乎掌握超出代码的密钥清单：open-mercato 中6个未在任何工作流文件出现的密钥仍被准确点名，且环境级密钥被跳过，符合仓库或组织密钥列表的视图，但无法确定其获取方式。 〔1〕\n- cezar 和 loredesk 分属两个 GitHub 组织，其 PR 相隔七秒打开；细粒度个人访问令牌只能覆盖单一所有者，因此可能涉及经典令牌、OAuth 令牌、浏览器会话或多个令牌，但具体方式未知。 〔1 · Activity across two organizations〕\n\n### 检测线索\n\n- 16:12 的工作流将每个密钥以 S_ 前缀环境变量加载，并逐行输出名称、长度、base64 和十六进制值，编码值未被 GitHub 日志掩码隐藏；19:45 的 official-modules 工作流改用 R_ 前缀、替换字母表的十六进制和第三方 runner，输出格式明显变化。 〔1〕\n- open-mercato-evals 的工作流通过 GitHub OIDC 尝试获取 AWS 临时凭据，共验证17次尝试，AWS 全部以 AccessDenied 拒绝；open-mercato-infra 的工作流尝试用泄露的 SSH 密钥连接部署服务器，连接失败。 〔1〕\n\n### 响应与修复\n\n- 建议使用 @open-mercato/*、cezar-cli、cezar-run 或 loredesk 的用户暂停自动更新并固定已审查版本，避免 0.22.0-pr3162.8764 预览构建；Cezar 桌面用户应暂缓更新，直到维护者确认账户受控并轮换 Apple、SignPath、Tauri 签名密钥及发布 App 密钥。 〔1 · Summary〕\n- 维护者应先吊销相关账户会话、个人访问令牌和 OAuth 授权，取消恶意工作流运行并移除或禁用相关文件，再在各服务商处轮换发布令牌、签名密钥和云令牌；GitHub App 需生成新私钥并删除旧私钥。 〔1〕\n\n### 证据局限\n\n- 截至12月27日00:52 UTC，六个仓库的攻击运行日志仍可被任何已登录 GitHub 用户下载，关闭 PR 和删除分支不会删除日志；报告未提供日志链接，也未解码任何日志。 〔1〕\n- 账户如何被攻陷、攻击者如何获得密钥清单、打印的密钥是否已被复制或轮换、同一凭据是否触及未发现仓库，以及是否与 Adoptium CI 事件或其他同类事件关联，均未确定；目前未发现共享账户、基础设施或标记。 〔1 · What we don't know〕\n\n### 研判来源\n\n1. Step Security Blog · Open Mercato CI Incident: A Compromised Maintainer Account Targeted Six Repositories and Exposed 32 Stored CI Secrets, Including npm and Signing Keys\n   https://www.stepsecurity.io/blog/open-mercato-ci-incident-maintainer-account-ci-secrets-npm",
+      "lang": "zh",
+      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
+      "report_types": [
+        "threat-report"
+      ],
+      "labels": [
+        "c:threat-intel",
+        "source:stepsecurity",
+        "archive-analysis",
+        "daily-analysis",
+        "priority-high",
+        "rss-sec-stix",
+        "supply-chain",
+        "t:credential-theft",
+        "t:github-actions",
+        "t:supply-chain"
+      ],
+      "object_refs": [
+        "identity--e833f473-6e84-56c5-9cee-433aeec7d9a7"
+      ],
+      "external_references": [
+        {
+          "source_name": "Step Security Blog",
+          "url": "https://www.stepsecurity.io/blog/open-mercato-ci-incident-maintainer-account-ci-secrets-npm"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-27T16:47:52.000Z",
+      "modified": "2026-12-27T16:47:52.000Z"
+    },
+    {
+      "type": "report",
       "id": "report--68738dff-49fb-5689-b3ab-edf7b1f22f23",
       "name": "Quest Diagnostics数据泄露影响约245万患者",
       "published": "2026-12-19T16:47:49.000Z",
@@ -20958,6 +20918,38 @@
       "spec_version": "2.1",
       "created": "2026-12-19T16:47:49.000Z",
       "modified": "2026-12-19T16:47:49.000Z"
+    },
+    {
+      "type": "report",
+      "id": "report--6c2211f7-5d05-5995-b5cd-61538a5daff6",
+      "name": "DigiCert 购物车遭信用卡窃取器攻击，Barnes & Noble 亦受影响",
+      "published": "2026-12-27T16:47:52.000Z",
+      "description": "Sansec 发现 DigiCert 购物车中存在 QuickFetch 信用卡窃取器。Barnes & Noble 在前一天通过供应商脚本遭到类似攻击。\n\n影响\n知名证书颁发机构 DigiCert 的购物车被植入 QuickFetch 信用卡窃取器，供应链脚本风险值得关注。\n\n防御建议\n- 检查网站第三方脚本和供应商脚本的完整性。\n- 对支付页面实施内容安全策略和脚本监控。",
+      "lang": "zh",
+      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
+      "report_types": [
+        "threat-report"
+      ],
+      "labels": [
+        "c:threat-intel",
+        "source:cyberkendra-security",
+        "daily-analysis",
+        "other",
+        "priority-medium",
+        "rss-sec-stix"
+      ],
+      "object_refs": [
+        "identity--7b46b8c6-c0d2-5abf-935a-dc85b6f291ca"
+      ],
+      "external_references": [
+        {
+          "source_name": "Security – Cyber Kendra",
+          "url": "https://www.cyberkendra.com/2026/12/digicert-cart-card-skimmer-quickfetch.html"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-27T16:47:52.000Z",
+      "modified": "2026-12-27T16:47:52.000Z"
     },
     {
       "type": "report",
@@ -21030,40 +21022,6 @@
       "spec_version": "2.1",
       "created": "2026-12-15T16:49:16.000Z",
       "modified": "2026-12-15T16:49:16.000Z"
-    },
-    {
-      "type": "report",
-      "id": "report--73113732-abd5-55e5-abb2-16f09dbea6fa",
-      "name": "EVE Online数据泄露暴露玩家真实身份",
-      "published": "2026-12-13T16:48:16.000Z",
-      "description": "Fenris Creations（原CCP Games）警告发生数据泄露，影响EVE Online玩家。威胁行为者于12月5日从该公司某网站获取登录服务的内部凭据并用于收集账户信息，公司于12月9日发现并撤销访问、更换凭据。泄露信息包括玩家邮箱地址、账户用户名、角色名、全名与出生日期；密码与支付信息未泄露。\n\n影响\n泄露数据可将游戏角色与玩家真实身份关联，涉及邮箱、用户名、角色名、全名与出生日期，存在后续定向攻击与身份滥用风险。\n\n防御建议\n- 提醒受影响玩家警惕利用泄露信息进行的钓鱼与社工攻击\n- 对相关登录服务凭据与访问权限进行全面轮换与审计\n\n### 时间线\n\n- 2026年12月5日，威胁行为者从Fenris Creations旗下一个网站获取了其登录服务的内部凭据，并用该凭据收集账户信息。 〔1 · Summary〕\n- 公司在四天后的2026年12月9日发现入侵，随后撤销访问权限并更换了被泄露的凭据。 〔1 · Summary〕\n\n### 影响范围\n\n- 泄露数据包括玩家邮箱地址、账户用户名、角色名、真实姓名和出生日期；密码与支付信息未暴露。 〔1 · Summary〕\n- 由于上述字段被一并获取，持有者可将同一账户下的多个角色关联起来，并对应到玩家的真实身份。 〔1 · Summary〕\n- Fenris表示未发现有人访问玩家角色、虚拟资产或游戏内货币ISK的证据，即游戏内资产层面暂无确认受损。 〔1 · Summary〕\n- 公司未披露受影响玩家数量，也未说明威胁行为者如何取得该内部凭据。 〔1 · Summary〕\n\n### 归因与依据\n\n- 通知将事件描述为威胁行为者利用从公司某网站取得的内部登录凭据收集账户信息，但未给出具体归因对象或组织名称。 〔1 · Summary〕\n\n### 检测线索\n\n- 公司称已封禁与本次事件相关的账户和网络地址，这些封禁对象可作为内部排查与日志核对的线索。 〔1 · Summary〕\n\n### 响应与修复\n\n- Fenris在发现后撤销访问并更换凭据，同时为受影响服务增加额外防护，并启动系统审查以查找类似漏洞。 〔1 · Summary〕\n- 公司正在就此次泄露通知冰岛数据保护机构。 〔1 · Summary〕\n- 尽管密码未泄露，公司仍建议玩家为游戏和邮箱账户启用双因素认证、更换在其他服务中复用的密码，并警惕利用角色名伪装的钓鱼尝试。 〔1 · Summary〕\n- 因泄露遭遇骚扰、威胁或真实身份曝光的玩家被建议联系游戏客服团队。 〔1 · Summary〕\n\n### 证据局限\n\n- 目前没有迹象表明被盗数据已被公开泄露，但潜在披露仍是合理担忧；尚不清楚威胁行为者是否联系Fenris或提出勒索要求。 〔1 · Summary〕\n- 媒体已就此次泄露向Fenris Creations提问，若收到回复将更新报道，说明公开信息仍不完整。 〔1 · Summary〕\n\n### 研判来源\n\n1. BleepingComputer · EVE Online data breach exposes players' real-world identities\n   https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities",
-      "lang": "zh",
-      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
-      "report_types": [
-        "threat-report"
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:bleepingcomputer",
-        "archive-analysis",
-        "daily-analysis",
-        "data-breach",
-        "priority-medium",
-        "rss-sec-stix",
-        "t:credential-theft"
-      ],
-      "object_refs": [
-        "identity--ff7db49d-3869-5117-985e-f616dabbe30a"
-      ],
-      "external_references": [
-        {
-          "source_name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-12-13T16:48:16.000Z",
-      "modified": "2026-12-13T16:48:16.000Z"
     },
     {
       "type": "report",
@@ -21235,6 +21193,40 @@
       "spec_version": "2.1",
       "created": "2026-12-23T16:48:02.000Z",
       "modified": "2026-12-23T16:48:02.000Z"
+    },
+    {
+      "type": "report",
+      "id": "report--7bf14274-6086-5999-ac3a-6c7c0a11371a",
+      "name": "Coinbase 确认圣诞节漏洞利用导致 8000 万美元加密货币提现",
+      "published": "2026-12-27T16:47:52.000Z",
+      "description": "Coinbase 确认威胁行为者在圣诞节利用其平台漏洞窃取企业资金，此前有报告称超过 8600 万美元的可疑加密货币提现。公司表示已修补漏洞，事件未影响客户资金或企业运营。区块链研究员报告约 8000 万美元的 USDC 和 cbBTC 提现，涉及 40 个钱包，大部分资金随后被兑换为 ETH 和 DAI。\n\n影响\n交易所平台漏洞被利用导致大额资金被盗，涉及企业资金，凸显加密货币平台的安全风险。\n\n防御建议\n- 加密货币平台应审查提现风控和异常检测机制。\n- 监控相关钱包地址和资金流向，配合执法部门调查。\n\n### 时间线\n\n- Coinbase 确认威胁行为者在圣诞节当天利用其平台漏洞窃取公司资金，此前已有超过 8600 万美元可疑加密货币提现的报告。 〔1 · Summary〕\n- 周五清晨，区块链研究员 MLM 在 Telegram 上报告称，数小时内约有 8000 万美元加密货币从 Coinbase 被提走。 〔1 · Summary〕\n\n### 影响范围\n\n- 提现资产主要为与美元挂钩的稳定币 USDC，以及部分 Coinbase Wrapped Bitcoin（cbBTC）。 〔1 · Summary〕\n- 区块链分析平台 Lookonchain 随后报告称，40 个可能由同一行为者控制的钱包从 Coinbase 提走超过 8600 万美元，包括超过 8000 万 USDC 和 115.5 枚 cbBTC（价值 576 万美元）。 〔1 · Summary〕\n- 大部分资金随后被兑换为 41,791 枚 ETH（当时价值约 6679 万美元）和 1868 万 DAI。 〔1 · Summary〕\n- 根据 Coinbase 最新季度财务文件，截至 2026 年 9 月 30 日公司持有 86 亿美元现金及现金等价物；若 8600 万美元提现全部与漏洞相关，约相当于其现金及现金等价物的 1%。 〔1 · Summary〕\n\n### 归因与依据\n\n- Coinbase 首席安全官 Jeff Lunglhofer 确认该漏洞与交易所处理存款的方式有关，并称当天早上检测到一个被利用来窃取少量公司现金的存款处理漏洞。 〔1 · Summary〕\n- Darcy 表示进一步调查显示，此次攻击的准备工作可能提前两个多月就已开始。 〔1 · Summary〕\n\n### 响应与修复\n\n- Coinbase 客服在 X 上表示，漏洞已被修补，公司正在追查责任人并努力追回资金，并称事件不影响公司运营或任何客户资金。 〔1 · Summary〕\n- 周六，区块链研究员 Darcy 报告称，约 604,095 美元 USDC 已从疑似攻击者关联地址转入 Bybit 的六个存款地址；该研究员称已与 Bybit 协调冻结资金并继续追踪。 〔1 · Summary〕\n\n### 证据局限\n\n- 尽管 Coinbase 称被盗金额“少量”，但公司未披露具体被盗金额，也未说明这些加密货币提现是否与所利用的漏洞有关。 〔1 · Summary〕\n- BleepingComputer 就事件向 Coinbase 提问时，Coinbase 仅让其参考此前发布的声明，并表示如有进一步信息会提供更新。 〔1 · Summary〕\n\n### 研判来源\n\n1. BleepingComputer · Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals\n   https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals",
+      "lang": "zh",
+      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
+      "report_types": [
+        "threat-report"
+      ],
+      "labels": [
+        "c:threat-intel",
+        "source:bleepingcomputer",
+        "archive-analysis",
+        "daily-analysis",
+        "priority-high",
+        "rss-sec-stix",
+        "vulnerability",
+        "t:vulnerability"
+      ],
+      "object_refs": [
+        "identity--ff7db49d-3869-5117-985e-f616dabbe30a"
+      ],
+      "external_references": [
+        {
+          "source_name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-27T16:47:52.000Z",
+      "modified": "2026-12-27T16:47:52.000Z"
     },
     {
       "type": "report",
@@ -21525,10 +21517,10 @@
     },
     {
       "type": "report",
-      "id": "report--8c1a0318-bb93-5bd3-8997-90dfb5a5efe6",
-      "name": "微软IIS/ASP.NET NemesIIS等未授权漏洞遭快速广泛利用",
-      "published": "2026-12-13T16:48:16.000Z",
-      "description": "微软于2026年12月8日披露并为CVE-2026-142748（NemesIIS）和CVE-2026-145705（IIS2Bleed）提供补丁；12月10日通过带外IIS安全更新披露CVE-2026-105519，为IIS中可促成远程代码执行的额外未授权访问限制绕过漏洞。Unit 42观察到NemesIIS在披露后数日内被快速且广泛利用，微软已确认CVE-2026-142748与CVE-2026-105519存在活跃利用。\n\n影响\n涉及远程代码执行与未授权访问限制绕过，微软已确认活跃利用，Unit 42观察到披露后数日内出现快速且广泛的利用，需立即修补。\n\n防御建议\n- 立即为IIS与ASP.NET相关系统应用微软12月8日及12月10日带外安全更新\n- 优先排查对外暴露的IIS服务器并加强监测未授权访问与异常执行行为\n- 关注CVE-2026-142748、CVE-2026-145705、CVE-2026-105519的补丁与缓解指引\n\n### 时间线\n\n- 微软于2026年12月8日披露并发布CVE-2026-142748（NemesIIS）与CVE-2026-145705（IIS2Bleed）的补丁。 〔1 · Executive Summary〕\n- 2026年12月10日，微软通过IIS带外安全更新另行披露CVE-2026-105519，该漏洞同样可导致远程代码执行，需要额外补丁缓解。 〔1 · Executive Summary〕\n- Unit 42自2026年12月9日起跟踪NemesIIS的在野利用，披露后数小时内即出现公开PoC与在野攻击。 〔1 · Attacks Using CVE-2026-142748〕\n- 2026年12月9日利用活动明显上升，一个大规模扫描器开始使用修改后的公开PoC，攻击者还使用了多种利用变体。 〔1 · Attacks Using CVE-2026-142748〕\n\n### 影响范围\n\n- NemesIIS为CVSS 9.8的预认证代码注入漏洞，影响.NET Framework 3.5、4.6.2–4.7.2、4.8和4.8.1，涉及Windows 10（1607、1809、21H2、22H2）、Windows 11（23H2–26H2）及Windows Server 2016–2025。 〔1〕\n- 漏洞位于IIS与ASP.NET内置请求管线而非特定应用，默认启用IIS和经典ASP.NET的Windows服务器开箱即受影响，可能波及Exchange、SharePoint和RD Web Access等对外门户。 〔1〕\n- IIS2Bleed为CVSS 7.5的信息泄露漏洞，影响Windows 10（1607、1809、21H2、22H2）、Windows 11（23H2–26H2）和Windows Server 2016–2025，主要影响使用HTTP/2或HTTP/3的IIS与ASP.NET工作负载。 〔1〕\n- CVE-2026-105519为CVSS 8.1的未授权远程代码执行漏洞，影响使用ASP.NET Forms身份验证和基于配置的访问限制的IIS应用，涉及受支持的Windows 10、Windows 11和Windows Server版本。 〔1〕\n- 补丁发布前一周（2026年12月2日至8日），Cortex Xpanse在约86.9万个IP地址上观测到超过120万个暴露于互联网的ASP.NET实例，运行受NemesIIS影响的.NET Framework版本线；其中约110万（逾90%）同时被识别为Microsoft IIS，是否可利用取决于补丁级别和应用配置。 〔1 · Executive Summary〕\n\n### 归因与依据\n\n- 微软已确认CVE-2026-142748和CVE-2026-105519遭到活跃利用；Unit 42观察到攻击混合了自动化扫描、AI辅助利用尝试和人工键盘操作。 〔1 · Executive Summary〕\n- Unit 42识别出多套后利用工具，包括经混淆PowerShell stager投递的远程访问工具TDGate（亦称td-agent）、用certutil下载的FinalNimAgent，以及通过自定义HTTP请求头传递命令的通道；但未将后利用集群归因于已知威胁行为体。 〔1 · Attacks Using CVE-2026-142748〕\n- 还观察到攻击者尝试运行Mallox勒索软件但被端点防护拦截，Unit 42将Mallox归因于Eery Scorpius。 〔1 · Attacks Using CVE-2026-142748〕\n\n### 检测线索\n\n- 由于利用在IIS记录HTTP 500错误时仍会成功，狩猎者应审计Web日志中超长URI、多点遍历（/.../）、无Cookie会话令牌（/(X(...))/）及指向WinSxS路径的编码Unicode分隔符。 〔1〕\n- 在端点上应监控w3wp.exe出现异常的vbc.exe编译器调用、子shell或异常文件写入等后利用持久化迹象。 〔1〕\n- 常见后利用行为是窃取服务器machineKey；攻击者获得该密钥后可伪造任意用户的登录Cookie并迫使服务器执行任意命令。 〔1 · Attempted MachineKey Retrieval〕\n- 攻击者还通过NemesIIS命令通道以Base64分块（echo|set /p=）在服务器上重建载荷，这是在certutil下载被拦截后的替代手法。 〔1 · Chunked Payload Delivery〕\n- Unit 42观察到五个不同的反射式.NET加载器变体，均通过Reflection.Assembly.Load或System.Reflection.Assembly.LoadFile在内存中加载并执行攻击者提供的程序集。 〔1〕\n\n### 响应与修复\n\n- 建议按微软指引立即修补三个漏洞，并同步轮换ASP.NET machineKeys，因为三者均可能被用于泄露密钥。 〔1 · Interim Guidance〕\n- 修复步骤包括应用微软安全更新、在多服务器IIS应用间同步轮换ASP.NET machine key，以及重启IIS Web服务器。 〔1 · Interim Guidance〕\n- Cortex XDR针对Windows 9.1-CE及9.2或更高版本代理发布NemesIIS检测内容，通过内容更新2540-44615下发；在部分在野攻击中，配置正确的XDR/XSIAM以开箱行为防护阻断了攻击链。 〔1 · Cortex XDR and XSIAM〕\n- 下一代防火墙通过威胁防护签名97885和98005阻断CVE-2026-142748与CVE-2026-105519；Cortex Xpanse客户可启用Microsoft IIS Web Server Attack Surface Rule获得告警。 〔1 · Next-Generation Firewalls With Advanced Threat Prevention〕\n\n### 证据局限\n\n- 报告未将后利用集群归因于已知威胁行为体；且TDGate投递基础设施在NemesIIS披露前曾通过尚未确定的访问方式向Linux服务器投递该工具，相关链路仍不清楚。 〔1 · Attacks Using CVE-2026-142748〕\n- 暴露实例数量为补丁前一周的扫描观测，是否真正可利用取决于补丁级别与应用配置，并非确认受害清单。 〔1 · Executive Summary〕\n\n### 研判来源\n\n1. Unit 42 · NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)\n   https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748",
+      "id": "report--8c9709f5-e422-52c3-9403-1da50f34c474",
+      "name": "Anacron 后门影响 Ubuntu 26.10 和 Debian Testing",
+      "published": "2026-12-27T16:47:52.000Z",
+      "description": "CVE-2026-159651 是 anacron 2.3-46 至 2.3-53 版本中的 root 后门。Google 发现该后门随 Ubuntu 26.10 和 Debian Testing 分发。建议检查系统是否受影响并采取缓解措施。\n\n影响\nLinux 发行版中广泛使用的 anacron 组件存在 root 后门，影响 Ubuntu 和 Debian 系统，需立即排查。\n\n防御建议\n- 检查 Ubuntu 和 Debian 系统上的 anacron 版本是否在受影响范围内。\n- 升级到修复版本或应用官方补丁。",
       "lang": "zh",
       "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
       "report_types": [
@@ -21536,30 +21528,27 @@
       ],
       "labels": [
         "c:threat-intel",
-        "source:unit42-blog",
-        "archive-analysis",
+        "source:cyberkendra-security",
         "daily-analysis",
-        "priority-critical",
+        "priority-high",
         "rss-sec-stix",
         "vulnerability",
-        "t:cloud",
+        "t:malware",
         "t:vulnerability"
       ],
       "object_refs": [
-        "identity--e253d3e8-5383-5e99-af6f-52adf5e5633a",
-        "vulnerability--38b173ee-d48b-58a7-8030-413d31f5528f",
-        "vulnerability--8efeb737-6fa7-5070-8636-df6afb768f6b",
-        "vulnerability--afb7c31a-0650-5302-b8ec-b67675a7e392"
+        "identity--7b46b8c6-c0d2-5abf-935a-dc85b6f291ca",
+        "vulnerability--82975dc5-e044-5b56-9e27-1c01ef67a9c7"
       ],
       "external_references": [
         {
-          "source_name": "Unit 42",
-          "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748"
+          "source_name": "Security – Cyber Kendra",
+          "url": "https://www.cyberkendra.com/2026/12/anacron-backdoor-cve-2026-159651.html"
         }
       ],
       "spec_version": "2.1",
-      "created": "2026-12-13T16:48:16.000Z",
-      "modified": "2026-12-13T16:48:16.000Z"
+      "created": "2026-12-27T16:47:52.000Z",
+      "modified": "2026-12-27T16:47:52.000Z"
     },
     {
       "type": "report",
@@ -22881,41 +22870,6 @@
     },
     {
       "type": "report",
-      "id": "report--d3a21eaa-4afe-54fc-b57f-6e64882062c3",
-      "name": "CrowdStrike称应对NemesIIS全球大规模机会性利用",
-      "published": "2026-12-13T16:48:16.000Z",
-      "description": "CrowdStrike博客标题显示其正在应对CVE-2026-142748（NemesIIS）在全球范围内的大规模机会性利用，但提供的证据摘录主要为站点导航与相关文章列表，具体技术细节尚未在摘录中确认。\n\n影响\n与NemesIIS活跃利用事件相互印证，表明利用呈全球性、机会性扩散态势。\n\n防御建议\n- 结合Unit 42通报同步评估自身IIS暴露面并优先修补\n\n### 时间线\n\n- 2026年12月8日，微软披露并修补了ASP.NET框架中影响IIS服务器的CVE-2026-142748漏洞；同日，发现该漏洞的研究人员发布博客称借助AI辅助发现，并因IIS广泛使用和利用简单而暂不公开技术细节。 〔1〕\n- 2026年12月9日，该研究人员发布第二篇博客，提供完整技术细节，理由是另一行业来源已发布博客和POC，且已观察到在野利用。 〔1〕\n- 2026年12月9日，CrowdStrike OverWatch和Falcon Complete开始响应大规模利用CVE-2026-142748的活动，该活动始于微软披露漏洞后一天、行业来源发布技术细节和POC的同一天。 〔1 · Summary〕\n\n### 影响范围\n\n- 截至2026年12月9日上午，多数确认受害事件发生在美国；CrowdStrike判断这更可能源于大量IIS服务器位于美国，而非针对性优先攻击。 〔1〕\n- CrowdStrike观察到跨多个行业和地理位置的广泛机会性利用，认为这体现初步目标分析而非定向攻击；未列出的行业和地区只要运行存在漏洞的互联网暴露IIS服务器仍面临风险。 〔1〕\n\n### 归因与依据\n\n- CrowdStrike以高置信度评估，多个行为者几乎肯定会在中短期内继续利用该漏洞，依据是公开POC后利用活动立即开始并已造成广泛影响。 〔1 · Assessment〕\n- CrowdStrike以中等置信度评估，行为者很可能在组织修补后利用窃取的机器密钥重新访问IIS服务器，依据是历史上多种动机的行为者曾用机器密钥维持持久访问，且已观察到大规模收割密钥。 〔1 · Assessment〕\n- CrowdStrike指出命令执行的速度和模式表明至少部分威胁行为者正在借助AI辅助其操作。 〔1 · What Attackers Are Doing After Exploitation〕\n\n### 检测线索\n\n- 观察到的利用通过HTTP请求针对默认ASP.NET WebAdmin页面（default.aspx），请求包含路径遍历序列及URL路径中注入的VB.NET代码。 〔1〕\n- 利用后攻击者搜索ASP.NET机器密钥，并部署Web Shell（直接或通过程序集加载）、通过IIS工作进程w3wp.exe执行命令、枚举账户和设备并查询云元数据、部署包括Cobalt Strike在内的恶意软件。 〔1 · What Attackers Are Doing After Exploitation〕\n- CrowdStrike建议狩猎w3wp.exe进程异常启动cmd.exe的情况，以及针对机器密钥（machineKey或AutoGenKeys）的命令行。 〔1 · Recommendations〕\n\n### 响应与修复\n\n- CrowdStrike建议尽快应用微软针对CVE-2026-142748的补丁；若补丁延迟，应限制暴露并限制对受影响服务器的互联网访问。 〔1 · Recommendations〕\n- CrowdStrike强调补丁不能阻止攻击者通过机器密钥重新访问服务器，若发生或怀疑入侵，强烈建议轮换ASP.NET机器密钥。 〔1 · Summary〕\n\n### 证据局限\n\n- CrowdStrike的评估基于截至2026年12月9日的观察，受影响行业和地区的具体清单未在文中完整列出，且未提供确认受害者的具体名称。 〔1 · Recommendations〕\n\n### 研判来源\n\n1. Blog · CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally\n   https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis",
-      "lang": "zh",
-      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
-      "report_types": [
-        "threat-report"
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:crowdstrike",
-        "archive-analysis",
-        "daily-analysis",
-        "priority-medium",
-        "rss-sec-stix",
-        "vulnerability",
-        "t:vulnerability"
-      ],
-      "object_refs": [
-        "identity--ede174b1-16a2-5bd4-8af5-3f0420eff795",
-        "vulnerability--38b173ee-d48b-58a7-8030-413d31f5528f"
-      ],
-      "external_references": [
-        {
-          "source_name": "Blog",
-          "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-12-13T16:48:16.000Z",
-      "modified": "2026-12-13T16:48:16.000Z"
-    },
-    {
-      "type": "report",
       "id": "report--d477e33d-e890-507f-92da-20874d90f228",
       "name": "ServiceNow AI Platform 零日漏洞（CVE-2026-138442）遭有限利用",
       "published": "2026-12-23T16:48:02.000Z",
@@ -23188,44 +23142,6 @@
       "spec_version": "2.1",
       "created": "2026-12-14T16:48:31.000Z",
       "modified": "2026-12-14T16:48:31.000Z"
-    },
-    {
-      "type": "report",
-      "id": "report--dd5706ef-7ce9-5c2a-a7a6-62f32069608c",
-      "name": "StormBamboo利用尼泊尔-西藏洪灾诱饵投递Sliver植入体",
-      "published": "2026-12-13T16:48:16.000Z",
-      "description": "Volexity追踪为StormBamboo（原StormCloud，与Bronze Highland、Daggerfly、Evasive Panda重叠）的中国关联威胁行为者，利用2026年8月尼泊尔-西藏洪灾相关诱饵，针对藏人组织发起鱼叉式钓鱼以投递Sliver植入体。其中一次行动中，邮件从尼泊尔Bagmati省政府遭入侵的邮箱发出以增强可信度，邮件还包含指向托管于合法基础设施上的恶意文件的链接。\n\n影响\n针对藏人组织的定向网络间谍活动，使用真实灾情诱饵与遭入侵的政府邮箱增强可信度，目标超过200个，具备可行动的IOC。\n\n防御建议\n- 对来自外部及疑似遭入侵邮箱的洪灾主题邮件与链接保持高度警惕并加强过滤\n- 依据已发布IOC排查Sliver植入体相关活动\n- 对藏人相关组织及NGO加强针对性钓鱼防护与告警\n\n### 时间线\n\n- 2026年8月26日尼泊尔-西藏洪灾发生一周后，StormBamboo以核实伤亡与失踪人员为由，向藏人组织发送钓鱼邮件。 〔1〕\n- 2026年3月26日至9月2日期间，StormBamboo至少开展五轮钓鱼活动，利用HEADACHE投递Sliver，并借用被入侵的印度政府基础设施和台湾政府邮箱账户。 〔1〕\n- 用于分发恶意软件的 hr.aiimsraipur.edu[.]in 域名至少自2026年3月27日起就在其他钓鱼活动中被使用。 〔1〕\n\n### 影响范围\n\n- 本轮邮件发送给200多个目标，主要是藏人和尼泊尔组织，也包括国际实体。 〔1〕\n- 钓鱼邮件链接指向托管在印度合法网站上的恶意文件，其中一封邮件来自尼泊尔巴格马蒂省政府被入侵的邮箱账户，以增强可信度。 〔1〕\n- 报道列出的被滥用于托管恶意内容的印度站点包括 doca.gov[.]in、nird.gov[.]in、www.aiimsraipur.edu[.]in、oorja.bsnl[.]in、vizagcitypolice.gov[.]in、agaeapts.gov[.]in 和 jazenetworks[.]com；其中维沙卡帕特南市警察站点自2026年5月起已下线并被新版门户取代，安得拉与特伦甘纳总会计师办公室站点已不再活跃。 〔1〕\n- 2026年6月，攻击者搭建仿冒VPN站点 lantern.it[.]com，通过DLL侧加载同时投放中国黑客团伙共用的Go后门Shell与正版Lantern VPN、Bitdefender GravityZone软件。 〔1〕\n- 2026年7月，一个藏人新闻网站遭战略性Web入侵，攻击者据此对访客进行指纹识别，并分别通过 video.zip 和 Dilemma.rar 投递 VShell 与 NIMPLANT。 〔1〕\n\n### 归因与依据\n\n- Volexity 将活动归因于其追踪的 StormBamboo（原 StormCloud），该组织与 Bronze Highland、Daggerfly、Evasive Panda 等集群重叠。 〔1〕\n- Volexity 以中等置信度评估 StormBamboo 属于一个包含多个独立工作组的大型组织，因此其手法一致但入侵集存在差异。 〔1〕\n- 所用 HEADACHE（Roxwrapper）加载器此前被归因于中国关联组织 Earth Longzhi（APT41/Winnti 子集群），工具重叠提示该投放器可能被多个中国操作者共用。 〔1〕\n\n### 检测线索\n\n- HEADACHE 从 blog.tibetanmonasteries[.]com 下载并执行 Sliver 植入体，该后门也使用同一域名作为命令与控制服务器。 〔1〕\n- 另一起案例中，攻击者使用伪装成台北市立医院台籍员工简历的 Word 附件，文档内嵌名为 oleObject1.bin 的 1.74MB OLE 对象，点击后释放 Application Form.zip 并将 HEADACHE 写入磁盘执行。 〔1〕\n- Volexity 怀疑攻击者刻意采用 TAR.GZ 套 ZIP 的封装方式，因为 Windows 资源管理器解包时会剥离 Mark of the Web 元数据，使 SmartScreen 无法在运行载荷前告警。 〔1〕\n\n### 响应与修复\n\n- 报道称维沙卡帕特南市警察站点已下线，并于2026年5月起由新版城市门户取代；安得拉与特伦甘纳总会计师办公室站点已不再活跃，但未说明其他被滥用的印度站点是否完成清理。 〔1〕\n\n### 证据局限\n\n- 关于 GravityZone 代理文件出现在感染链中的原因，Volexity 仅以低置信度推测是攻击者失误，可能源于以往以 GravityZone 为侧加载目标的操作。 〔1〕\n- Volexity 指出 HEADACHE 与 Sliver 相关活动属于 StormBamboo 同时运行大量钓鱼活动中的一类，而非针对加固目标的高投入定向行动。 〔1〕\n\n### 研判来源\n\n1. The Hacker News · China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200\n   https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
-      "lang": "zh",
-      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
-      "report_types": [
-        "threat-report"
-      ],
-      "labels": [
-        "c:threat-intel",
-        "source:the-hacker-news",
-        "archive-analysis",
-        "daily-analysis",
-        "priority-high",
-        "rss-sec-stix",
-        "threat-activity",
-        "t:cloud",
-        "t:phishing"
-      ],
-      "object_refs": [
-        "domain-name--b4f870e4-6f6b-5c6b-930a-dc47dab1d889",
-        "identity--434d01fd-3775-5527-9fca-ff22a37b90ea",
-        "indicator--9d05c1e4-d022-5cd8-b550-a96a70d82bca",
-        "relationship--cd7f019b-eccb-5c94-812a-dd4bcedd602d"
-      ],
-      "external_references": [
-        {
-          "source_name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
-        }
-      ],
-      "spec_version": "2.1",
-      "created": "2026-12-13T16:48:16.000Z",
-      "modified": "2026-12-13T16:48:16.000Z"
     },
     {
       "type": "report",
@@ -23962,6 +23878,40 @@
     },
     {
       "type": "report",
+      "id": "report--f2b5f97d-62a3-5db4-852b-bf35440e1f00",
+      "name": "iPhone AirDrop 零点击攻击利用 Apple TLS 漏洞，已在 iOS 27.3.1 修复",
+      "published": "2026-12-27T16:47:52.000Z",
+      "description": "CVE-2026-114015 允许攻击者通过 AirDrop 冒充用户自己的设备，在无需点击的情况下入侵 iPhone。该漏洞已在 iOS 27.3.1 中修复，建议立即更新。\n\n影响\n零点击攻击可让攻击者冒充用户设备通过 AirDrop 入侵 iPhone，无需用户交互，风险极高。\n\n防御建议\n- 立即将 iPhone 更新至 iOS 27.3.1 或更高版本。\n- 在无法更新时，考虑暂时关闭 AirDrop 或限制为仅联系人。",
+      "lang": "zh",
+      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
+      "report_types": [
+        "threat-report"
+      ],
+      "labels": [
+        "c:threat-intel",
+        "source:cyberkendra-security",
+        "daily-analysis",
+        "priority-high",
+        "rss-sec-stix",
+        "vulnerability",
+        "t:vulnerability"
+      ],
+      "object_refs": [
+        "identity--7b46b8c6-c0d2-5abf-935a-dc85b6f291ca",
+        "vulnerability--892db273-9bf8-5ba0-9d97-9313a0638541"
+      ],
+      "external_references": [
+        {
+          "source_name": "Security – Cyber Kendra",
+          "url": "https://www.cyberkendra.com/2026/12/cve-2026-114015-airdrop-zero-click-iphone.html"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-27T16:47:52.000Z",
+      "modified": "2026-12-27T16:47:52.000Z"
+    },
+    {
+      "type": "report",
       "id": "report--f456461d-6207-50d4-b01b-675d6ffe851a",
       "name": "pyxcp 供应链入侵：GitHub 仓库被用于窃取 CI/CD 凭据并分发恶意 PyPI 包",
       "published": "2026-12-24T16:48:03.000Z",
@@ -24033,6 +23983,40 @@
       "spec_version": "2.1",
       "created": "2026-12-21T16:48:04.000Z",
       "modified": "2026-12-21T16:48:04.000Z"
+    },
+    {
+      "type": "report",
+      "id": "report--f96db8c2-3900-5add-8ae5-7fa3171338d5",
+      "name": "Orlando Health 确认遭受 AI 驱动的 ARTEX 网络攻击",
+      "published": "2026-12-27T16:47:52.000Z",
+      "description": "佛罗里达州医疗系统 Orlando Health 确认其近期中断由 ARTEX AI 驱动的网络攻击造成。该组织于 12 月 20 日晚主动下线部分技术系统以保护患者和员工，目前正与网络安全专家合作遏制攻击并恢复系统，恢复时间可能从几天到数周不等。急诊室保持开放，但医护人员已改用纸笔记录。\n\n影响\n医疗系统因 AI 驱动的攻击被迫下线 IT 系统，恢复可能持续数周，直接影响患者护理。\n\n防御建议\n- 医疗行业组织应评估对 AI 驱动攻击工具的暴露面，并制定系统下线应急预案。\n- 监控 ARTEX 相关攻击活动，加强网络分段和访问控制。\n\n### 时间线\n\n- Orlando Health 于 12 月 20 日晚主动将部分 IT 系统下线，以保护患者、员工和组织。该机构在官网更新中确认了此次下线的时间与目的。 〔1 · Summary〕\n- 12 月 25 日的更新显示，Orlando Health 的 IT 团队仍在推进遏制 ARTEX 威胁，并要求员工重置密码。 〔1 · Summary〕\n- 周六的更新中，Orlando Health 表示认为网络攻击已被遏制，正与网络安全专家合作验证系统安全。 〔1 · Summary〕\n\n### 影响范围\n\n- Orlando Health 确认近期服务中断由 AI 驱动的 ARTEX 网络攻击造成，该攻击迫使机构将 IT 系统下线。 〔1 · Summary〕\n- 尽管 Orlando Health 表示继续提供患者护理且所有佛罗里达急诊室保持开放，但系统中断迫使医护人员改用纸笔记录。 〔1 · Summary〕\n- 前往 Orlando Health 影像中心的患者被要求携带影像检查医嘱的纸质副本，或由工作人员联系转诊医生获取口头医嘱。 〔1 · Summary〕\n- 周四 Orlando Health 宣布已部分恢复 MyChart 患者门户访问，患者可查看部分健康信息，但预约、账单支付和处方续配请求仍不可用。 〔1 · Summary〕\n\n### 归因与依据\n\n- Orlando Health 在官网通知中称正在积极防御 Artex 攻击，并将其描述为影响全球组织的 AI 驱动黑客工具。该归因来自机构自身声明，原文未提供技术取证细节。 〔1 · Summary〕\n- ARTEX 最初于 2026 年 7 月作为开源项目发布，是一个 AI 驱动的渗透测试框架。 〔1 · A wave of AI-powered cyberattacks〕\n- 该框架利用 AI 代理自动化攻击的多个阶段，包括发现和利用漏洞、提升权限以及窃取数据，且人工干预极少。 〔1 · A wave of AI-powered cyberattacks〕\n- FBI 在 11 月警告称，多个威胁行为者正使用 ARTEX 在全球发动网络攻击，目标涵盖政府、医疗、技术、国防和金融行业。 〔1 · A wave of AI-powered cyberattacks〕\n- 与 ARTEX 相关的近期攻击包括网络安全公司 Barracuda 和美国司法部遭入侵，以及针对美国半导体制造商、联邦机构和媒体组织的攻击活动。 〔1 · A wave of AI-powered cyberattacks〕\n\n### 响应与修复\n\n- Orlando Health 正与网络安全专家合作遏制攻击并恢复受影响系统，并警告恢复可能需要数天到数周。 〔1 · Summary〕\n- 电子健康记录软件供应商 Epic 向 Orlando Health 提供 400 台 Chromebook，以协助应对系统中断。 〔1 · Summary〕\n- Orlando Health 已获政府机构批准，可临时使用带特殊水印的纸质处方笺。 〔1 · Summary〕\n- 调查完成后，Orlando Health 将开始恢复受影响系统上线，包括通过 Epic 提供的电子健康记录系统。 〔1 · Summary〕\n\n### 证据局限\n\n- Orlando Health 未披露威胁行为者如何获得系统访问权限，也未说明是否有患者或员工数据被访问或窃取。 〔1 · Summary〕\n- 新加坡 NHG Health 披露约 110 万人受影响的数据泄露，卫生部长暗示攻击者可能使用 AI 工具利用漏洞，但新加坡当局尚未确认该攻击是否使用了 ARTEX。 〔1 · A wave of AI-powered cyberattacks〕\n\n### 研判来源\n\n1. BleepingComputer · Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack\n   https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack",
+      "lang": "zh",
+      "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
+      "report_types": [
+        "threat-report"
+      ],
+      "labels": [
+        "c:threat-intel",
+        "source:bleepingcomputer",
+        "archive-analysis",
+        "daily-analysis",
+        "priority-high",
+        "rss-sec-stix",
+        "vulnerability",
+        "t:vulnerability"
+      ],
+      "object_refs": [
+        "identity--ff7db49d-3869-5117-985e-f616dabbe30a"
+      ],
+      "external_references": [
+        {
+          "source_name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack"
+        }
+      ],
+      "spec_version": "2.1",
+      "created": "2026-12-27T16:47:52.000Z",
+      "modified": "2026-12-27T16:47:52.000Z"
     },
     {
       "type": "report",
