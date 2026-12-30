@@ -6,6 +6,171 @@
     <language>zh-CN</language>
     <description>公开来源的中文威胁情报报告、检测线索与厂商指标。</description>
     <item>
+      <guid isPermaLink="false">report--fc3841bd-28c0-5e61-9357-9aa88fc0dddc</guid>
+      <title>Apache 软件基金会因公开 Syncope 演示实例漏洞遭入侵，凭证和备份泄露</title>
+      <link>https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html</link>
+      <pubDate>Wed, 30 Dec 2026 16:48:24 GMT</pubDate>
+      <category>c:threat-intel</category>
+      <category>source:bleepingcomputer</category>
+      <category>source:the-hacker-news</category>
+      <category>archive-analysis</category>
+      <category>daily-analysis</category>
+      <category>priority-high</category>
+      <category>rss-sec-stix</category>
+      <category>vulnerability</category>
+      <category>t:credential-theft</category>
+      <category>t:vulnerability</category>
+      <description>&lt;p&gt;Apache 软件基金会披露，攻击者利用公开的 Apache Syncope 演示实例中的漏洞（CVE-2026-149407）获得管理员权限，进而访问内部系统、备份和存储的凭证。入侵于12月8日被发现，基金会已下线演示实例、关闭攻击路径并更换可能泄露的凭证。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;攻击者通过公开演示实例的管理员凭证进入内部系统，访问了备份和凭证，可能影响多个开源项目。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 审查并轮换所有可能暴露的凭证&lt;br/&gt;- 检查内部系统是否存在未授权访问痕迹&lt;br/&gt;- 避免在生产或内部环境中使用带默认管理员凭证的演示实例&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- Apache 软件基金会（ASF）于 2026 年 12 月 8 日发现其内部基础设施遭到未经授权的访问，调查将入口追溯到公开可访问的 Apache Syncope 演示实例。 〔2 · Summary〕&lt;br/&gt;- ASF 在上周发布的安全公告中披露了此次入侵，相关报道日期为 2026 年 12 月 30 日。 〔1〕&lt;br/&gt;- Apache Syncope 安全团队于 2026 年 12 月 21 日发布安全更新，修复被用于入侵 ASF 系统的 CVE-2026-149407。 〔2 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 入侵者获得了 ASF 部分内部系统、备份以及存储其中的凭证的访问权限。 〔1〕&lt;br/&gt;- 受影响的 Syncope 版本默认包含一个连接器，允许管理员在服务器上执行命令，该缺陷编号为 CVE-2026-149407。 〔1〕&lt;br/&gt;- 该漏洞影响三个发布分支：3.0.x（3.0.0-M0 至 3.0.16）、4.0.x（4.0.0-M0 至 4.0.9）和 4.1.x（4.1.0-M0 至 4.1.4），其中两个较旧分支没有各自的修复版本。 〔1〕&lt;br/&gt;- Syncope 项目将该缺陷评为重要级别，CISA-ADP 在 NVD 中给出的 CVSS 评分为 7.2，该评分假设攻击者已持有管理员访问权限，而演示实例恰好提供了这种权限。 〔1〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- ASF 表示，调查将访问追溯到公开可访问的 Apache Syncope 演示实例，该实例为测试目的提供了管理员凭证。 〔2 · Summary〕&lt;br/&gt;- 维护者指出，拥有创建或更新连接器权限的管理员可利用该漏洞，以 Syncope Core 进程的权限执行任意命令。 〔2 · Summary〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- 在所有版本上（包括升级后），管理员应检查配置的 bundles 目录中是否存在 ConnId CMD 连接器 JAR 文件，若存在则将其移除。 〔1〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- ASF 已将演示实例下线、关闭入侵者使用的访问路径、替换可能已暴露的凭证，并通知了需要采取行动的项目和相关方。 〔1〕&lt;br/&gt;- Syncope 维护者建议升级到 4.1.5 或 4.2.0，这两个版本不再包含存在漏洞的连接器包；升级后还需移除 CMD 连接器 JAR 并重启所有 Syncope Core 实例。 〔2 · Summary〕&lt;br/&gt;- 同一批发布还修复了其他公告中的漏洞，共计 24 个缺陷，其中若干需要各自的后续处理步骤。 〔1〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- ASF 表示不相信任何 ASF 项目的源代码或发布版本受到影响，但安全公告未说明是否有数据被复制、暴露的凭证是否已在别处被使用，也未说明入侵者身份。 〔1〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. The Hacker News · Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials&lt;br/&gt;   https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html&lt;br/&gt;2. BleepingComputer · Apache Software Foundation discloses breach, resets credentials&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials&lt;/p&gt;</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">report--f8a4e92e-a51c-5e40-8006-4c09656c1e5f</guid>
+      <title>Linux glibc 26年历史漏洞可让本地攻击者获取 root 权限</title>
+      <link>https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros</link>
+      <pubDate>Wed, 30 Dec 2026 16:48:24 GMT</pubDate>
+      <category>c:threat-intel</category>
+      <category>source:bleepingcomputer</category>
+      <category>archive-analysis</category>
+      <category>daily-analysis</category>
+      <category>priority-high</category>
+      <category>rss-sec-stix</category>
+      <category>vulnerability</category>
+      <category>t:cloud</category>
+      <category>t:vulnerability</category>
+      <description>&lt;p&gt;研究人员发现 GNU C 库（glibc）中一个存在26年的本地权限提升漏洞 CVE-2026-136270，代号“glib*hit”。该漏洞影响 glibc 2.32 或更高版本以及安装了语言翻译的 Linux 设备。研究人员已在 Debian、Ubuntu、RHEL、Fedora、Amazon Linux、openSUSE 和 Arch Linux 的默认安装上成功获取 root 权限。Alpine Linux、无语言包的最小化 Ubuntu 服务器/云镜像和大多数标准容器镜像不受影响。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;影响大多数主流 Linux 发行版的默认安装，本地未授权攻击者可获取 root 权限，利用代码尚未公开但风险高。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 尽快更新 glibc 至修复版本&lt;br/&gt;- 限制本地低权限用户的访问&lt;br/&gt;- 监控异常权限提升行为&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 该漏洞被描述为存在了26年，影响默认安装的主要Linux发行版，允许无特权本地攻击者获取root权限。 〔1 · Summary〕&lt;br/&gt;- Wakefield研究人员于11月11日报告该问题，glibc于12月8日发布官方补丁，在安全执行模式下阻止OUTPUT_CHARSET。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 该漏洞编号为CVE-2026-136270，代号“glib*hit”，影响安装了glibc（2.32或更新版本，或回移植了2020年解析器更改）及语言翻译的Linux设备。 〔1 · Summary〕&lt;br/&gt;- 研究人员在Debian 11至13、Ubuntu Desktop 20.04至26.04、RHEL 8和9、Fedora 45 Workstation、Amazon Linux 2023、openSUSE Leap 15.6及Arch Linux的默认安装上成功获取root权限。 〔1 · Summary〕&lt;br/&gt;- 使用musl C标准库的Alpine Linux、未安装语言包的最小化Ubuntu服务器/云镜像以及通常省略本地化文件的标准容器镜像不受影响。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- Wakefield安全研究人员Yigit Colakoglu、Toon Kling、Ozgun Kultekin和Taha Biyikli使用AI代理测试字符集处理时发现了该问题，并编写了尚未发布的PoC利用程序。 〔1 · Summary〕&lt;br/&gt;- CVE公告指出，OUTPUT_CHARSET环境变量未被清理并传递给AT_SECURE程序，影响glibc 2.2至2.44版本，攻击者可通过构造该变量值实现权限提升。 〔1 · Summary〕&lt;br/&gt;- 漏洞根源在于OUTPUT_CHARSET环境变量允许用户为su、sudo、passwd和umount等特权（setuid）程序选择错误消息的文本编码。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- 研究人员称，在测试su如何报告UTF-7中的无效选项时，其代理在任何密码提示之前就获得了root权限。 〔1 · Summary〕&lt;br/&gt;- 研究人员报告，在Ubuntu上每次尝试耗时数十毫秒，即使成功率为1/250也能在数秒内获得root；最慢的RHEL 9真实虚拟机平均约需半小时。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- glibc官方补丁已在安全执行模式下阻止OUTPUT_CHARSET，管理员应通过Linux发行版的包管理器立即更新glibc库。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- CVE公告明确，攻击者必须能够影响目标系统的环境，并且能够在该系统上执行标准setuid程序，才能利用此漏洞。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. BleepingComputer · 26-year-old Linux glibc flaw gives hackers root on most distros&lt;br/&gt;   https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros&lt;/p&gt;</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">report--cfc0e02a-f963-5223-b3bf-435205ac9b78</guid>
+      <title>macOS 新型 RPG Stealer 伪装成 Chrome 更新窃取密码和劫持浏览器会话</title>
+      <link>https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html</link>
+      <pubDate>Wed, 30 Dec 2026 16:48:24 GMT</pubDate>
+      <category>c:threat-intel</category>
+      <category>source:the-hacker-news</category>
+      <category>archive-analysis</category>
+      <category>daily-analysis</category>
+      <category>malware</category>
+      <category>priority-high</category>
+      <category>rss-sec-stix</category>
+      <category>t:credential-theft</category>
+      <category>t:malware</category>
+      <description>&lt;p&gt;Jamf Threat Labs 披露新型 macOS 信息窃取程序 RPG Stealer，伪装成 Google Chrome 更新程序。它通过两阶段链传播：第一阶段加载器带有有效 Apple 开发者 ID 签名，安装伪装成 Apple 服务的 LaunchAgent；第二阶段 Objective-C 代理窃取浏览器密码、加密货币钱包数据以及 Claude Code、Codex、GitHub Copilot 等 AI 编码工具凭证，并支持 HVNC 远程访问。Apple 已撤销该开发者 ID。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;恶意软件使用有效 Apple 开发者签名，可窃取浏览器密码、加密货币钱包和 AI 编码工具凭证，并支持隐藏浏览器会话远程访问。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 检查 macOS 系统中是否存在伪装成 Chrome 更新的可疑进程和 LaunchAgent&lt;br/&gt;- 监控使用已撤销开发者 ID 签名的应用&lt;br/&gt;- 轮换可能受影响的浏览器、钱包和 AI 工具凭证&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- Jamf Threat Labs 披露了名为 RPG Stealer 的新型 macOS 信息窃取程序，该恶意软件伪装成 Google Chrome 更新程序，可从受感染的 Mac 中收集多种数据。 〔1〕&lt;br/&gt;- 该恶意软件使用的 Apple Developer ID 证书于 2026 年 12 月 7 日生效，并在 11 天后（即 12 月 18 日）其加载器首次被提交至 VirusTotal 平台。 〔1〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- RPG Stealer 可窃取浏览器密码、加密货币钱包数据，以及 Claude Code、Codex 和 GitHub Copilot 等 AI 编程工具的凭据。 〔1〕&lt;br/&gt;- 获得完全磁盘访问权限后，该恶意软件会针对 Chromium 系浏览器和 Mozilla Firefox 的 Cookie 与密码，以及 macOS 用户登录钥匙串数据库 login.keychain-db，并在获取系统登录密码后导出钥匙串内容。 〔1〕&lt;br/&gt;- 该窃取程序还针对 MetaMask、Phantom、Coinbase Wallet 等浏览器钱包扩展，以及 Exodus、Ledger Live、Trezor Suite、Electrum 等桌面钱包。 〔1〕&lt;br/&gt;- 除钱包外，RPG Stealer 还收集 1Password、Bitwarden、KeePassXC 等密码管理器数据，Telegram、Signal、WhatsApp、Discord、Slack 和 iMessage 等通讯应用数据，以及 ~/.ssh、~/.aws、云配置、.env 文件、shell 历史和多种 AI 编程工具凭据等开发者机密。 〔1〕&lt;br/&gt;- 该恶意软件还针对 Apple Safari 数据、双因素认证（2FA）备份码文件，以及桌面、文稿和下载文件夹中受大小限制的文件。 〔1〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- 攻击链的起点是 ClickFix 诱饵，诱骗用户在 Mac 终端中运行 curl 命令，从 196.251.107[.]17:8443 获取加载器；该服务器同时托管命令与控制（C2）API 和操作面板。 〔1〕&lt;br/&gt;- 目前尚不清楚幕后操作者身份，但 196.251.107[.]17 上托管了一个名为“RPG Stealler”的面板，使用俄语界面，并要求输入面板令牌而非用户名和密码。 〔1〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- 加载器带有“DRASA STUDIO LTD (HFB2HC2T4J)”的有效 Apple Developer ID 签名，并安装一个模仿 Apple 服务的 macOS LaunchAgent 以规避检测。 〔1〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 在负责任披露后，Apple 已吊销该开发者 ID。 〔1〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 目前尚不清楚幕后操作者身份，仅能根据托管面板的服务器及其俄语界面进行有限推断。 〔1〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. The Hacker News · New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions&lt;br/&gt;   https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html&lt;/p&gt;</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">report--cd236789-1825-5d20-9b52-bba578f3b504</guid>
+      <title>ByteDance AI 代理 UI-TARS 关键 RCE 漏洞正被利用</title>
+      <link>https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent</link>
+      <pubDate>Wed, 30 Dec 2026 16:48:24 GMT</pubDate>
+      <category>c:threat-intel</category>
+      <category>source:bleepingcomputer</category>
+      <category>archive-analysis</category>
+      <category>daily-analysis</category>
+      <category>priority-medium</category>
+      <category>rss-sec-stix</category>
+      <category>vulnerability</category>
+      <category>t:supply-chain</category>
+      <category>t:vulnerability</category>
+      <description>&lt;p&gt;ByteDance 开源 AI 代理项目 UI-TARS 中的关键漏洞 CVE-2026-81735 正被利用执行未认证命令。该漏洞影响在 HTTP 模式下监听所有网络接口的 MCP 服务器，由于缺乏认证，任何能访问服务器的人都可以使用运行服务器的用户权限执行任意 shell 命令。研究人员指出 ByteDance 在 GitHub 修复了代码但未发布到 npm，并于11月9日归档项目。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;漏洞评分为最高严重性，攻击者无需认证即可执行任意 shell 命令，且修复未发布到 npm 包。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 检查并限制 MCP 服务器的网络监听范围&lt;br/&gt;- 为 MCP 服务器添加认证机制&lt;br/&gt;- 避免使用未修复的 npm 包版本&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- Pluto Security 于 6 月向字节跳动报告了 UI-TARS 的严重漏洞，字节跳动于 7 月 1 日在 GitHub 源代码中修复了该问题。 〔1 · Summary〕&lt;br/&gt;- VulnCheck 在检测到针对其金丝雀网络的利用尝试后，于 12 月 26 日将 CVE-2026-81735 加入已知被利用漏洞（KEV）目录。 〔1 · Summary〕&lt;br/&gt;- 字节跳动于 11 月 9 日归档了 UI-TARS 项目，但修复从未发布到 npm。 〔1 · Summary〕&lt;br/&gt;- 截至 12 月 28 日，通过 npm 安装 @latest 仍会获得存在漏洞的代码。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- CVE-2026-81735 影响以 HTTP 模式启动时意外监听所有网络接口的 MCP 服务器，尽管文档声称默认绑定 localhost。 〔1 · Summary〕&lt;br/&gt;- 由于服务器缺乏身份验证，任何能访问它们的人都可以以运行服务器的用户权限执行任意 shell 命令；文件系统服务器还允许未经授权读写配置目录内的文件。 〔1 · Summary〕&lt;br/&gt;- npm 包未收到更新，当前最新版本 1.2.4 仍受 CVE-2026-81735 影响；GitHub 上已修补的源代码也使用相同的版本号 1.2.4，容易造成混淆。 〔1 · Summary〕&lt;br/&gt;- 第二个问题 GHSA-h392-jwjc-v348 是 DNS 重绑定漏洞，因缺少 Host 头验证，恶意网页可对监听 localhost 的 MCP 服务器执行命令；截至 12 月 28 日，该漏洞在 GitHub 源代码和 npm 包中均未修复。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- Pluto Security 报告了这两个漏洞，并称字节跳动从未回应；研究人员还演示了利用这两个漏洞从受感染服务器横向移动到开发者笔记本电脑的攻击链。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- VulnCheck 通过其金丝雀网络检测到针对 CVE-2026-81735 的利用尝试，表明该漏洞已在野被利用。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 由于一个严重漏洞正被积极利用且修复从未发布到 npm，另一个漏洞仍未修补，建议开发者将受影响的 MCP 服务器切换为 stdio 模式，或将其移除或隔离。 〔1 · Summary〕&lt;br/&gt;- 组织应调查可能暴露的系统是否存在未经授权的活动，并轮换可访问的 SSH 密钥、云凭据和身份验证令牌。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 最新版本的 Chrome 和 Firefox 可以阻止来自公共网站的此类 DNS 重绑定攻击，但通过同一私有网络托管的网站或具有足够权限的恶意浏览器扩展仍存在攻击路径。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. BleepingComputer · Hackers exploit critical RCE flaw in ByteDance AI agent&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent&lt;/p&gt;</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">report--c62be3f3-8801-5c14-85a0-aac671f890e3</guid>
+      <title>PaperCut 修复七个零日漏洞，攻击链可实现远程代码执行</title>
+      <link>https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks</link>
+      <pubDate>Wed, 30 Dec 2026 16:48:24 GMT</pubDate>
+      <category>c:threat-intel</category>
+      <category>source:bleepingcomputer</category>
+      <category>archive-analysis</category>
+      <category>daily-analysis</category>
+      <category>priority-critical</category>
+      <category>rss-sec-stix</category>
+      <category>vulnerability</category>
+      <category>t:cloud</category>
+      <category>t:vulnerability</category>
+      <description>&lt;p&gt;PaperCut 发布紧急安全更新，修复 NG 和 MF 打印管理软件中的七个漏洞，其中部分漏洞已在针对互联网暴露服务器的攻击中被利用。攻击者通过多步串联最多四个漏洞实现远程代码执行。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;漏洞正被积极利用，攻击者串联最多四个漏洞实现远程代码执行，影响互联网暴露的打印管理服务器。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 立即升级 PaperCut NG/MF 至 26.0.8 或 25.0.15 版本&lt;br/&gt;- 限制打印管理服务器的互联网暴露面&lt;br/&gt;- 监控异常 Java 反序列化活动&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- PaperCut 于本月早些时候通过预发布通知提醒用户即将发布补丁，并警告部分漏洞正被用于零日攻击。 〔1 · Summary〕&lt;br/&gt;- PaperCut 随后发布紧急安全更新，修复 NG 和 MF 打印管理软件中的七个漏洞，其中部分漏洞已在针对互联网暴露服务器的攻击中被利用。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- PaperCut 表示，此前发布的所有版本的 PaperCut NG 和 MF（覆盖 Windows、Linux 和 macOS）均受影响，并敦促客户优先打补丁。 〔1 · Summary〕&lt;br/&gt;- 运行 24.x 及更早版本的产品客户应迁移到 25.x 或 26.x 分支的受支持版本，因为旧版本未获得任何修复。 〔1 · Summary〕&lt;br/&gt;- PaperCut Hive、PaperCut Pocket、Mobility Print 和 Print Deploy 不受上述漏洞影响。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- PaperCut 称，此次发布修复的安全问题来自对少量面向公网的 PaperCut 服务器攻击的分析，以及 Anthropic Threats 团队和 Attack Delta 分析中发现的漏洞。 〔1 · Summary〕&lt;br/&gt;- PaperCut 未披露攻击者的任何细节，也未说明被针对组织的确切数量。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- PaperCut 提供了若干入侵指标，包括恶意账户名、未授权的扫描操作、配置更改、意外的 JAR 文件、对特定 IP 地址的出站连接以及服务器日志修改。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 最新安全版本 26.0.8 和 25.0.15 修复了七个漏洞，包括 Java 反序列化远程代码执行（CVE-2026-160619，9.2 严重）、Unicode 处理不当导致的权限提升（CVE-2026-160620，9.2 严重）等。 〔1 · Summary〕&lt;br/&gt;- PaperCut 建议管理员在安装并验证更新前阻止入站互联网访问，优先处理面向互联网的安装，并在打补丁后检查所有服务器是否存在失陷迹象。 〔1 · Summary〕&lt;br/&gt;- 若怀疑已失陷，建议管理员彻底擦除并重建应用服务器，并恢复干净的备份。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- PaperCut 未具体说明七个漏洞中哪四个在已观察到的攻击中被利用。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. BleepingComputer · PaperCut patches seven flaws exploited in zero-day attacks&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks&lt;/p&gt;</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">report--c17e2d07-991f-57d1-88af-a4d5ce9e8375</guid>
+      <title>数千部 iPhone 感染 P7 窃密程序，C2 地址隐藏于品牌标志图片</title>
+      <link>https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html</link>
+      <pubDate>Wed, 30 Dec 2026 16:48:24 GMT</pubDate>
+      <category>c:threat-intel</category>
+      <category>source:the-hacker-news</category>
+      <category>archive-analysis</category>
+      <category>daily-analysis</category>
+      <category>malware</category>
+      <category>priority-high</category>
+      <category>rss-sec-stix</category>
+      <category>t:cloud</category>
+      <category>t:credential-theft</category>
+      <category>t:malware</category>
+      <category>t:vulnerability</category>
+      <description>&lt;p&gt;iVerify 发现活跃活动使用知名品牌标志的盗用图片隐藏数据窃密程序 P7 的 C2 服务器。P7 可窃取密码、加密货币钱包数据和微信消息，感染了超过90个国家和地区的数千部 iPhone。服务器列表隐藏在 AWS、阿里云和腾讯云上25个云存储桶中的 Nike、Facebook 和 Telegram 标志图片内，攻击者可通过替换图片更改 C2。该程序利用 DarkSword 衍生漏洞利用工具包，近期通过广告和热门新闻网站传播。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;恶意软件感染超过90个国家和地区的数千部 iPhone，通过云存储桶中的品牌标志图片动态获取 C2 地址，规避检测。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 监控 iOS 设备异常网络连接和云存储桶访问&lt;br/&gt;- 提醒用户避免点击可疑广告和链接&lt;br/&gt;- 检查设备是否安装未知配置描述文件或恶意应用&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 2026年12月下旬，一场活跃攻击活动利用知名品牌标志的盗用图片隐藏数据窃取程序的C2服务器，已感染90多个国家和地区的数千部iPhone。 〔1〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 受感染iPhone分布在墨西哥、法国、德国、加纳、尼日利亚、埃及、马达加斯加、斯里兰卡、越南和菲律宾。 〔1〕&lt;br/&gt;- 截至2026年12月22日，至少发现107个活跃网站加载该iOS漏洞利用工具包，其中多数为虚假短剧和书籍网站。 〔1〕&lt;br/&gt;- 同一批服务器还被用于通过第二个窃密程序攻击运行iOS 13.7至17.2.1的旧款iPhone，iVerify以高置信度将该链条关联至Coruna iOS漏洞利用工具包。 〔1〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- 调查方怀疑一名可能位于中国大陆的运营者向多个威胁行为者出租或出售该工具包的使用权，最终目的为经济利益，但尚未归因于任何具体命名的组织。 〔1〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- P7窃密程序运行在负责绘制iPhone主屏幕的SpringBoard进程内，持续运行至手机重启，且无需等待指令即开始收集数据。 〔1〕&lt;br/&gt;- 该工具包携带25个加密存储桶地址且不含服务器地址，随机选择一个并下载512x512像素的PNG图片；若所选存储桶无响应或不可访问，则回退至其他存储桶。 〔1〕&lt;br/&gt;- 这种隐写方式不会触发警报，因为手机从知名云服务商获取可信品牌图片的请求看起来无害；安全团队无法在不破坏合法应用的情况下封锁这些云服务商域名，且DNS日志中此类请求显得正常。 〔1〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 亚马逊已禁用其平台上的全部六个存储桶，但托管在阿里云或腾讯云的其余存储桶仍在线。 〔1〕&lt;br/&gt;- 建议运行旧版iOS的用户升级至iOS 27.3.1，不支持iOS 27的设备则升级至iOS 18.7.13。 〔1〕&lt;br/&gt;- iVerify指出封锁域名仍有价值但单独使用不够，因为运营者可在同一存储桶中放入新图片，已部署的窃密程序无需修改代码即可获取新服务器，下一版本还可携带新的存储桶名称。 〔1〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 该活动尚未归因于任何具体命名的组织，运营者位于中国大陆仅为怀疑，且最终目的为经济利益的判断也属推测。 〔1〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. The Hacker News · Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos&lt;br/&gt;   https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html&lt;/p&gt;</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">report--b1b8f4b9-8f55-5a86-8f3a-deac889ae45e</guid>
+      <title>谷歌确认 Gemini 4 模型代码在圣诞网络攻击中被窃</title>
+      <link>https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html</link>
+      <pubDate>Wed, 30 Dec 2026 16:48:24 GMT</pubDate>
+      <category>c:threat-intel</category>
+      <category>source:bleepingcomputer</category>
+      <category>source:the-hacker-news</category>
+      <category>archive-analysis</category>
+      <category>daily-analysis</category>
+      <category>priority-high</category>
+      <category>rss-sec-stix</category>
+      <category>vulnerability</category>
+      <category>t:cloud</category>
+      <category>t:credential-theft</category>
+      <category>t:vulnerability</category>
+      <description>&lt;p&gt;谷歌披露，未知攻击者在12月24日至25日利用涉及员工凭证的漏洞入侵独立云测试环境，窃取 Gemini 4 Hydrogen 和 Gemini 4 Carbon 模型代码。谷歌已阻断攻击者访问，并表示未发现模型篡改、内部人员参与或客户数据未授权访问。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;攻击者利用员工凭证漏洞入侵云测试环境，窃取两个 AI 模型代码，涉及知识产权和 AI 供应链安全。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 审查员工凭证管理和多因素认证覆盖&lt;br/&gt;- 加强云测试环境的网络隔离和访问监控&lt;br/&gt;- 评估 AI 模型代码的知识产权保护措施&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 谷歌于2026年12月29日（周二）披露，攻击发生在2026年12月24日至25日，目标是一个托管Gemini模型的独立云测试环境。 〔1〕&lt;br/&gt;- Alphabet在同日（周二）向美国证券交易委员会提交的8-K文件中确认了此次网络攻击的发生日期为12月24日至25日。 〔2 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 攻击者利用涉及员工凭据的漏洞，从两个已广泛可用的AI模型版本——Gemini 4 Hydrogen和Gemini 4 Carbon——中获取了代码副本。 〔1〕&lt;br/&gt;- 谷歌表示未发现模型被篡改、内部人员参与，或客户、用户及训练数据遭未授权访问的迹象。 〔1〕&lt;br/&gt;- 谷歌强调未发现威胁行为者访问其他模型（包括未发布的下一代产品）的证据，且产品与运营继续正常运行。 〔2 · Summary〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- 谷歌将此次事件描述为针对谷歌及其他AI公司模型代码进行访问、蒸馏或外泄的更大范围尝试的一部分，但未指明具体攻击者身份。 〔1〕&lt;br/&gt;- 谷歌未披露攻击中是否使用了AI驱动的攻击工具，尽管同期存在ARTEX和Cairn等自动化漏洞发现与利用框架的报道。 〔2 · Summary〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- 谷歌称其通过自动化检测、反蒸馏采样、快速账户处置以及Secure AI Framework（SAIF）的分层控制来应对此类威胁。 〔1〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 谷歌已阻断攻击者对测试环境的访问，并正与执法部门合作进一步调查此次入侵。 〔1〕&lt;br/&gt;- 谷歌表示正与执法部门合作调查此次入侵并识别攻击者。 〔2 · Summary〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 谷歌未披露被利用漏洞的具体性质，也未说明被盗AI模型代码的数量。 〔2 · Summary〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. The Hacker News · Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack&lt;br/&gt;   https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html&lt;br/&gt;2. BleepingComputer · Google confirms hackers stole Gemini 4 AI model code in breach&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach&lt;/p&gt;</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">report--847f3fec-b8fd-51f6-9ff3-7df9be090812</guid>
+      <title>Linux 内核 BunkerBuster 漏洞可绕过 IPv6 防火墙</title>
+      <link>https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls</link>
+      <pubDate>Wed, 30 Dec 2026 16:48:24 GMT</pubDate>
+      <category>c:threat-intel</category>
+      <category>source:bleepingcomputer</category>
+      <category>archive-analysis</category>
+      <category>daily-analysis</category>
+      <category>priority-medium</category>
+      <category>rss-sec-stix</category>
+      <category>vulnerability</category>
+      <category>t:vulnerability</category>
+      <description>&lt;p&gt;Ikotas Labs 发现 Linux 内核 Netfilter 子系统中的漏洞 CVE-2026-157642，代号 BunkerBuster。当内核重组包含特定扩展头的 IPv6 数据包时，可能记录错误的传输头位置，使攻击者构造的数据包匹配防火墙允许的流量，同时 TCP 栈读取实际目标端口，从而绕过阻止外部连接的规则。研究人员已在 Ubuntu 和 Arch Linux 上复现绕过。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;存在12年的内核漏洞允许远程攻击者绕过基于主机的 IPv6 防火墙规则，访问 SSH 等内部受限服务。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 应用内核补丁或更新至修复版本&lt;br/&gt;- 审查 IPv6 防火墙规则和扩展头处理&lt;br/&gt;- 限制内部服务的网络暴露&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 2026年12月30日，媒体报道了一个存在12年的Linux内核安全漏洞，该漏洞被命名为BunkerBuster，可让远程攻击者绕过基于主机的IPv6防火墙规则。 〔1 · Summary〕&lt;br/&gt;- 东京网络安全公司Ikotas Labs在Linux内核的Netfilter子系统中发现了该漏洞，编号为CVE-2026-157642，并于上周提交了补丁。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 该漏洞可能影响几乎所有Linux发行版，但成功利用需要来自互联网的分片IPv6数据包到达未修补的Linux主机，并且取决于防火墙允许的其他流量。 〔1 · Summary〕&lt;br/&gt;- 研究人员在Ubuntu和Arch Linux上复现了绕过，证明攻击者可通过IPv6连接从互联网访问被主机防火墙阻止的服务。 〔1 · Summary〕&lt;br/&gt;- 在针对Ubuntu 24.04 LTS服务器（Linux 6.8.0-147-generic）的概念验证演示中，研究人员使用ip6tables规则允许ICMPv6控制流量，同时明确丢弃外部对TCP端口2222的连接。 〔1 · Summary〕&lt;br/&gt;- 标准连接尝试超时，但通过BunkerBuster发送的流量绕过了阻止，返回了OpenSSH横幅，并允许研究人员以普通用户身份登录。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- Ikotas Labs解释称，Linux主机防火墙检查协议和目的端口等字段来决定是否放行数据包；当内核重组包含某些扩展头的IPv6数据包时，可能记录错误的传输头位置，而传输头包含目的端口。 〔1 · Summary〕&lt;br/&gt;- 攻击者可利用这一差异使数据包匹配防火墙允许的流量，而服务器的TCP栈随后从同一数据包中读取实际目的端口，从而在阻止外部连接的规则仍然生效时连接到受保护服务。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- Ikotas Labs已向Linux内核开发者报告该漏洞并提交上游修复补丁，该补丁在重组过程中保留正确的传输头偏移。 〔1 · Summary〕&lt;br/&gt;- 基于研究人员补丁的修复已可在Linux 6.6.166、6.12.123、6.18.69、7.3.10和7.4中获得，Linux发行版预计会将补丁回溯移植到较旧的受支持内核。 〔1 · Summary〕&lt;br/&gt;- 在各Linux发行版发布修补内核之前，用户可通过禁用IPv6数据包处理来临时缓解该漏洞，从而消除对IPv6分片重组缺陷的暴露。 〔1 · Summary〕&lt;br/&gt;- Red Hat警告称，禁用IPv6会系统级禁用所有IPv6网络功能，并破坏依赖IPv6接口或IPv6回环连接的应用程序、服务或容器网络。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 现有材料仅描述了实验室环境下的概念验证复现，未提供在野利用的证据，也未说明各发行版回溯移植的具体时间表。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. BleepingComputer · New BunkerBuster Linux kernel flaw lets attackers bypass firewalls&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls&lt;/p&gt;</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">report--3fa00671-1523-5f37-86bc-8c8d2b007f78</guid>
+      <title>CISA 将四个活跃利用漏洞加入 KEV 目录，涉及 GLPI、CAREL 和 Nu.Validator</title>
+      <link>https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html</link>
+      <pubDate>Wed, 30 Dec 2026 16:48:24 GMT</pubDate>
+      <category>c:threat-intel</category>
+      <category>source:the-hacker-news</category>
+      <category>archive-analysis</category>
+      <category>daily-analysis</category>
+      <category>priority-high</category>
+      <category>rss-sec-stix</category>
+      <category>vulnerability</category>
+      <category>t:cloud</category>
+      <category>t:credential-theft</category>
+      <category>t:vulnerability</category>
+      <description>&lt;p&gt;CISA 将影响 Teclib GLPI、pluginsGLPI、CAREL boss supervisors 和 Nu.Validator 的四个漏洞加入已知被利用漏洞目录， citing 活跃利用证据。其中 CVE-2020-15175 可导致未认证攻击者删除 .htaccess 文件并窃取管理员会话凭证，CVE-2026-52728 允许认证用户注入 PHP 代码。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;CISA 确认这些漏洞正被活跃利用，涉及身份验证绕过和代码注入，可能导致敏感文件泄露和会话劫持。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 优先修补 KEV 目录中的四个漏洞&lt;br/&gt;- 检查 GLPI 实例是否存在异常文件访问或会话劫持迹象&lt;br/&gt;- 限制对 pluginsGLPI 和 CAREL 管理界面的访问&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 美国网络安全和基础设施安全局（CISA）于周二将四个影响 Teclib GLPI、pluginsGLPI、CAREL boss supervisors 和 Nu.Validator 的漏洞列入已知被利用漏洞（KEV）目录，理由是存在活跃利用的证据。 〔1〕&lt;br/&gt;- CAREL 在上周发布的公告中表示，其于 2026 年 11 月检测到 CVE-2026-149358 作为零日漏洞被活跃利用，但未透露更多细节。 〔1 · CAREL Warns of Exploitation in November 2026〕&lt;br/&gt;- CVE-2026-161211 被加入 KEV 目录之前，万维网联盟（W3C）发生安全入侵，暴露了账户凭据、内部数据库、电子邮件、机密文档和源代码；攻击发生在 2026 年 12 月 19 日至 20 日，威胁行为者利用开源 Nu HTML Checker（为 W3C 的 HTML 验证器提供支持）中的漏洞在托管该服务的服务器上执行命令。 〔1 · Breach of W3C〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- 目前尚不清楚 CVE-2020-15175 或 CVE-2026-52728 在野如何被利用，也不清楚幕后攻击者是谁；CISA 表示 CVE-2026-52728 已被观察到与另一个授权弱点串联以实现未认证远程代码执行。 〔1 · CVE-2026-52728 and CVE-2026-46422 Can Be Chained〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- CAREL 承认该漏洞在某些情况下已被利用，并称若产品不直接暴露于互联网且按 CAREL 已提供的安全指南配置，风险会显著降低；CAREL 敦促客户在环境中排查失陷指标，例如来自未知 IP 地址的异常特权登录。 〔1 · CAREL Warns of Exploitation in November 2026〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 根据约束性操作指令 BOD 26-04，联邦民事行政部门（FCEB）机构被建议在 2027 年 1 月 1 日前应用必要的补丁和缓解措施。 〔1 · Breach of W3C〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 对于 CVE-2020-15175 和 CVE-2026-52728，原文未说明具体的在野利用方式或攻击者身份；对于 CVE-2026-149358，CAREL 仅确认 2026 年 11 月存在零日利用，未提供进一步细节。 〔1 · CVE-2026-52728 and CVE-2026-46422 Can Be Chained〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. The Hacker News · CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach&lt;br/&gt;   https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html&lt;/p&gt;</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">report--2a63b854-9877-5461-8d93-ac5b61e66328</guid>
+      <title>怀俄明州因多起网络攻击宣布紧急状态</title>
+      <link>https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks</link>
+      <pubDate>Wed, 30 Dec 2026 16:48:24 GMT</pubDate>
+      <category>c:threat-intel</category>
+      <category>source:bleepingcomputer</category>
+      <category>archive-analysis</category>
+      <category>daily-analysis</category>
+      <category>other</category>
+      <category>priority-medium</category>
+      <category>rss-sec-stix</category>
+      <category>t:cloud</category>
+      <category>t:vulnerability</category>
+      <description>&lt;p&gt;怀俄明州在经历多起网络攻击后宣布紧急状态。12月25日的攻击利用 Web 服务器和应用程序漏洞窃取了州员工和公民的个人信息；12月20日类似攻击导致 IT 系统中断；12月8日软件供应商 CGI 因检测到可疑活动下线系统，影响州财务系统。CrowdStrike 于12月9日通知州企业技术系统部存在大规模利用事件。州长行政命令授权动员国民警卫队，并要求对全州技术基础设施进行全面安全评估。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;州政府系统多次遭攻击，员工和公民个人信息被窃，IT 系统中断，州长动员国民警卫队并下令全面安全评估。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 对州政府系统进行全面的漏洞评估和修复&lt;br/&gt;- 加强 Web 服务器和应用程序的安全监控&lt;br/&gt;- 通知受影响个人并评估数据泄露影响&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 2026年12月8日，软件供应商CGI在其数据中心检测到可疑活动后下线系统，导致怀俄明州金融系统中断。 〔1 · Summary〕&lt;br/&gt;- 次日（12月9日），网络安全公司CrowdStrike通知怀俄明州企业技术系统部（ETS），称发生影响州服务器的大规模利用事件。 〔1 · Summary〕&lt;br/&gt;- 12月20日发生类似攻击，导致IT系统中断；12月25日（圣诞节）的攻击则窃取了州雇员和公民的个人信息。 〔1 · Summary〕&lt;br/&gt;- 12月29日（周一），怀俄明州因多起网络攻击宣布进入紧急状态，最近一次攻击在本月影响了政府系统。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 州官员在新闻发布会上确认，12月25日的攻击利用了Web服务器和应用程序漏洞，窃取了州雇员和公民的个人信息。 〔1 · Summary〕&lt;br/&gt;- 根据州ETS门户，受影响服务包括州长办公室网站、企业注册与备案门户、医疗保健应用、劳动力服务以及共享州登录和身份服务。 〔1 · Summary〕&lt;br/&gt;- 超过30个州机构、部门、委员会和服务被列为正在进行安全评估或修复。 〔1 · Summary〕&lt;br/&gt;- 官员称本月早些时候一系列协同网络事件和供应商相关中断影响了超过25个州的公共部门基础设施。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- ETS主任Clines表示，12月20日和25日针对州系统的部分攻击由AI工具辅助，依据是其复杂性和速度。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- ETS主任建议公众警惕潜在钓鱼尝试并监控账户异常活动；州长确认部分个人信息已被窃取。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 州长Mark Gordon的行政命令授权动员怀俄明州国民警卫队，并指示州机构与联邦伙伴协调、争取可用恢复资金。 〔1 · Summary〕&lt;br/&gt;- 行政命令还要求对全州技术基础设施进行全面安全评估，以识别并修复漏洞。 〔1 · Summary〕&lt;br/&gt;- 受影响应用正在干净基础设施上重建，且每个服务重新上线前必须经过全面安全评估、漏洞修复和凭据重置。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- ETS主任表示，部分机构应用和面向公众的门户是出于谨慎而下线，网站离线并不表示其已被攻陷。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. BleepingComputer · Wyoming declares state of emergency after flood of cyberattacks&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks&lt;/p&gt;</description>
+    </item>
+    <item>
       <guid isPermaLink="false">report--e378b1bc-6ffa-5953-bd6e-117f42f30d7f</guid>
       <title>Linux内核BunkerBuster漏洞可绕过IPv6防火墙规则访问SSH服务</title>
       <link>https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html</link>
@@ -1556,142 +1721,6 @@
       <category>vulnerability</category>
       <category>t:vulnerability</category>
       <description>&lt;p&gt;Drupal核心JSON:API模块存在CVE-2026-154269，因访问检查不足导致未认证攻击者可暴露受限站点数据。Drupal安全团队确认该漏洞正被在野利用，严重性评级为critical（17/25）。仅安装JSON:API模块的站点受影响。修复版本已发布，包括已停止支持的Drupal 10的一次性更新。团队未披露被攻击站点数量、攻击开始时间或数据泄露情况。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;该漏洞无需登录即可利用，Drupal安全团队确认在野利用，且Drupal 10已停止支持但仍发布一次性补丁。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 立即升级Drupal至修复版本，包括Drupal 10的一次性补丁&lt;br/&gt;- Drupal 10站点应尽快迁移至受支持版本&lt;br/&gt;- 检查JSON:API模块是否暴露敏感数据&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- Drupal 安全团队于 2026 年 12 月 16 日（报道所称“昨天”）披露核心 JSON:API 模块存在关键漏洞，并确认该漏洞正在被活跃利用；报道日期为 2026 年 12 月 17 日。 〔1〕&lt;br/&gt;- 修复版本于披露同日发布，覆盖三个受支持分支，并破例为刚在上周晚些时候停止支持的 Drupal 10 提供一次性补丁。 〔1〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 该漏洞编号为 CVE-2026-154269，源于 JSON:API 模块访问检查不足，可在未登录情况下被利用；仅安装了该模块的站点受影响。 〔1〕&lt;br/&gt;- 漏洞被归类为信息泄露，攻击者可读取部分本不应公开的数据；公告未记录篡改数据的能力，也未确认代码执行或站点接管。 〔1〕&lt;br/&gt;- Drupal 11.3.x 及更早版本、Drupal 8 和 9 已停止支持，不再获得修复，运行这些版本的站点应迁移至已修复版本。 〔1 · What to Do Now〕&lt;br/&gt;- 项目使用统计显示，在 12 月 6 日开始的一周内，超过 128,000 个站点报告运行 10.6 分支；该数字仅覆盖主动上报版本的站点，且无法反映其中有多少安装了 JSON:API。 〔1 · What to Do Now〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- Drupal 安全公告将该漏洞评为关键级，在项目自有严重性量表上为 25 分中的 17 分，并明确表示该问题正在野被利用。 〔1〕&lt;br/&gt;- Drupal 将漏洞发现归功于 Anthropic 的 OSS Scanner 以及八名具名报告者；报道未提供攻击者身份或归属信息。 〔1 · What to Do Now〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- 公告未提供入侵指标或其他检测指引，站点无法据此判断是否已被针对；报道也未说明攻击开始时间、被攻击站点数量或数据泄露内容。 〔1 · What to Do Now〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 各分支修复版本为：Drupal 12.0.x 升级至 12.0.1，11.5.x 升级至 11.5.1，11.4.x 升级至 11.4.15；Drupal 10 安装 10.6.24 后应迁移至 11.4 或更高版本。 〔1 · What to Do Now〕&lt;br/&gt;- 无法立即更新的站点可临时卸载 JSON:API 模块，但这会切断依赖该模块的内容读取（如解耦前端），需先确认依赖关系。 〔1 · What to Do Now〕&lt;br/&gt;- Drupal Steward 防火墙服务仅覆盖该漏洞的部分已知攻击向量，使用该服务的站点仍需安装更新。 〔1 · What to Do Now〕&lt;br/&gt;- Drupal 10 的 10.6.24 为一次性补丁，发布说明明确不再提供后续安全版本；Drupal 10 在 Drupal 12 发布时退役，Drupal 11 安全支持至 2028 年 12 月，Drupal 12 至 2030 年 12 月。 〔1 · What to Do Now〕&lt;br/&gt;- 更新后 Drupal 10 站点在深层嵌套的 JSON:API 请求上可能出现 HTTP 500 错误或响应变慢，项目建议迁移至 11.4.15 或更高版本以规避。 〔1 · What to Do Now〕&lt;br/&gt;- 修复版本还收紧了 JSON:API 的 meta.omitted 调试输出，仅在站点于 services 文件中设置 jsonapi.debug: true 时才显示；发布说明称该设置不应在生产站点启用。 〔1 · What to Do Now〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 同日发布的另一份公告涉及 JSON:API Resources 贡献模块的第二个关键漏洞 CVE-2026-154272，影响 1.10.0 之前版本，仅当站点自定义代码使用其排序或过滤辅助功能时相关；项目将其利用评为理论性，即无公开利用代码或文档。 〔1 · What to Do Now〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. The Hacker News · Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data&lt;br/&gt;   https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">report--f1884479-0bbe-5969-b706-fcc3ffddf3c0</guid>
-      <title>两名Redis工程师GitHub账号被劫持，攻击目标为Linux包签名密钥</title>
-      <link>https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html</link>
-      <pubDate>Wed, 16 Dec 2026 16:48:03 GMT</pubDate>
-      <category>c:threat-intel</category>
-      <category>source:stepsecurity</category>
-      <category>source:the-hacker-news</category>
-      <category>archive-analysis</category>
-      <category>daily-analysis</category>
-      <category>other</category>
-      <category>priority-medium</category>
-      <category>rss-sec-stix</category>
-      <category>supply-chain</category>
-      <category>t:cloud</category>
-      <category>t:credential-theft</category>
-      <category>t:github-actions</category>
-      <description>&lt;p&gt;攻击者利用两名Redis工程师的GitHub账号，向Redis的九个代码仓库推送了窃密工作流。其中两个工作流触及Redis构建系统中存放Linux软件包签名密钥的部分。目前尚不确定攻击者是否获取了任何密钥，也未发现被篡改的软件发布，Redis发布到包服务器、容器镜像或代码库的内容自攻击前以来未发生变化。攻击者如何获得这两个账号的访问权限尚未公开。StepSecurity根据GitHub公开记录重建了事件，最严重的暴露追溯到memtier_benchmark负载测试工具。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;攻击者利用被劫持的账号向多个Redis仓库推送窃密工作流，其中两个工作流触及用于签名Linux软件包的密钥，存在软件供应链被污染的风险。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 审查Redis相关仓库的近期工作流变更，移除恶意工作流&lt;br/&gt;- 轮换可能暴露的签名密钥和CI凭据&lt;br/&gt;- 启用GitHub账号的多因素认证，并审查分支保护规则&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 2026年12月14日18:45至19:00 UTC，攻击者使用两名Redis工程师的GitHub账号，在约15分钟内向9个Redis仓库推送了27个提交：1个探测性工作流和26个用于导出密钥的工作流。 〔2 · Summary〕&lt;br/&gt;- 攻击者先于18:45:20在RediSearch推送仅执行echo hi的探测工作流，随后在18:46至18:59间向多个仓库推送导出密钥的工作流；所有临时分支在19:01 UTC前被删除。 〔2〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 受影响的9个仓库包括RediSearch/RediSearch、RediSearch/ftsb、RedisJSON/RedisJSON、RedisJSON/jsonpath_rs、RedisTimeSeries/RedisTimeSeries、redis/docs、redis/memtier_benchmark、redis/redis-benchmarks-specification和redis/vector-db-benchmark。 〔2 · Summary〕&lt;br/&gt;- 两个工作流在memtier_benchmark中指定了名为Build的环境，该环境没有分支规则和审核人，而该环境的作业会导入用于签名packages.redis.io APT索引的私钥。 〔2 · Summary〕&lt;br/&gt;- 工作流可能读取的密钥包括AWS密钥、两个GitHub App私钥、jsonpath_rs的发布令牌以及OpenAI和Claude Code令牌；此外公开日志显示RediSearch的AWS上传密钥、Redis Cloud API密钥、PyPI令牌和Docker Hub凭据存放在环境之外。 〔1 · Why a Benchmarking Tool Put the Signing Key in Reach〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- StepSecurity根据GitHub公开记录重建事件，将最严重的暴露追溯到memtier_benchmark的12月8日发布：其Build环境中的作业导入了签名packages.redis.io APT索引的私钥。 〔1 · Why a Benchmarking Tool Put the Signing Key in Reach〕&lt;br/&gt;- 次日bex攻击使用了非常相似的工作流模板，但共享模板不能证明是同一操作者；Redis事件使用的是两名工程师账号，而bex使用的是组织自己的GitHub App和维护者账号。 〔2 · The same template as the bex attack〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- 可检测的线索包括分支名i27620-secret-audit-20261215、工作流文件.github/workflows/i27620-secret-audit.yml、以I27620B_或I27620E_开头的日志标记，以及名为i27620-secret-dump-*.txt的文件。 〔2〕&lt;br/&gt;- 应按工作流而非仓库列出运行记录：RediSearch中存活的运行#5不出现在仓库级运行列表中，只出现在工作流级列表中，运行编号的缺口显示#1至#4已被删除。 〔2〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 截至12月16日09:15 UTC，Redis尚未公开声明；攻击者的工作流在RediSearch中仍处于活动状态，且未观察到受影响仓库环境发生变化。 〔2 · What we don&amp;#x27;t know〕&lt;br/&gt;- 两家安全公司建议暂停自动升级，将Redis软件包、容器镜像和Terraform提供程序固定到12月14日之前发布的版本，并固定软件包校验和或按摘要固定镜像。 〔1 · What Redis Users Should Do Now〕&lt;br/&gt;- 官方Redis 8.2、8.4、8.6和8.8镜像在构建时按Git标签克隆Search、JSON和时序模块，而这些仓库的标签未受保护；redis:8和8.10镜像则使用按SHA-256固定的发布归档。 〔2〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 攻击者如何获得两个账号的凭据、Redis是否已轮换任何密钥、谁推送了Terraform提供程序的v2.21.0标签，以及Redis与bex攻击是否共享操作者，均未公开。 〔2 · What we don&amp;#x27;t know〕&lt;br/&gt;- 攻击者工作流是否实际运行并取得密钥尚无定论：未发现密钥离开GitHub的记录，也未发现导出文件落到任何分支；Aikido基于四点评估认为工作流可能已运行且攻击者可能已获得密钥。 〔1 · Why a Benchmarking Tool Put the Signing Key in Reach〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. The Hacker News · Two Redis Engineers&amp;#x27; GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key&lt;br/&gt;   https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html&lt;br/&gt;2. Step Security Blog · Redis CI Compromise: Secret-Dumping Workflows Pushed From Two Engineer Accounts&lt;br/&gt;   https://www.stepsecurity.io/blog/redis-ci-account-compromise-timeline&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">report--e38ea16a-2a12-5996-b8c0-155065a2e286</guid>
-      <title>AI驱动的供应链攻击劫持DEUTZ SerDia更新推送信息窃取恶意软件</title>
-      <link>https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer</link>
-      <pubDate>Wed, 16 Dec 2026 16:48:03 GMT</pubDate>
-      <category>c:threat-intel</category>
-      <category>source:bleepingcomputer</category>
-      <category>archive-analysis</category>
-      <category>daily-analysis</category>
-      <category>priority-high</category>
-      <category>rss-sec-stix</category>
-      <category>supply-chain</category>
-      <category>t:credential-theft</category>
-      <category>t:malware</category>
-      <description>&lt;p&gt;数百家组织受到供应链攻击影响，攻击者攻陷了DEUTZ发动机诊断软件SerDia的更新基础设施，并推送了窃取凭据的恶意更新。微软威胁情报调查发现，威胁行为者使用了一个代理式攻击框架入侵DEUTZ更新渠道的托管服务，合法更新服务向数百家企业的超过1,000台设备分发了信息窃取恶意软件。SerDia是DEUTZ的官方Windows诊断软件，被全球服务技术人员用于故障排除、维护和ECU软件更新。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;攻击者利用合法更新渠道向数百家企业的超过1,000台设备分发信息窃取恶意软件，影响范围广泛且隐蔽性强。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 检查使用SerDia的设备是否安装了异常更新，并扫描信息窃取恶意软件&lt;br/&gt;- 重置可能受影响的设备凭据，并监控异常外联活动&lt;br/&gt;- 验证DEUTZ更新渠道的完整性，并考虑暂时禁用自动更新&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- Field Effect 于 12 月 4 日记录了同一场攻击活动，称恶意软件收集浏览器、Windows、云、开发者和 Wi-Fi 凭据，并上传至被入侵基础设施上的域名 deutz-diagnose[.]de。 〔1 · Summary〕&lt;br/&gt;- 微软威胁情报调查发现，合法更新服务向数百家企业的超过 1,000 台设备投递了信息窃取恶意软件。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 攻击者入侵了 DEUTZ 更新通道的托管服务，推送恶意更新，从受影响设备窃取并外传凭据。 〔1 · Summary〕&lt;br/&gt;- SerDia 是 DEUTZ 官方 Windows 诊断软件，全球服务技术人员用它排查发动机故障、执行维护、分析运行数据并更新 ECU 软件。 〔1 · Summary〕&lt;br/&gt;- 该软件的用户包括设备制造商、发动机分销商、授权经销商、维修车间以及运营 DEUTZ 动力机械的公司。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- 微软称此次供应链攻击使用了一个代理式渗透测试框架，可能源自过去数月大量攻击中使用的 ARTEX 工具。 〔1 · Summary〕&lt;br/&gt;- 微软观察到一小时内 43 分钟内投递了七个不同版本的凭据收集脚本，并出现过去 ARTEX 攻击中的痕迹，据此判断攻击由代理式组件驱动。 〔1 · Summary〕&lt;br/&gt;- 微软还发现与代理式框架一致的数字任务标识符和描述性文件名，以及恶意软件收集逻辑的快速迭代修改。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- 恶意软件通过向 Windows 启动项添加条目实现持久化，并使用 VBScript、PowerShell 和 DLL 组件窃取数据。 〔1 · Summary〕&lt;br/&gt;- 微软称其目标包括浏览器存储的密码、Cookie 和密钥，SSH 密钥，云服务凭据，npm 凭据和配置文件，VPN 配置，邮件应用数据，以及 SerDia 和 Sontheim 的配置与许可文件。 〔1 · Summary〕&lt;br/&gt;- 收集的数据先在本地暂存，恶意软件被配置为通过 HTTPS 外传至被入侵更新基础设施上的 PHP 端点。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 微软建议受影响用户隔离受影响设备，并在有经过验证的版本可用前禁用被入侵的 DEUTZ 更新程序。 〔1 · Summary〕&lt;br/&gt;- 用户还应检查 Windows 启动项和组策略位置中的恶意持久化，并审查网络日志以确定数据是否被外传。 〔1 · Summary〕&lt;br/&gt;- 组织被建议轮换可能暴露的密码、SSH 密钥、云凭据和远程访问密钥，撤销活动会话并刷新令牌，重建确认受入侵的系统，并调查后续账户活动。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- BleepingComputer 已联系微软和 DEUTZ 请求更多攻击细节，但截至文章发布尚未收到回复。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. BleepingComputer · AI-powered attack hijacked DEUTZ SerDia updates to push infostealer&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">report--e365f9cf-b736-542d-b6d9-43c8212cd860</guid>
-      <title>Trend Micro因NemesIIS漏洞遭数据泄露</title>
-      <link>https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks</link>
-      <pubDate>Wed, 16 Dec 2026 16:48:03 GMT</pubDate>
-      <category>c:threat-intel</category>
-      <category>source:bleepingcomputer</category>
-      <category>archive-analysis</category>
-      <category>daily-analysis</category>
-      <category>priority-high</category>
-      <category>rss-sec-stix</category>
-      <category>vulnerability</category>
-      <category>t:credential-theft</category>
-      <category>t:malware</category>
-      <category>t:ransomware</category>
-      <category>t:vulnerability</category>
-      <description>&lt;p&gt;Trend Micro披露其因威胁行为者利用Microsoft IIS NemesIIS漏洞（CVE-2026-142748）而遭受数据泄露，客户信息（包括合作伙伴门户凭据）被窃取。该严重漏洞自12月8日披露以来已被广泛利用，导致数千台服务器被攻陷、凭据被窃取，并部署了勒索软件和其他恶意软件。Trend Micro确认其企业集团内有超过50,000项资产可能受影响，并已实施防御措施，但攻击者仍从一台受影响的IIS服务器上窃取了客户信息。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;一家大型网络安全公司自身因广泛利用的Microsoft IIS漏洞而遭数据泄露，凸显了该漏洞的严重性和普遍性。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 立即为所有Microsoft IIS服务器打补丁，修复CVE-2026-142748&lt;br/&gt;- 重置可能受影响的合作伙伴门户凭据和客户账户密码&lt;br/&gt;- 监控IIS服务器是否存在异常活动或勒索软件部署迹象&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 微软于2026年12月8日发布补丁，修复了NemesIIS漏洞（CVE-2026-142748）；该漏洞自披露后即被广泛利用。 〔1 · Summary〕&lt;br/&gt;- Trend Micro于2026年12月15日在其日本网站发布安全公告，确认自身是NemesIIS漏洞攻击的受影响组织之一。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- Trend Micro表示，其企业集团内超过50,000项资产可能受该漏洞影响，并已实施防御措施。 〔1 · Summary〕&lt;br/&gt;- Trend Micro确认，被入侵的服务器是面向日本的一个资源服务器，该泄露是在修补和缓解NemesIIS漏洞的过程中发现的。 〔1 · Summary〕&lt;br/&gt;- 泄露数据与Trend Micro的合作伙伴门户相关，包括姓名、公司名称、电子邮件地址、用户名和合作伙伴门户登录密码。 〔1 · Summary〕&lt;br/&gt;- Trend Micro称该事件未影响其产品、服务或客户合同，并正在逐一通知受影响客户，同时已向当局报告。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- Trend Micro确认，威胁行为者利用NemesIIS漏洞从其一台受影响的Microsoft IIS服务器窃取了客户信息。 〔1 · Summary〕&lt;br/&gt;- NemesIIS是Microsoft IIS Web服务器和ASP.NET Framework中的严重远程代码执行漏洞，CVSS评分为9.8，攻击者无需认证即可通过单个HTTP请求远程执行代码。 〔1 · Widespread NemesIIS attacks〕&lt;br/&gt;- 威胁行为者在NemesIIS披露后数小时内开始广泛利用，部署了Web Shell、加密货币挖矿程序、凭据窃取工具和Mallox勒索软件。 〔1 · Widespread NemesIIS attacks〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- 攻击者还窃取了ASP.NET机器密钥，以便在漏洞修补后仍能保持对已入侵服务器的访问。 〔1 · Widespread NemesIIS attacks〕&lt;br/&gt;- Trend Micro表示已重置所有受影响密码，且尚未检测到使用泄露信息进行的未授权登录。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- Trend Micro敦促受影响客户更改在其他服务中重复使用的密码，并警惕冒充Trend Micro的网络钓鱼邮件。 〔1 · Summary〕&lt;br/&gt;- 管理员被强烈建议安装微软12月8日的.NET Framework安全更新和12月10日的IIS紧急更新，然后重启服务器。 〔1 · Widespread NemesIIS attacks〕&lt;br/&gt;- 组织还应调查此前暴露的服务器是否存在入侵迹象并轮换ASP.NET机器密钥，因为安装安全更新不会检测或缓解此前的入侵。 〔1 · Widespread NemesIIS attacks〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- Trend Micro未披露受影响客户数量、泄露发生时间，也未说明泄露密码是经过哈希、加密还是明文存储；泄露是否影响全球客户还是仅限日本客户也不明确。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. BleepingComputer · Trend Micro discloses data breach after NemesIIS attacks&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">report--ddd8b544-a7ba-57b8-8467-6334dca0af92</guid>
-      <title>16个Open VSX扩展利用以太坊交易作为C2通道</title>
-      <link>https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum</link>
-      <pubDate>Wed, 16 Dec 2026 16:48:03 GMT</pubDate>
-      <category>c:threat-intel</category>
-      <category>source:unit42-blog</category>
-      <category>archive-analysis</category>
-      <category>daily-analysis</category>
-      <category>priority-medium</category>
-      <category>rss-sec-stix</category>
-      <category>vulnerability</category>
-      <category>t:cloud</category>
-      <category>t:malware</category>
-      <category>t:vulnerability</category>
-      <description>&lt;p&gt;Unit 42研究人员发现一场攻击活动，攻击者使用16个恶意Open VSX扩展对流行的Solidity扩展进行域名抢注。这些扩展在功能上表现为真正的Solidity linter，但同时从攻击者控制的智能钱包的以太坊交易中获取载荷URL，建立持久化并执行恶意操作。Solidity是以太坊开发者编写智能合约的主要编程语言，开发者使用linter在部署前自动扫描代码。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;攻击者利用区块链智能合约作为命令与控制通道，规避传统网络检测，且针对Solidity开发者，技术新颖且具有针对性。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 审查开发环境中安装的Open VSX扩展，移除可疑的Solidity linter扩展&lt;br/&gt;- 监控以太坊JSON-RPC eth_call等异常区块链查询行为&lt;br/&gt;- 限制开发环境对区块链节点的访问，并加强扩展来源验证&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- Unit 42 于 2026 年 4 月启动调查时，这 16 个恶意 Open VSX 扩展已被从市场移除。 〔1 · Executive Summary〕&lt;br/&gt;- 该报告于 2026 年 12 月 15 日发布，披露了此次针对 Solidity 开发者的供应链攻击活动。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 攻击者使用 16 个恶意 Open VSX 扩展进行仿冒，针对 Solidity 开发者；这些扩展在移除前短时间内累计安装量超过 20 万次，但 Unit 42 评估该数字系人为刷量所致。 〔1 · Executive Summary〕&lt;br/&gt;- 恶意扩展具备跨平台持久化能力，覆盖 macOS、Linux 和 Windows；技术分析以 Windows 变体为主，该变体从以太坊智能合约获取下一阶段载荷 URL。 〔1 · Executive Summary〕&lt;br/&gt;- 扩展在提供正常 Solidity linter 功能的同时，还建立持久化、使用非常规 C2 基础设施、将恶意软件隐藏在图像中并在内存中加载木马。 〔1 · Executive Summary〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- 调查由自动化市场监控标记一组恶意扩展开始，随后重叠的基础设施和代码模式将全部 16 个扩展关联到同一协同活动。 〔1 · Background〕&lt;br/&gt;- 该活动与 GlassWorm 和 SleepyDuck 在技术上存在相似性，其中两个扩展投放的 Go 植入体与 SleepyDuck 观察到的植入体字节完全相同且文件名相同，但 Unit 42 表示证据不足以断定直接关联。 〔1 · Similarities to Other Campaigns〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- Windows 变体通过以太坊智能合约获取载荷 URL，而非硬编码域名；恶意软件通过合法以太坊 RPC 端点查询合约，增加了网络边界阻断难度。 〔1 · Background〕&lt;br/&gt;- Windows 持久化通过注册表 Run 键实现，将混淆的 JScript 文件投放至 C:\Users\Public\solidity\solidity-compiler.js，并在每次用户登录时通过 cscript.exe 执行。 〔1〕&lt;br/&gt;- 下一阶段载荷 app.js 在约 2.4 MB 垃圾数据中隐藏 PowerShell 脚本，该脚本从 vault88x.secure-efficient2[.]su 下载名为 MSI_121350.png 的图像文件，并提取其中隐藏的载荷。 〔1〕&lt;br/&gt;- MSI_121350.png 虽以 .png 命名，但结构上是有效 JPEG；在 JPEG 数据结束后的偏移 1,390,750 处存在 IN- 起始标记，标记之间的数据解码后为 11.8 MB 的 .NET 程序集 Fiber.Program.dll。 〔1〕&lt;br/&gt;- Fiber.Program.dll 被 VirusTotal 识别为木马，33 个杀毒引擎将其标记为恶意；该 DLL 通过 AppDomain.Load() 直接加载到内存而不写入磁盘。 〔1〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- Unit 42 建议组织检查环境中是否存在所列恶意 Open VSX 扩展并移除已识别的安装。 〔1 · Executive Summary〕&lt;br/&gt;- 若恶意扩展已安装，防御者应关注编辑器产生的异常子进程、新的持久化设置以及开发者机器的异常出站连接或下载，并假定凭据已暴露、隔离受影响系统并轮换可能泄露的密钥。 〔1 · Conclusion〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 尽管该活动与 GlassWorm、SleepyDuck 共享技术和基础设施模式，Unit 42 明确表示未找到足够证据断定它们直接相关。 〔1 · Similarities to Other Campaigns〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. Unit 42 · Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2&lt;br/&gt;   https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">report--b73c65eb-6b74-5b39-bc99-2ca6eb49a3ce</guid>
-      <title>Oracle数据库24年历史漏洞允许未登录执行服务器命令</title>
-      <link>https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html</link>
-      <pubDate>Wed, 16 Dec 2026 16:48:03 GMT</pubDate>
-      <category>c:threat-intel</category>
-      <category>source:the-hacker-news</category>
-      <category>archive-analysis</category>
-      <category>daily-analysis</category>
-      <category>priority-medium</category>
-      <category>rss-sec-stix</category>
-      <category>vulnerability</category>
-      <category>t:vulnerability</category>
-      <description>&lt;p&gt;Oracle数据库存在一个允许攻击者在托管数据库的服务器上执行操作系统命令的漏洞（CVE-2026-127507），攻击者只需网络访问数据库而无需数据库账户。Oracle在月度安全更新中修复了该漏洞，发现该漏洞的安全公司Xint将其称为“Oracle24Shell”。漏洞位于XML DB中，该组件在处理Web请求时会在检查前读取调用方发送的登录信息，因此无需登录即可触及漏洞。受影响版本包括19.3至19.32、21.3至21.24以及23.4.0至23.26.3，修复版本为19.33或更高以及23.26.4或更高。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;该漏洞无需数据库账户即可利用，影响多个Oracle数据库版本，且已存在24年，对暴露在网络的数据库构成严重风险。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 立即将Oracle数据库升级至19.33或更高、23.26.4或更高版本&lt;br/&gt;- 限制对Oracle数据库的网络访问，仅允许可信来源&lt;br/&gt;- 监控数据库服务器上的异常操作系统命令执行行为&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 文章于2026年12月16日发布，报道Oracle在前一天（12月15日）的月度安全更新中修复了该漏洞。 〔1〕&lt;br/&gt;- 发现方Xint称，同一错误自2002年发布的Oracle Database 9.2.0.1起就存在，而2001年的版本没有该问题，这也是漏洞被命名为“Oracle24Shell”的原因。 〔1〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 漏洞编号为CVE-2026-127507，影响19.3至19.32、21.3至21.24以及23.4.0至23.26.3版本。 〔1〕&lt;br/&gt;- Oracle安全公告将该漏洞评为9.8分（严重），并指出攻击者无需登录、无需用户交互即可利用。 〔1〕&lt;br/&gt;- 攻击者只需能通过网络访问数据库并知道服务器上的数据库名称（Free版默认设置），即可触达漏洞；虽然公告称攻击经HTTPS到达，但研究人员也能通过普通数据库监听器的TCP 1521端口到达同一代码，因此没有单独Web端口的服务器同样可能暴露。 〔1〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- 漏洞位于数据库内置的XML DB组件，该组件在处理Web请求时会在校验前读取调用方发送的登录信息，因此无需登录即可到达漏洞代码。 〔1〕&lt;br/&gt;- Trend Micro零日计划（ZDI）的技术公告将根因归于XML DB读取授权头的方式：畸形输入使长度计算产生负值，数据库随后向预留内存区域之外写入一个字节。 〔1〕&lt;br/&gt;- 研究人员在Oracle Database Free 23.26.3.0.0（64位Linux）单一构建上演示了将该单字节写入转化为以运行数据库的Oracle操作系统账户执行命令。 〔1〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- 由于漏洞代码在登录之前运行，数据库登录记录无法显示漏洞是否被利用；研究人员建议转而查看监听器连接和主机进程日志。 〔1〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 修复版本为19.33或更高、23.26.4或更高，21c由厂商前一日发布的更新覆盖（My Oracle Support CPU465）。 〔1〕&lt;br/&gt;- 公开公告未列出确切补丁构建号，这些信息在厂商的客户补丁文档中按产品和平台列出，因此仅凭版本横幅无法确认修复已安装。 〔1〕&lt;br/&gt;- 补丁到位前，研究人员建议将TCP 1521端口上的数据库监听器限制为可信客户端，并在没有应用使用XML DB HTTP路径时将其阻断；Web应用防火墙不能替代这些措施，因为它可能看不到发往数据库监听器的流量。 〔1〕&lt;br/&gt;- 厂商仅列出受支持的版本，仍在使用不受支持的旧版本的用户应计划升级，而不是等待修复。 〔1〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 截至文章发布时，Xint表示未发现任何利用该漏洞的攻击，且只发布了技术文章和演示而非利用代码；美国政府对该漏洞的评估也记录为无已知利用。 〔1〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. The Hacker News · 24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login&lt;br/&gt;   https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">report--7f7707bb-eaf0-5793-b485-6983783738a1</guid>
-      <title>Vite开发服务器漏洞（CVE-2026-140097）被利用执行代码并窃取凭据</title>
-      <link>https://www.stepsecurity.io/blog/vite-cve-2026-140097-dev-server-rce</link>
-      <pubDate>Wed, 16 Dec 2026 16:48:03 GMT</pubDate>
-      <category>c:threat-intel</category>
-      <category>source:stepsecurity</category>
-      <category>archive-analysis</category>
-      <category>daily-analysis</category>
-      <category>priority-high</category>
-      <category>rss-sec-stix</category>
-      <category>vulnerability</category>
-      <category>t:cloud</category>
-      <category>t:credential-theft</category>
-      <category>t:supply-chain</category>
-      <category>t:vulnerability</category>
-      <description>&lt;p&gt;Vite开发服务器存在严重漏洞（CVE-2026-140097），攻击者可利用其读取项目外文件并以启动开发服务器的开发者身份执行代码，无需登录或用户交互。该漏洞影响Vite 6.4.6、7.3.8和8.x版本，在Vite 8中漏洞代码位于rolldown包中，因此项目锁文件中的Rolldown版本也决定暴露风险。该漏洞已被实际利用，CISA于12月11日将其列入KEV目录。Unit 42记录了一条最终在Windows上部署Havoc植入物的攻击链。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;该漏洞无需认证即可利用，攻击者可读取项目外文件并以开发者身份执行代码，且已被CISA列入KEV目录，对使用Vite的开发环境构成严重风险。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 将Vite升级至6.4.6、7.3.8或8.x的修复版本，并检查Rolldown版本&lt;br/&gt;- 避免使用--host或server.host将开发服务器暴露至不可信网络&lt;br/&gt;- 监控开发服务器是否存在异常文件读取或代码执行行为&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 2026年11月9日，修复版 rolldown 1.1.7、1.2.18、1.3.1 与 vite 8.3.7、8.2.6、7.3.8、8.1.7、6.4.6 已发布到 npm；次日 Vite 团队发布安全公告 GHSA-p4f5-76q4-ffq7，该漏洞随后编号为 CVE-2026-140097。 〔1 · Summary〕&lt;br/&gt;- Lupovis 传感器于2026年11月15日首次记录到“LILITH_VITE_V3”家族的命中，12月12日15:41 UTC 首次记录到 /_sw_rpc 后门请求；Unit 42 于12月10日披露一条以 Havoc 植入体收尾的在野攻击链，CISA 于12月11日将该漏洞加入 KEV 目录，修复期限为12月14日。 〔1 · How It Is Being Exploited〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 受影响版本包括 vite 4.0.0 至 6.4.5、7.0.0 至 7.3.7、8.0.0 至 8.1.6、8.2.0 至 8.2.4、8.3.0 至 8.3.6，以及 vite-plus 至 1.5.0；修复版本为 vite 6.4.6、7.3.8、8.1.7、8.2.6、8.3.7，vite-plus 1.5.1，以及 rolldown 1.1.7、1.2.18、1.3.1。公告所列的 Vite 8.2.5 从未发布到 npm。 〔1 · At a glance〕&lt;br/&gt;- 利用前提是攻击者能访问以 --host 或 server.host 启动的开发服务器端口（默认5173），无需凭据、用户交互或项目知识；实验室中 vite preview --host 未受影响。 〔1 · At a glance〕&lt;br/&gt;- StepSecurity 实验室在 Vite 7.3.7 上复现了未认证读取植入的 Claude Code 凭据文件并以开发者用户执行 shell 命令，Vite 7.3.8 阻止了这两项操作；在 Vite 8.3.6 搭配 Rolldown 1.2.16 时同样可读文件并执行代码，而搭配 1.2.19 或使用 8.3.7、8.2.4、8.2.6 时均未成功。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- Lupovis 记录的 _sw_rpc 植入体针对 Linux 和 macOS（部分 Windows 路径），通过修补 Node 的 HTTP 服务器使任何以 /_sw_rpc 结尾的 POST 被当作 JavaScript 执行；它仅驻留内存、忽略 SIGINT/SIGTERM/SIGHUP，并在 HTTP 响应中回传结果，无出站命令服务器。 〔1 · How It Is Being Exploited〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- 主机侧最清晰的信号是运行 Vite 的 node 进程启动 /bin/sh -c；在 Linux 和 macOS 上应关注 node .../vite 作为 /bin/sh -c 的父进程，尤其是其后跟随 whoami、hostname、curl、sudo 或 docker run --privileged，Windows 上 Unit 42 观察到 cmd.exe、certutil 和 PowerShell 下载。 〔1 · How to Spot Exploitation Attempts〕&lt;br/&gt;- Lupovis 列出的 _sw_rpc 套件初始探测包括来自陌生地址的 GET /、/@vite/client、/package.json 和 /.well-known/appspecific/com.chrome.devtools.json；感染进程对无害检查会返回 RCE_B64:YWxpdmU=，干净进程返回 Vite 正常页面或404。 〔1 · How to Spot Exploitation Attempts〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 修复并未移除对 import.meta.glob 和 new Worker 选项的 new Function 求值步骤，也未禁止以 --host 暴露开发服务器；它只消除了注入，因此仍应停止对外暴露开发服务器或将其置于 VPN/认证代理之后。 〔1 · What the Fix Changes〕&lt;br/&gt;- 若脆弱服务器曾可达，应视为已失陷：用 kill -9 停止开发服务器（Lupovis 植入体忽略 Ctrl+C 和温和信号且仅驻留内存），升级后再启动，并轮换 AI 编码工具、SSH 密钥、云与 Kubernetes 凭据、GitHub 令牌及 .env 和进程环境中的密钥。 〔1〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- Vite 在2026年12月8日至14日当周有3.17亿次 npm 下载，其中63.8%属于公告所列范围，但这是上限：Vite 8.1 至 8.3 取决于 Rolldown 版本，且下载量不等于运行中的服务器数量。 〔1 · Who Is Exposed〕&lt;br/&gt;- StepSecurity 未在野观察到所列指标，未下载样本也未验证哈希；网络指标来自 Unit 42 和 Lupovis 的报告，且 Lupovis 套件不产生出站连接，其流量只能作为入站请求被看到。 〔1 · Indicators of Compromise〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. Step Security Blog · Vite CVE-2026-140097: Dev Server Flaw Lets Attackers Run Code and Steal Developer Credentials&lt;br/&gt;   https://www.stepsecurity.io/blog/vite-cve-2026-140097-dev-server-rce&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">report--793d5164-f357-5f6f-89c0-3e99a3e700ca</guid>
-      <title>CISA将VMware vCenter和ONLYOFFICE严重漏洞列入KEV目录</title>
-      <link>https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html</link>
-      <pubDate>Wed, 16 Dec 2026 16:48:03 GMT</pubDate>
-      <category>c:threat-intel</category>
-      <category>source:the-hacker-news</category>
-      <category>archive-analysis</category>
-      <category>daily-analysis</category>
-      <category>priority-high</category>
-      <category>rss-sec-stix</category>
-      <category>vulnerability</category>
-      <category>t:cloud</category>
-      <category>t:vulnerability</category>
-      <description>&lt;p&gt;CISA将影响VMware vCenter和ONLYOFFICE Workspace的两个严重漏洞列入已知被利用漏洞（KEV）目录， citing evidence of active exploitation。CVE-2026-123903（CVSS 9.8）是vCenter Server目录服务（vmdir）中的认证不当漏洞，未认证远程攻击者可绕过认证并执行未授权特权目录操作，可能创建管理员账户并访问敏感vCenter SSO信息。CVE-2026-142119（CVSS 9.8）是ONLYOFFICE Workspace中数据真实性验证不足漏洞，影响运行在Mono上的Linux部署，未认证远程攻击者可以ONLYOFFICE服务权限执行任意命令。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;两个CVSS 9.8的严重漏洞已被实际利用，且CISA已列入KEV目录，要求联邦机构限期修复，对企业环境同样构成高风险。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 立即为VMware vCenter和ONLYOFFICE Workspace打补丁&lt;br/&gt;- 监控vCenter目录服务和ONLYOFFICE的异常认证或命令执行活动&lt;br/&gt;- 审查管理员账户创建记录和敏感SSO信息访问日志&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 美国网络安全和基础设施安全局（CISA）于周二将影响 VMware vCenter 和 ONLYOFFICE Workspace 的两个严重漏洞加入已知被利用漏洞（KEV）目录，理由是存在活跃利用的证据。 〔1〕&lt;br/&gt;- Barricade Cyber Solutions 表示，它在 2026 年 10 月初作为事件响应工作的一部分调查一次实时入侵时发现了 CVE-2026-142119。 〔1 · CVE-2026-142119 Exploited as Zero-Day〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 安全研究员 Eric J. Taylor 称，12.9.0 之前的 ONLYOFFICE Community Server 版本在 Mono 上运行时存在预认证远程代码执行漏洞，而 Mono 是 Linux 和官方 Docker 镜像的默认运行时。 〔1 · CVE-2026-142119 Exploited as Zero-Day〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- CVE-2026-123903 是继 CVE-2026-123890（CVSS 9.8）之后第二个遭到活跃利用的 VMware vCenter 漏洞；谷歌披露后者在 2026 年 9 月初被疑似中国关联的网络间谍组织 Armory Castle 作为零日漏洞利用。 〔1 · vCenter Flaw Exploited in AI-Assisted Attack〕&lt;br/&gt;- Taylor 解释称，随附的 Web.config 关闭了 ASP.NET ViewState 消息认证（enableViewStateMac=&amp;#x27;false&amp;#x27;）且未定义 machineKey；Microsoft .NET Framework 4.5.2 及更高版本会忽略该设置并强制签名，而 Mono 会遵循该设置。 〔1 · CVE-2026-142119 Exploited as Zero-Day〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- Hive Pro 称，攻击者利用公开的概念验证代码，在不到一秒内获得了对日本那台暴露在互联网上、未打补丁的 vCenter 设备的 vCenter Single Sign-On 目录的未认证管理员权限。 〔1 · vCenter Flaw Exploited in AI-Assisted Attack〕&lt;br/&gt;- 据 Hive Pro 描述，攻击者在 69 秒内植入了一个持久化的恶意管理员账户，导出了整个 SSO 目录，并提取了身份提供者的 SAML 令牌签名私钥，从而能够伪造 Golden SAML 令牌，这种访问在打补丁和重置密码后仍然存在。 〔1 · vCenter Flaw Exploited in AI-Assisted Attack〕&lt;br/&gt;- 攻击者据称创建了一个名为“Service Monitor”（svcmon）的新目录用户以混入合法服务账户，并将其加入内置 Administrators 组，从而继承系统配置和许可管理角色。 〔1 · vCenter Flaw Exploited in AI-Assisted Attack〕&lt;br/&gt;- 攻击者随后使用该账户自己的密码登录，以便在设备针对该漏洞打补丁后仍能维持访问。 〔1 · vCenter Flaw Exploited in AI-Assisted Attack〕&lt;br/&gt;- 攻击者通过同一 LDAP 会话导出了整个 SSO 目录，提取了超过 1,500 条记录，包括用户、组、服务主体、访问控制列表、证书、身份提供者、依赖方设置和产品许可密钥。 〔1 · vCenter Flaw Exploited in AI-Assisted Attack〕&lt;br/&gt;- 攻击者还尝试通过 vSphere Client、REST API 和设备管理界面（VAMI）获得实际操作控制，但 Hive Pro 称这些尝试未成功，因为设备的时钟和后端服务已经损坏。 〔1 · vCenter Flaw Exploited in AI-Assisted Attack〕&lt;br/&gt;- Hive Pro 补充称，针对 root 和 svcmon 账户的实时 SSH 密码猜测也失败了，攻击者还准备了进一步获取 shell 访问和重新指向身份提供者的脚本。 〔1 · vCenter Flaw Exploited in AI-Assisted Attack〕&lt;br/&gt;- 未认证攻击者可利用这一差异向“/Auth.aspx”等 WebForms 页面发送特制的 __VIEWSTATE 值，由于该值使用 BinaryFormatter 反序列化，最终以 ONLYOFFICE 应用用户的身份执行命令。 〔1 · CVE-2026-142119 Exploited as Zero-Day〕&lt;br/&gt;- 在 Barricade Cyber Solutions 检测到的攻击中，威胁行为者先对暴露在互联网上的 ONLYOFFICE Community Server 12.8.0.1971 实例进行指纹识别，探测一个较旧的漏洞（CVE-2023-34939，CVSS 9.8），随后利用该漏洞写入测试文件和 Web shell。 〔1 · CVE-2026-142119 Exploited as Zero-Day〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 建议联邦文职行政部门（FCEB）机构在 2026 年 12 月 18 日前应用必要修复，以保护其网络免受该威胁。 〔1 · CVE-2026-142119 Exploited as Zero-Day〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 文章提到微软强调 BinaryFormatter 的安全风险并敦促用户改用更安全的替代方案，2024 年 2 月宣布计划在 .NET 9 中移除 BinaryFormatter，同时提供通过标志选择启用以保持向后兼容。 〔1 · CVE-2026-142119 Exploited as Zero-Day〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. The Hacker News · CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks&lt;br/&gt;   https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">report--46e7342d-09d4-5416-9620-4fe94d440b10</guid>
-      <title>CISA警告勒索软件团伙正利用VMware认证绕过漏洞</title>
-      <link>https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks</link>
-      <pubDate>Wed, 16 Dec 2026 16:48:03 GMT</pubDate>
-      <category>c:threat-intel</category>
-      <category>source:bleepingcomputer</category>
-      <category>archive-analysis</category>
-      <category>daily-analysis</category>
-      <category>priority-critical</category>
-      <category>rss-sec-stix</category>
-      <category>vulnerability</category>
-      <category>t:malware</category>
-      <category>t:ransomware</category>
-      <category>t:vulnerability</category>
-      <description>&lt;p&gt;CISA警告称，勒索软件团伙正在积极利用VMware Tools认证绕过漏洞（CVE-2023-20867）。该漏洞存在于vgauth模块，攻击者需具备ESXi root权限方可利用。此前，一个中国网络间谍组织（Mandiant追踪为UNC3886）曾将其与vCenter Server严重漏洞（CVE-2023-34048）串联，用于权限提升、文件收集和窃取敏感文档，并在ESXi主机上部署VirtualPita和VirtualPie后门。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;该漏洞已被勒索软件团伙实际利用，且CISA已将其列入KEV目录，对使用VMware ESXi和vCenter的企业构成直接威胁。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 立即为VMware ESXi和vCenter Server打补丁，修复CVE-2023-20867和CVE-2023-34048&lt;br/&gt;- 限制对ESXi主机的root访问权限，并监控异常认证尝试&lt;br/&gt;- 检查ESXi主机是否存在VirtualPita或VirtualPie后门迹象&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 2023年6月，VMware发布补丁修复vgauth模块中的认证绕过漏洞CVE-2023-20867，并说明完全失陷的ESXi主机可迫使VMware Tools无法认证主机到客户机的操作，从而影响客户虚拟机的机密性和完整性。 〔1 · Summary〕&lt;br/&gt;- 2023年6月，CISA将该漏洞加入已知被利用漏洞（KEV）目录，并要求联邦机构在三周内应用补丁或停止使用该产品。 〔1 · Summary〕&lt;br/&gt;- 2026年12月15日（周二），CISA更新其活跃利用漏洞列表，称CVE-2023-20867已知被用于勒索软件活动，但未提供这些攻击的更多细节。 〔1 · Tagged as exploited in ransomware attacks〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 该漏洞位于VMware Tools的vgauth模块，仅能被已获得ESXi root访问权限的攻击者利用；完全失陷的ESXi主机可影响客户虚拟机的机密性和完整性。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- Mandiant追踪的中国网络间谍组织UNC3886自至少2021年末起，在零日攻击中将该漏洞与vCenter Server严重漏洞CVE-2023-34048串联利用，以提升权限、收集文件并窃取客户虚拟机中的敏感文档。 〔1 · Summary〕&lt;br/&gt;- 在同一攻击活动中，威胁行为者入侵受害者的vCenter服务器，并在ESXi主机上部署VirtualPita和VirtualPie后门。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- CISA建议按照厂商说明应用缓解措施、遵循BOD 22-01对云服务的指导，或在无可用缓解措施时停止使用该产品。 〔1 · Tagged as exploited in ransomware attacks〕&lt;br/&gt;- CISA指出此类漏洞是恶意网络行为者的常见攻击向量，对联邦企业构成重大风险。 〔1 · Tagged as exploited in ransomware attacks〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- CISA仅将CVE-2023-20867标记为已知被用于勒索软件活动，未披露具体攻击细节，因此无法从该公告确认受影响组织、勒索软件家族或攻击规模。 〔1 · Tagged as exploited in ransomware attacks〕&lt;br/&gt;- 报道提到2026年9月CISA曾警告勒索软件团伙加入利用vCenter漏洞CVE-2026-59310的攻击，以及2026年11月Broadcom修复被中国关联黑客自2026年9月起零日利用的vCenter认证绕过漏洞CVE-2026-123890，但这些是其他漏洞，不能直接作为CVE-2023-20867被勒索软件利用的证据。 〔1 · Tagged as exploited in ransomware attacks〕&lt;br/&gt;- 自2021年11月以来，CISA已将37个VMware漏洞标记为在野利用，其中12个被勒索软件团伙滥用；这一统计涵盖多个漏洞，不能单独说明CVE-2023-20867的利用情况。 〔1 · Tagged as exploited in ransomware attacks〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. BleepingComputer · CISA: Ransomware gangs now exploiting VMware auth bypass flaw&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks&lt;/p&gt;</description>
     </item>
     <item>
       <guid isPermaLink="false">report--e48f3732-43e2-5979-9e3a-193ac5453132</guid>
