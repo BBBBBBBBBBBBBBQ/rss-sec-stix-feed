@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--20b11f91-806d-5b2c-8349-702872a2ce59",
+  "id": "bundle--6b36089f-00a6-5112-9980-de04f97ca5ae",
   "objects": [
     {
       "type": "attack-pattern",
@@ -19664,7 +19664,7 @@
       "id": "report--6c2211f7-5d05-5995-b5cd-61538a5daff6",
       "name": "DigiCert 购物车遭信用卡窃取器攻击，Barnes & Noble 亦受影响",
       "published": "2026-12-27T16:47:52.000Z",
-      "description": "Sansec 发现 DigiCert 购物车中存在 QuickFetch 信用卡窃取器。Barnes & Noble 在前一天通过供应商脚本遭到类似攻击。\n\n影响\n知名证书颁发机构 DigiCert 的购物车被植入 QuickFetch 信用卡窃取器，供应链脚本风险值得关注。\n\n防御建议\n- 检查网站第三方脚本和供应商脚本的完整性。\n- 对支付页面实施内容安全策略和脚本监控。",
+      "description": "Sansec 发现 DigiCert 购物车中存在 QuickFetch 信用卡窃取器。Barnes & Noble 在前一天通过供应商脚本遭到类似攻击。\n\n影响\n知名证书颁发机构 DigiCert 的购物车被植入 QuickFetch 信用卡窃取器，供应链脚本风险值得关注。\n\n防御建议\n- 检查网站第三方脚本和供应商脚本的完整性。\n- 对支付页面实施内容安全策略和脚本监控。\n\n### 时间线\n\n- 安全公司 Sansec 于周二披露，在 DigiCert 的购物车中发现信用卡窃取器；该窃取器在购物者点击付款时触发，收集卡号、有效期、CVV 以及姓名、地址、电话和邮箱。 〔1 · Summary〕\n- Barnes & Noble 在 DigiCert 事件前一天遭到攻击，攻击者篡改了其网站上运行的一个脚本；Sansec 将两起事件都归因于 QuickFetch 组织。 〔1 · Summary〕\n\n### 影响范围\n\n- DigiCert 使用 TransPerfect 的 OneLink 网站翻译服务，该服务为每个客户保存可携带自定义 JavaScript 的设置文件并在客户网站上运行；攻击者通过这一供应商入口植入代码。 〔1 · How the Skimmer Got Onto DigiCert’s Cart〕\n- QuickFetch 在 DigiCert 的 OneLink 设置文件中为所有语言版本添加了代码；Sansec 检查了另外 77 家 OneLink 客户的设置文件，均未发现异常，表明这不是广撒网式攻击。 〔1 · How the Skimmer Got Onto DigiCert’s Cart〕\n- Barnes & Noble 事件的薄弱环节是隐私软件公司 Clarip；12 月 21 日（周一），攻击者修改了 Clarip 托管的两段脚本，分别影响 Barnes & Noble、SparkNotes、Paper Source 以及 Music & Arts、Musician’s Friend。 〔1 · What Happened at Barnes & Noble〕\n- QuickFetch 至少自 6 月起活跃，最初针对 72 家小型在线商店（多在意大利和法国），到 10 月转向更大品牌，常通过篡改供应商托管的文件实施攻击。 〔1〕\n- Fandango 已告知客户，10 月 8 日至 11 日期间在其结账页面输入的卡信息可能已泄露；Gap 在 12 月初被发现结账主机文件中有额外代码，Sansec 于 12 月 22 日检查时该代码已消失。 〔1〕\n- Lowe’s 的恶意代码于 12 月 15 日在其自有 CDN 的文件中存在约九个半小时；Report URI 在实时结账页面下测试订单，观察到窃取器发送了测试卡信息。 〔1〕\n- 12 月 23 日，Sansec 确认澳大利亚时尚零售商 Supré 和家具店 Homary 也遭窃取器攻击，分别通过分析服务 SkyGlue 和广告公司 Preciso 托管的脚本；该组织还篡改了主题公园运营商 Xcaret 使用的 Preciso 脚本。 〔1〕\n\n### 归因与依据\n\n- Sansec 在包括 DigiCert 和 Fandango 在内的大多数攻击中发现相同的加密密钥，并通过共享服务器和相隔数秒注册的域名匹配其他攻击，以此将事件归因于 QuickFetch。 〔1〕\n- 攻击者注册控制域名仅比 Barnes & Noble 脚本被修改早 41 秒，显示行动迅速；Report URI 创始人 Scott Helme 当天在 X 上表示发现 Clarip 的 CDN 正在提供窃取器。 〔1 · What Happened at Barnes & Noble〕\n\n### 检测线索\n\n- 攻击者的服务器仅向 DigiCert 购物车页面的访客提供下一阶段代码，其他访客得到空文件；窃取器通过 WebRTC 传输，窃取的数据加密后也经同一方式回传。 〔1 · How the Skimmer Got Onto DigiCert’s Cart〕\n- 由于 WebRTC 流量不是普通网页请求，仅监控请求的工具无法看到，且网站内容安全策略中的 connect-src 规则也无法阻止，这使窃取行为更难被发现。 〔1 · How the Skimmer Got Onto DigiCert’s Cart〕\n\n### 响应与修复\n\n- Clarip 托管的两段脚本均在 12 月 21 日当天被清理；Sansec 未说明是否有 Barnes & Noble 购物者丢失卡信息。 〔1 · What Happened at Barnes & Noble〕\n- 截至 12 月 24 日，DigiCert、TransPerfect 和 Clarip 均未发表公开声明；Sansec 的报告未说明受影响买家数量、代码何时被加入购物车以及是否已被移除。 〔1 · What DigiCert Has Not Said Yet〕\n\n### 证据局限\n\n- DigiCert 窃取器连接的控制域名与 Barnes & Noble 事件相同，该域名仅在 12 月 21 日注册，但这不能排除更早的活动；DigiCert 网站还曾在 12 月 17 日加载被篡改的 UserWay 无障碍小部件，Sansec 将另一起攻击也关联到 QuickFetch。 〔1 · What DigiCert Has Not Said Yet〕\n- 该窃取器事件与 DigiCert 今年秋季报告的数据泄露是分开的；后者涉及有人读取内部业务系统上的归档客户记录，DigiCert 称其证书系统未受影响。 〔1 · What DigiCert Has Not Said Yet〕\n\n### 研判来源\n\n1. Security – Cyber Kendra · DigiCert Shopping Cart Hit by Credit Card Skimmer, Barnes & Noble Also Targeted\n   https://www.cyberkendra.com/2026/12/digicert-cart-card-skimmer-quickfetch.html",
       "lang": "zh",
       "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
       "report_types": [
@@ -19673,6 +19673,7 @@
       "labels": [
         "c:threat-intel",
         "source:cyberkendra-security",
+        "archive-analysis",
         "daily-analysis",
         "other",
         "priority-medium",
@@ -19689,7 +19690,7 @@
       ],
       "spec_version": "2.1",
       "created": "2026-12-27T16:47:52.000Z",
-      "modified": "2026-12-27T16:47:52.000Z"
+      "modified": "2026-12-30T16:48:24.000Z"
     },
     {
       "type": "report",
@@ -20139,7 +20140,7 @@
       "id": "report--8c9709f5-e422-52c3-9403-1da50f34c474",
       "name": "Anacron 后门影响 Ubuntu 26.10 和 Debian Testing",
       "published": "2026-12-27T16:47:52.000Z",
-      "description": "CVE-2026-159651 是 anacron 2.3-46 至 2.3-53 版本中的 root 后门。Google 发现该后门随 Ubuntu 26.10 和 Debian Testing 分发。建议检查系统是否受影响并采取缓解措施。\n\n影响\nLinux 发行版中广泛使用的 anacron 组件存在 root 后门，影响 Ubuntu 和 Debian 系统，需立即排查。\n\n防御建议\n- 检查 Ubuntu 和 Debian 系统上的 anacron 版本是否在受影响范围内。\n- 升级到修复版本或应用官方补丁。",
+      "description": "CVE-2026-159651 是 anacron 2.3-46 至 2.3-53 版本中的 root 后门。Google 发现该后门随 Ubuntu 26.10 和 Debian Testing 分发。建议检查系统是否受影响并采取缓解措施。\n\n影响\nLinux 发行版中广泛使用的 anacron 组件存在 root 后门，影响 Ubuntu 和 Debian 系统，需立即排查。\n\n防御建议\n- 检查 Ubuntu 和 Debian 系统上的 anacron 版本是否在受影响范围内。\n- 升级到修复版本或应用官方补丁。\n\n### 时间线\n\n- Google 安全团队于周四披露 anacron 后门，该后门可在 Ubuntu 26.10 和 Debian testing 上以 root 身份运行隐藏的攻击者程序。 〔1 · Summary〕\n- 2025 年 11 月，化名 Henri P 的人提交 Debian bug 1120956，抱怨 anacron 无法检测计划脚本是否被篡改；同一名字被列为添加该检查的补丁作者，该补丁随 2.3-46 版本于 2025 年 12 月 18 日发布。 〔1 · How the Anacron Backdoor Got Into Debian〕\n\n### 影响范围\n\n- 该后门编号为 CVE-2026-159651，CVSS 评分 7.0，自 2025 年 12 月起存在于 Debian 的 anacron 包中，影响版本 2.3-46 至 2.3-53。 〔1 · Summary〕\n- Debian stable 和 Ubuntu 26.04 LTS 不受影响；Ubuntu 26.10 用户暴露风险最高，因为桌面版默认安装 anacron，且截至 12 月 25 日修复仍在准备中。 〔1 · Summary〕\n- Ubuntu 26.10 搭载含后门的 2.3-50ubuntu1 包，Ubuntu 27.04 每日桌面构建也列出同一版本；Ubuntu 26.04 LTS 及更早版本安全。 〔1 · Which Linux Distributions Are Affected〕\n- 截至 12 月 24 日，Debian testing（代号 forky）仍列出 2.3-53；Debian 13 “trixie” 为 2.3-43、Debian 12 “bookworm” 为 2.3-36，均在后门加入前发布。 〔1 · Which Linux Distributions Are Affected〕\n- Raspbian testing 也携带 2.3-53，安全公司 ForeThreat 还在 Kali Linux 的滚动包中发现了隐藏字符串。 〔1 · Which Linux Distributions Are Affected〕\n\n### 归因与依据\n\n- 该功能实现了其宣称的脚本篡改检测，但同时带入后门，包在 Google 仔细审查前已携带两者历经八个版本；该变更如何通过审查尚未解释，Henri P 身份背后是谁也未确定。 〔1 · How the Anacron Backdoor Got Into Debian〕\n- 安全研究员 Michal Zalewski 认为作者可能是情报机构，有“非常具体的需求”，也不排除有人只是想给 Debian 制造麻烦；两种推测均未获证实。 〔1〕\n\n### 检测线索\n\n- 新增代码在作业哈希无效时显示帮助信息，其中的示例哈希即触发条件；对 Ubuntu 源码包中该字符串解码后，包含攻击者文件的 SHA-256 指纹。 〔1 · How the Hidden Root Job Works〕\n- 匹配后 anacron 会向触发文件添加邮件头，使其不再为 4,096 字节，基于大小的搜索可能漏检；研究员 Shmulik Cohen 分享了查找 anacron 留下文本的命令。 〔1 · What Ubuntu and Debian Users Should Do〕\n\n### 响应与修复\n\n- Debian 已在 unstable 分支的 2.3-53.1 版本中移除恶意代码；Google 在审计 Debian 包时发现后门，并在公开前一天报告给 Debian 项目。 〔1 · Summary〕\n- Ubuntu 开发者 Dimitri Ledkov 表示已为开发系列上传修复，26.10 的更新即将推出。 〔1 · Which Linux Distributions Are Affected〕\n- Debian unstable 用户应立即升级到 2.3-53.1，Debian testing 和 Ubuntu 26.10 用户应在修复包到达后安装；未见 Debian 或 Ubuntu 列出临时缓解措施，ForeThreat 建议在不需要时移除 anacron。 〔1 · What Ubuntu and Debian Users Should Do〕\n\n### 证据局限\n\n- 尚无公开证据表明后门已被利用，截至发稿 CISA 未将 CVE-2026-159651 列为已利用；该后门无法直接经网络触达，攻击者需先有办法在机器上放置文件并持有匹配指纹的文件。 〔1〕\n- 无人公布匹配指纹的文件，其用途未知；Google 怀疑它是更大载荷的小型加载器，研究人员通过替换为无害测试命令的指纹确认了 root 访问。 〔1 · How the Hidden Root Job Works〕\n- 检测到匹配意味着机器应被视为已失陷，但结果为空并非安全证明，因为攻击者事后可删除文件。 〔1 · What Ubuntu and Debian Users Should Do〕\n\n### 研判来源\n\n1. Security – Cyber Kendra · Google Finds Root Backdoor in Anacron Shipped With Ubuntu 26.10 and Debian Testing\n   https://www.cyberkendra.com/2026/12/anacron-backdoor-cve-2026-159651.html",
       "lang": "zh",
       "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
       "report_types": [
@@ -20148,6 +20149,7 @@
       "labels": [
         "c:threat-intel",
         "source:cyberkendra-security",
+        "archive-analysis",
         "daily-analysis",
         "priority-high",
         "rss-sec-stix",
@@ -20167,7 +20169,7 @@
       ],
       "spec_version": "2.1",
       "created": "2026-12-27T16:47:52.000Z",
-      "modified": "2026-12-27T16:47:52.000Z"
+      "modified": "2026-12-30T16:48:24.000Z"
     },
     {
       "type": "report",
@@ -22709,7 +22711,7 @@
       "id": "report--f2b5f97d-62a3-5db4-852b-bf35440e1f00",
       "name": "iPhone AirDrop 零点击攻击利用 Apple TLS 漏洞，已在 iOS 27.3.1 修复",
       "published": "2026-12-27T16:47:52.000Z",
-      "description": "CVE-2026-114015 允许攻击者通过 AirDrop 冒充用户自己的设备，在无需点击的情况下入侵 iPhone。该漏洞已在 iOS 27.3.1 中修复，建议立即更新。\n\n影响\n零点击攻击可让攻击者冒充用户设备通过 AirDrop 入侵 iPhone，无需用户交互，风险极高。\n\n防御建议\n- 立即将 iPhone 更新至 iOS 27.3.1 或更高版本。\n- 在无法更新时，考虑暂时关闭 AirDrop 或限制为仅联系人。",
+      "description": "CVE-2026-114015 允许攻击者通过 AirDrop 冒充用户自己的设备，在无需点击的情况下入侵 iPhone。该漏洞已在 iOS 27.3.1 中修复，建议立即更新。\n\n影响\n零点击攻击可让攻击者冒充用户设备通过 AirDrop 入侵 iPhone，无需用户交互，风险极高。\n\n防御建议\n- 立即将 iPhone 更新至 iOS 27.3.1 或更高版本。\n- 在无法更新时，考虑暂时关闭 AirDrop 或限制为仅联系人。\n\n### 时间线\n\n- 安全公司 Calif 于周四披露一起通过 AirDrop 接管 iPhone 18 Pro 的零点击攻击，所用缺陷 Apple 在三天前已修复。 〔1 · Summary〕\n- Apple 于 12 月 21 日在 iOS 27.3.1 中修复该缺陷，同时为 iPad、Mac、Apple Watch、Apple TV、Vision Pro 和 HomePod 发布更新。 〔1 · Summary〕\n\n### 影响范围\n\n- 攻击利用 CVE-2026-114015（证书校验缺陷，CVSS 8.1）：在 Calif 的演示中，一台笔记本向运行 iOS 27.3 的手机发送特制 PDF，手机接收并打开文件后即被攻陷，机主无需任何点击。 〔1 · Summary〕\n- AirDrop 的“仅限联系人”设置（登录 iCloud 用户的默认选项）无法阻止该攻击。 〔1 · Summary〕\n- Calif 的完整接管演示仅在 iPhone 上进行，未说明屏幕是否必须解锁，也未测试 Apple 在 iOS 27 中新增的 AirDrop 连接方式。 〔1〕\n\n### 归因与依据\n\n- Calif 并未发现原始缺陷；Apple 将发现归功于 Substrate，后续报告来自 OpenAI Codex Security 的 Jeffrey Crowell、Anthropic Research 的 Tyler Nighswander 和 Katherine Joan Leaver。 〔1〕\n\n### 响应与修复\n\n- 旧硬件有各自的修复版本：iPhone XS、XS Max 和 XR 获得 iOS 18.7.13，旧款 iPad 按型号获得 iPadOS 26.7.5、18.7.13 或 17.7.12，Mac 应升级至 macOS Golden Gate 27.3.1、Tahoe 26.7.5、Sequoia 15.8.5 或 Sonoma 14.8.10。 〔1〕\n- 更新并未关闭所有入口：Calif 由研究员 Stefan Esser 撰写的文章描述了第二种在完全修补的 iPhone 上仍有效的 AirDrop 攻击，并称另有一个未修补的 AirDrop 缺陷正在向 Apple 报告。 〔1 · Summary〕\n\n### 证据局限\n\n- 截至 12 月 25 日，Apple 和 Calif 均未报告利用 CVE-2026-114015 的真实攻击；Calif 只分享了演示视频而未提供利用代码，文章撰写时也未见公开 PoC。 〔1〕\n- Calif 在完整接管中使用了另外三个自有利用（分别攻破 PDF 查看器、逃逸其沙箱和接管内核），但未公布细节，也未说明 Apple 是否已修复它们。 〔1 · How the AirDrop Zero-Click Attack Works〕\n\n### 研判来源\n\n1. Security – Cyber Kendra · iPhone AirDrop Zero-Click Attack Uses Apple TLS Flaw Patched in iOS 27.3.1\n   https://www.cyberkendra.com/2026/12/cve-2026-114015-airdrop-zero-click-iphone.html",
       "lang": "zh",
       "created_by_ref": "identity--363a81b1-bdc1-58a4-aa6a-c8803905a782",
       "report_types": [
@@ -22718,6 +22720,7 @@
       "labels": [
         "c:threat-intel",
         "source:cyberkendra-security",
+        "archive-analysis",
         "daily-analysis",
         "priority-high",
         "rss-sec-stix",
@@ -22726,7 +22729,8 @@
       ],
       "object_refs": [
         "identity--7b46b8c6-c0d2-5abf-935a-dc85b6f291ca",
-        "vulnerability--892db273-9bf8-5ba0-9d97-9313a0638541"
+        "vulnerability--892db273-9bf8-5ba0-9d97-9313a0638541",
+        "vulnerability--c1464063-3494-580f-9752-9e4d710ecbda"
       ],
       "external_references": [
         {
@@ -22736,7 +22740,7 @@
       ],
       "spec_version": "2.1",
       "created": "2026-12-27T16:47:52.000Z",
-      "modified": "2026-12-27T16:47:52.000Z"
+      "modified": "2026-12-30T16:48:24.000Z"
     },
     {
       "type": "report",
