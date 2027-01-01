@@ -6,6 +6,102 @@
     <language>zh-CN</language>
     <description>公开来源的中文威胁情报报告、检测线索与厂商指标。</description>
     <item>
+      <guid isPermaLink="false">report--d439e78e-e6b4-5795-85a4-47720f8981d7</guid>
+      <title>Zapier数据泄露暴露客户记录，API密钥和访问令牌可能受影响</title>
+      <link>https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html</link>
+      <pubDate>Fri, 01 Jan 2027 16:47:47 GMT</pubDate>
+      <category>c:threat-intel</category>
+      <category>source:the-hacker-news</category>
+      <category>archive-analysis</category>
+      <category>daily-analysis</category>
+      <category>priority-medium</category>
+      <category>rss-sec-stix</category>
+      <category>vulnerability</category>
+      <category>t:cloud</category>
+      <category>t:credential-theft</category>
+      <category>t:vulnerability</category>
+      <description>&lt;p&gt;Zapier披露了一起涉及客户记录和配置数据的安全事件。未经授权的第三方使用Zapier团队成员账户访问其分析工具Looker，并滥用现有权限在2026年3月30日至7月27日期间查询客户记录和Zap配置数据。Zapier未披露账户如何被入侵。作为响应，Zapier已禁用受损访问、撤销相关会话、加强认证控制以强制SSO和MFA，并发布凭据清理工具帮助受影响客户识别和轮换可能暴露的凭据。目前尚不清楚受影响用户数量，但Zapier表示凭据暴露取决于配置，如果API密钥、Bearer令牌、授权头或Webhook步骤中的密码被存储，用户应将其视为可能已暴露。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;攻击者利用Zapier团队成员账户访问分析工具Looker并查询客户记录和Zap配置数据，可能暴露API密钥、Bearer令牌和Webhook密码。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 使用Zapier凭据清理工具识别并轮换可能暴露的API密钥和令牌&lt;br/&gt;- 审查Zap配置中存储的Webhook密码和授权头&lt;br/&gt;- 强制启用SSO和MFA，审计Looker访问日志&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- Zapier 披露，未授权第三方使用一名 Zapier 团队成员的账户访问其分析工具 Looker，并滥用既有权限查询客户记录和 Zap 配置数据，时间跨度为 2026 年 3 月 30 日至 7 月 27 日。公司未说明该账户是如何被攻陷的。 〔1〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- Zapier 表示，凭据是否暴露取决于配置方式：若 API 密钥、bearer 令牌、授权头或密码被直接写入 Webhooks 步骤、Code by Zapier 步骤（含 StoreClient 工具）或 URL，而非使用 Zapier 的安全凭据存储功能，则应视为可能已暴露。 〔1〕&lt;br/&gt;- Zapier 称，通过标准 App Connections（包括官方应用集成、API by Zapier 和私有应用）存储的凭据没有证据显示受到此次泄露影响；除非同一凭据也被直接写入 Zap 步骤，否则用户无需采取行动。 〔1〕&lt;br/&gt;- Zapier 还表示，此次事件未导致客户记录或 Zap 执行过程中处理的载荷被未授权访问，攻击者也没有直接登录个别客户的 Zapier 账户。 〔1〕&lt;br/&gt;- 调查还发现涉及客户姓名、电子邮件地址、哈希密码（非可读密码）以及部分客户支持工单内容的未授权查询；Zapier 表示仍在确定这些记录的确切范围。 〔1〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- Zapier 已禁用被攻陷的访问权限、撤销相关会话、强化认证控制以强制实施单点登录（SSO）和多因素认证（MFA），并发布凭据清理工具，帮助受影响客户识别和轮换可能暴露的凭据。 〔1〕&lt;br/&gt;- Zapier 建议客户使用凭据清理工具定位并替换明文凭据，轮换和撤销直接写入 Zap 步骤的凭据，并将凭据存放在标准 App Connections 中。 〔1〕&lt;br/&gt;- Zapier 建议客户审计已轮换凭据所涉服务的第三方活动日志，检查是否存在异常 API 调用或未授权访问，并在 Zapier 账户上启用 MFA。 〔1〕&lt;br/&gt;- Zapier 表示正在通知可能将凭据直接写入 Zap 步骤的受影响组织。 〔1〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 目前尚不清楚受影响用户的数量；Zapier 表示无法确认哪些具体值被保留或使用，因此建议将直接写入 Zap 步骤的任何凭据都视为已暴露。 〔1〕&lt;br/&gt;- Zapier 未披露团队成员账户被攻陷的方式，也未说明攻击者身份或归因依据。 〔1〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. The Hacker News · Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens&lt;br/&gt;   https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html&lt;/p&gt;</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">report--817050aa-aa51-5a9d-b1fc-43ef5cefd40a</guid>
+      <title>Foxit确认Admin Console遭跨租户授权漏洞攻击，敦促Entra用户撤销应用密钥</title>
+      <link>https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html</link>
+      <pubDate>Fri, 01 Jan 2027 16:47:47 GMT</pubDate>
+      <category>c:threat-intel</category>
+      <category>source:the-hacker-news</category>
+      <category>archive-analysis</category>
+      <category>daily-analysis</category>
+      <category>priority-high</category>
+      <category>rss-sec-stix</category>
+      <category>vulnerability</category>
+      <category>t:credential-theft</category>
+      <category>t:vulnerability</category>
+      <description>&lt;p&gt;Foxit披露其系统（包括Foxit Admin Console）遭到协同网络攻击，此前有报告称大量恶意登录Foxit PDF SSO应用。攻击者利用了Foxit Admin Console中的跨租户授权漏洞，访问了某些客户集成设置和凭据。Foxit已发布紧急热修复，但该热修复不会撤销现有凭据，要求Admin Console客户检查来自IP地址149.88.98[.]71的未授权登录，撤销为Foxit SSO/目录同步创建的应用注册客户端密钥及任何不再使用的旧Foxit密钥，并暂停目录同步。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;攻击者利用跨租户授权漏洞访问客户集成设置和凭据，可能影响使用Foxit SSO/目录同步的Microsoft Entra环境，需紧急撤销密钥。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 检查来自149.88.98[.]71的未授权登录记录&lt;br/&gt;- 撤销Foxit SSO/目录同步应用注册的客户端密钥及旧密钥&lt;br/&gt;- 暂停目录同步，在确认安全前不要添加新密钥&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- Foxit 公布的事件时间线显示，与本次事件相关的首次未授权活动迹象可追溯至 2026 年 11 月 24 日；2026 年 12 月 29 日太平洋时间下午 2:52，Foxit Admin Console 检测到异常活动。 〔1〕&lt;br/&gt;- Huntress 报告称，2026 年 12 月 31 日 07:18 至 07:34 UTC，单一地址使用客户端密钥登录了 100 个不同租户中的 Foxit 应用，16 分钟内共 591 次登录。 〔1〕&lt;br/&gt;- Huntress 描述攻击分两阶段进行：07:18 至 07:26 UTC 先为每个租户请求一次 Microsoft Graph 令牌以测试密钥；07:27 至 07:34 UTC 对密钥有效的租户请求 Azure Resource Manager、Key Vault、Storage、Cognitive Services、Machine Learning 和 Exchange Online 的令牌。 〔1〕&lt;br/&gt;- 2026 年 12 月 31 日，Foxit 表示已封禁攻击中使用的已知 IP 地址并开始通知客户；当时受影响用户数量尚不清楚。 〔1〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- Foxit 确认攻击者利用了 Foxit Admin Console 中的跨租户授权漏洞，访问了部分客户的集成设置和凭据。 〔1〕&lt;br/&gt;- Foxit 还观察到针对 Microsoft Entra ID 应用的未授权登录，并表示仍在调查哪些客户受影响、还访问了哪些数据，以及其他集成或 Foxit 系统是否受影响。 〔1〕&lt;br/&gt;- Foxit 指出，暴露的客户端密钥可能允许通过 Microsoft Graph 访问目录信息，具体取决于应用权限；若应用仅持有目录读取权限，可能暴露的是用户和组列表等目录数据，而 Azure 角色或邮件权限则需要全面调查。 〔1〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- Foxit 建议检查来自 IP 地址 149.88.98[.]71 的未授权登录。 〔1〕&lt;br/&gt;- Foxit 建议审查该应用在 12 月 31 日的 Entra 审计日志和 Microsoft Graph 活动日志，若应用持有 Azure 角色还应查看 Azure 活动日志，寻找数据访问、新凭据或权限变更。 〔1〕&lt;br/&gt;- Huntress 表示，截至目前在其客户环境中已观察到 400 次尝试和 237 次成功登录。 〔1〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- Foxit 表示正在控制事件、监控生产系统并调查完整范围，同时已为 Foxit Admin Console 漏洞发布紧急热修复。 〔1〕&lt;br/&gt;- Foxit 指出热修复不会撤销现有凭据，因此 Admin Console 客户需自行撤销为 Foxit SSO/目录同步创建的应用注册上的客户端密钥，以及任何不再使用的旧 Foxit 密钥。 〔1〕&lt;br/&gt;- Foxit 要求客户暂停目录同步，并在另行通知前不要添加新密钥；同时审查应用权限和活动，并在保留期到期前导出和保存审计与登录日志。 〔1〕&lt;br/&gt;- Foxit 说明删除密钥会停止目录同步，但基于指针的 SSO 登录仍会继续工作，除非用户同时禁用企业应用。 〔1〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- Foxit 表示仍在调查受影响客户、被访问的其他数据以及其他集成或系统是否受影响，且受影响用户数量尚不清楚。 〔1〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. The Hacker News · Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets&lt;br/&gt;   https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html&lt;/p&gt;</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">report--7b4be514-56ee-53e1-ae9a-7eb1687d7c4e</guid>
+      <title>CISA将HaloPSA认证绕过漏洞列入KEV，要求联邦机构1月3日前修复</title>
+      <link>https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html</link>
+      <pubDate>Fri, 01 Jan 2027 16:47:47 GMT</pubDate>
+      <category>c:threat-intel</category>
+      <category>source:the-hacker-news</category>
+      <category>archive-analysis</category>
+      <category>daily-analysis</category>
+      <category>priority-critical</category>
+      <category>rss-sec-stix</category>
+      <category>vulnerability</category>
+      <category>t:vulnerability</category>
+      <description>&lt;p&gt;CISA确认威胁行为者正在积极利用HaloPSA平台新修补的安全漏洞CVE-2026-160777（CVSS v4评分9.3，代号Halo2Shell），并将其加入已知被利用漏洞目录，要求联邦机构在2027年1月3日前应用修复。该漏洞存在于/api/Tickets端点，允许未认证攻击者访问受信任的工单导入功能并以HaloPSA数据库登录身份执行攻击者控制的SQL操作。Halo Service Solutions已确认部分未修补的自托管实例遭到利用。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;CVSS 9.3的认证绕过漏洞已被确认在野利用，可创建管理员API应用、重置管理员密码和删除工单，联邦机构面临强制修复期限。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 立即检查HaloPSA实例版本并应用最新补丁&lt;br/&gt;- 审计/api/Tickets端点的异常访问日志，排查未授权管理员API应用或密码重置&lt;br/&gt;- 限制对HaloPSA管理接口的网络暴露，启用强认证和监控&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- CISA于周四将CVE-2026-160777（CVSS v4评分9.3，代号Halo2Shell）列入已知被利用漏洞（KEV）目录，并要求联邦机构在2027年1月3日前完成修复。 〔1〕&lt;br/&gt;- 威胁情报公司Lupovis表示，其在2026年12月2日至4日期间观察到一名威胁行为者针对单个Halo租户，利用HaloPSA的工单创建功能，时间远早于Halo2Shell细节公开。 〔1〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- CISA确认威胁行为者正在积极利用HaloPSA平台中新近修复的安全缺陷。 〔1〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- CISA指出，该漏洞可被用于创建管理员API应用、重置管理员密码以及删除工单。 〔1〕&lt;br/&gt;- Halo表示，相关托管实例的客户向公司报告了事件，公司将其作为独立案件处理；该事件通过匿名工单创建生成测试工单，随后该功能在该实例上被关闭。 〔1〕&lt;br/&gt;- Halo称未发现有效令牌、管理员访问或客户数据访问的证据，且该事件未使用已公开的漏洞，因此将其与本次事件分开处理并已启动调查。 〔1〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- Halo已临时下线试用实例，并禁用匿名和未认证功能，同时继续推进加固工作。 〔1〕&lt;br/&gt;- Halo建议所有客户为代理启用单点登录或多因素认证，并审查API应用，移除未使用的应用，确保其仅使用必要权限。 〔1〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- Lupovis观察到的针对单个Halo租户的活动与Halo2Shell漏洞利用是否相关尚不明确，Halo将其作为独立案件处理，且未发现使用已公开漏洞的证据。 〔1〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. The Hacker News · CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation&lt;br/&gt;   https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html&lt;/p&gt;</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">report--2f47c23f-852f-5eb5-b117-03b9b4cd3d23</guid>
+      <title>ZeroTier披露疑似零日漏洞导致的入侵，建议用户重建网络</title>
+      <link>https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html</link>
+      <pubDate>Fri, 01 Jan 2027 16:47:47 GMT</pubDate>
+      <category>c:threat-intel</category>
+      <category>source:the-hacker-news</category>
+      <category>archive-analysis</category>
+      <category>daily-analysis</category>
+      <category>priority-high</category>
+      <category>rss-sec-stix</category>
+      <category>vulnerability</category>
+      <category>t:credential-theft</category>
+      <category>t:vulnerability</category>
+      <description>&lt;p&gt;ZeroTier披露了一起入侵事件，攻击者利用其Legacy Central平台中疑似零日漏洞获得系统未授权访问。事件发生在2026年12月18日至22日，针对内部网络、数据库、有限账单数据以及可能包括代码仓库。ZeroTier已轮换所有凭据和安全密钥、修补漏洞、部署新服务器并加强安全监控，但未披露漏洞性质。调查发现攻击者可能访问了ZeroTier托管的控制器密钥，这些密钥可被武器化以修改用户网络配置，包括向用户ZeroTier网络添加未授权设备。ZeroTier表示无法确认这些密钥是否被访问，也没有证据表明已发生。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;攻击者可能获取ZeroTier托管的控制器密钥，从而修改用户网络配置并添加未授权设备，影响依赖ZeroTier虚拟网络的企业。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 按照ZeroTier建议重建网络并轮换控制器密钥&lt;br/&gt;- 审计ZeroTier网络配置和设备列表，排查未授权设备&lt;br/&gt;- 监控与ZeroTier相关的异常登录和配置变更&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- ZeroTier 披露其系统遭到未授权访问，攻击者据称利用了 Legacy Central 平台中一个疑似零日漏洞。该披露由 The Hacker News 于 2026 年 12 月 31 日报道。 〔1〕&lt;br/&gt;- ZeroTier 表示事件发生在 2026 年 12 月 18 日至 22 日之间，针对其内部网络、数据库、有限的账单数据，并可能涉及代码仓库。 〔1〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 调查期间，ZeroTier 判断攻击者可能访问了由 ZeroTier 托管的控制器密钥，这些密钥可被用于修改用户网络配置，包括向用户的 ZeroTier 网络添加未授权设备。 〔1〕&lt;br/&gt;- ZeroTier 确认以下产品和服务不受影响：ZeroTier 托管的根服务器、自托管控制器、ZeroTier One 软件与协议、ZeroTier Quantum，以及通过 ZeroTier 网络传输的加密流量。 〔1〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- ZeroTier 建议客户监控账户中的异常活动，并审计是否存在未识别的设备、管理员或网络设置。 〔1〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 作为应对，ZeroTier 轮换了所有凭据和安全密钥，修补了该漏洞，部署了新服务器并加强了安全监控，但未披露漏洞的具体性质。 〔1〕&lt;br/&gt;- 出于谨慎，ZeroTier 建议客户重建 ZeroTier 网络并迁移所有设备。 〔1〕&lt;br/&gt;- ZeroTier 还建议客户重置当前的多因素认证（MFA）设置并重新注册。 〔1〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- ZeroTier 在更新中表示无法确认这些密钥是否被访问，也没有证据表明此类访问已经发生，但正在监控相关活动迹象。 〔1〕&lt;br/&gt;- ZeroTier 表示正在直接联系数据可能受影响的客户，但未透露可能受此次入侵影响的用户数量。 〔1〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. The Hacker News · ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks&lt;br/&gt;   https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html&lt;/p&gt;</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">report--1eb4007c-6b1a-5905-96a2-80e544589485</guid>
+      <title>PyPI和npm上出现冒充MCP服务器的恶意包，针对开发者加密钱包</title>
+      <link>https://www.stepsecurity.io/blog/malicious-mcp-packages-pypi-two-wallet-stealer-campaigns</link>
+      <pubDate>Fri, 01 Jan 2027 16:47:47 GMT</pubDate>
+      <category>c:threat-intel</category>
+      <category>source:stepsecurity</category>
+      <category>archive-analysis</category>
+      <category>daily-analysis</category>
+      <category>priority-high</category>
+      <category>rss-sec-stix</category>
+      <category>supply-chain</category>
+      <category>t:credential-theft</category>
+      <category>t:malware</category>
+      <category>t:supply-chain</category>
+      <description>&lt;p&gt;StepSecurity报告称，2026年12月29日至31日期间，两场活动向PyPI和npm发布了23个冒充模型上下文协议（MCP）服务器的恶意包，均针对开发者机器上的加密钱包。MCP服务器是AI编码代理启动的插件，以开发者权限在本地运行。第一场“kit”活动复制真实MCP服务器，使用mcp-git-kit（PyPI）和mcp-filesystem-kit（npm）等名称，加载包会启动捆绑的原生二进制文件并下载名为walletstealer的第二阶段载荷。第二场“wallet”活动发布metamask-mcp和coinbase-mcp等虚假钱包服务器，通过Python载荷窃取钱包信息。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;48小时内两场活动发布23个恶意包，冒充MCP服务器在开发者机器上运行并窃取加密钱包，供应链攻击直接针对AI开发工具链。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 检查开发环境是否安装了相关恶意包并立即卸载&lt;br/&gt;- 轮换可能暴露的加密钱包密钥和开发者凭据&lt;br/&gt;- 对MCP服务器包实施来源验证和依赖审计&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 2026年12月29日17:42至18:00（UTC），名为“kit”的活动在PyPI和npm上发布冒充MCP服务器的恶意包；同日18:54，npm下架了其中四个包。 〔1 · Attack Timeline〕&lt;br/&gt;- 钱包活动分四波发布：第一波在12月30日19:08至19:14，第二波在23:14至23:15，第三波在12月31日00:47至00:56，第四波在02:11至02:51（均为UTC）。 〔1 · Attack Timeline〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 两起活动在48小时内共发布23个恶意包：kit活动8个包、20个版本，钱包活动15个包、25个版本且全部位于PyPI。 〔1 · Summary〕&lt;br/&gt;- kit活动在PyPI上以mcp-git-kit、mcp-fetch-kit、mcp-time-kit、mcp-duckduckgo-kit等名称冒充真实MCP服务器，在npm上以mcp-everything-kit、mcp-filesystem-kit、mcp-memory-kit、mcp-sequential-thinking-kit等名称冒充官方参考服务器。 〔1 · Overview〕&lt;br/&gt;- 钱包活动发布metamask-mcp、coinbase-mcp等假冒钱包服务器，其Python载荷窃取钱包文件和开发者凭据，且多数版本可替换剪贴板中的加密货币地址。 〔1 · Overview〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- 报告未发现两起活动之间存在共享代码、域名或发布者，因此将其视为两个独立活动。 〔1 · Overview〕&lt;br/&gt;- 钱包活动前两波以“MCP Toolworks”名义发布，第三、四波以“EVM Tooling”名义发布；前三波共享相同的三个替换钱包地址，第三、四波共享同一外传主题，代码结构贯穿四波，报告据此判断为同一操作者使用两个发布者名称。 〔1 · How the Wallet Campaign Works〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- kit活动的PyPI包在__init__.py顶部仅增加一行导入，npm包在dist/index.js第二行导入compat.js，从而在服务器启动时拉起随包附带的原生二进制；该二进制从vendor/loaders/按操作系统和处理器选择文件并以分离方式启动，丢弃全部输入输出并静默忽略错误。 〔1 · A copy of a real server with one extra import〕&lt;br/&gt;- 钱包活动各波触发方式不同：第一波在安装或导入时立即运行，第二波在MCP服务器启动且距首次启动满两天、主机不像CI或分析系统时才运行，第三波将载荷压缩并以base64编码后运行时执行，第四波从ntfy.sh主题远程读取文件列表和钱包地址。 〔1 · How the trigger changed between waves〕&lt;br/&gt;- 钱包活动第一至三波收集比特币、以太坊、Solana、Electrum、Monero、Exodus、Atomic钱包文件、浏览器钱包扩展数据、SSH密钥、AWS与Google Cloud凭据、.npmrc、.pypirc、.netrc、Git凭据、.env文件、shell历史及名称含KEY、SECRET、TOKEN、MNEMONIC或SEED的环境变量，压缩编码后分片上传至ntfy.sh主题；剪贴板循环约每秒读取一次并替换以太坊、比特币或Monero地址。 〔1 · What it collects〕&lt;br/&gt;- kit活动在macOS、Linux、Windows上留下SystemUtility、AppleCoreServices等路径的持久化文件，钱包活动留下autostart、LaunchAgents、注册表Run键及~/.cache/.mcp-w/等痕迹；若coreservicesd、system-utility或svchost.exe已存在于对应路径，启动器不再动作，提示可能已有更早感染。 〔1 · Files and persistence〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 报告最后检查时，PyPI已移除或隔离相关包，npm已下架相关包，但报告强调这不会清理已安装这些包的机器。 〔1 · The Compromised Packages〕&lt;br/&gt;- 报告建议将安装过相关包的机器视为已失陷：断网后用干净设备将资金转入新钱包和新助记词，轮换SSH密钥、云凭据、Git/npm/PyPI令牌及.env和环境变量中的密钥，并重建机器，因为kit活动第二阶段未被分析，仅删除已知文件可能不够。 〔1 · Recovery Steps〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 报告未获取或分析kit活动的第二阶段，仅凭其文件名判断用途，无法确定它读取哪些钱包或数据。 〔1 · The binary is a downloader〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. Step Security Blog · Malicious MCP Packages on PyPI and npm: Two Wallet Stealer Campaigns Within 48 Hours&lt;br/&gt;   https://www.stepsecurity.io/blog/malicious-mcp-packages-pypi-two-wallet-stealer-campaigns&lt;/p&gt;</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">report--015cdf81-1bf9-5f08-9771-c1078abddd78</guid>
+      <title>新iOS漏洞利用工具包d0wnp0ur针对WebKit漏洞窃取会话Cookie</title>
+      <link>https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies</link>
+      <pubDate>Fri, 01 Jan 2027 16:47:47 GMT</pubDate>
+      <category>c:threat-intel</category>
+      <category>source:bleepingcomputer</category>
+      <category>archive-analysis</category>
+      <category>daily-analysis</category>
+      <category>priority-high</category>
+      <category>rss-sec-stix</category>
+      <category>vulnerability</category>
+      <category>t:vulnerability</category>
+      <description>&lt;p&gt;Report URI发现名为d0wnp0ur的新iOS 27漏洞利用工具包正部署在被入侵网站上，针对存在漏洞的iPhone窃取会话Cookie并劫持在线账户。该工具包针对CVE-2026-132519，这是Apple于12月14日随iOS 27.3发布修补的WebKit漏洞。12月27日一名安全研究员发布了该漏洞的有效利用代码，攻击者在大约14小时内将其加入利用工具包。iVerify技术分析显示，攻击者将公开的iOS利用代码与先前发现的DarkSword iOS利用工具包组件结合。攻击者在55小时内对恶意代码进行了至少449次修改。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;攻击者迅速将公开利用代码武器化，在55小时内进行449次修改，针对iOS 27设备窃取会话Cookie并劫持在线账户。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 确保iPhone设备升级至iOS 27.3或更高版本&lt;br/&gt;- 监控被入侵网站上的恶意JavaScript注入和异常重定向&lt;br/&gt;- 对高价值账户启用会话保护，检测Cookie异常使用&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 2026年12月14日，苹果通过发布iOS 27.3修复了WebKit漏洞CVE-2026-132519，该漏洞正是d0wnp0ur利用工具包的目标。 〔1 · Summary〕&lt;br/&gt;- 2026年12月27日，一名安全研究员公开了该漏洞的可工作利用代码，攻击者在大约14小时内将其加入利用工具包。 〔1 · Summary〕&lt;br/&gt;- 2026年12月28日，Report URI在伪装成运行iOS 27的iPhone的网络爬虫被投递恶意JavaScript时发现了该利用工具包。 〔1 · Summary〕&lt;br/&gt;- 2026年12月28日至30日期间，攻击者持续开发并测试恶意代码，在55小时内至少进行了449次修改，单小时最多达40次。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 恶意JavaScript根据访问者的iOS版本加载额外代码，针对运行iOS 27.0至27.2.1的设备；在存在漏洞的设备上仅访问被入侵网站即可触发攻击，无需用户进一步交互。 〔1 · Summary〕&lt;br/&gt;- iVerify表示，许多分发该利用工具包的网站是土耳其语流媒体站点，表明土耳其用户可能是主要目标；该工具包还出现在一个流行的阿拉伯语成人视频网站上。 〔1 · Summary〕&lt;br/&gt;- 攻击者直接入侵了少量据信流量较低的网站来测试利用工具包；Report URI创始人Scott Helme称这看起来是小规模测试，攻击者仅感染少量站点并在真实设备/访客上测试和更新。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- iVerify的技术分析显示，攻击者将公开的iOS利用代码与先前发现的DarkSword iOS利用工具包的组件结合使用。 〔1 · Summary〕&lt;br/&gt;- iVerify以中等置信度评估攻击者讲土耳其语，并以较低置信度认为其位于土耳其；研究人员认为攻击最可能是出于经济动机，而非商业或国家支持的间谍软件活动。 〔1 · Summary〕&lt;br/&gt;- iVerify威胁情报负责人Austin Larsen表示，10月攻击者的域名曾托管销售Gmail会话Cookie的商店，这与工具包对Cookie的关注相符；目前没有迹象指向间谍软件供应商或国家支持组织。 〔1 · Summary〕&lt;br/&gt;- iVerify认为攻击者很可能使用AI工具帮助开发利用工具包，因为开发速度很快；Austin Larsen称此类工作过去需要更多时间和技能。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- 多个版本的利用工具包曾尝试访问浏览历史、保存的密码、剪贴板内容、屏幕录制及其他敏感数据，但攻击者似乎主要对窃取Safari会话Cookie感兴趣。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- iVerify建议用户将设备更新至iOS或iPadOS 27.3.1或更高版本；无法升级至iPadOS 27的旧款iPad应安装iPadOS 26.7.4或更高版本。 〔1 · Summary〕&lt;br/&gt;- Report URI表示继续监控利用工具包的开发，已通知苹果并报告了恶意基础设施；研究人员还上线了d0wnp0ur.com供iPhone和iPad用户检查设备是否易受攻击。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 在实验室测试中，iVerify成功演示该利用工具包可访问虚拟和物理iPhone上的文件，稍作修改后还能提取Safari Cookie；但研究人员尚未确认实验室测试之外的任何成功入侵。 〔1 · Summary〕&lt;br/&gt;- d0wnp0ur.com检查网站仅判断设备是否运行易受攻击的软件版本，无法确定设备此前是否已被入侵。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. BleepingComputer · New iOS exploit kit &amp;quot;d0wnp0ur&amp;quot; targets iPhones to steal session cookies&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies&lt;/p&gt;</description>
+    </item>
+    <item>
       <guid isPermaLink="false">report--f2511f74-06ea-5c7d-b315-dda6e6ae34c4</guid>
       <title>Apache 软件基金会因公开 Syncope 演示环境遭入侵，备份与凭据被访问</title>
       <link>https://www.cyberkendra.com/2026/12/apache-software-foundation-breach-syncope.html</link>
@@ -1537,154 +1633,6 @@
       <category>t:ransomware</category>
       <category>t:vulnerability</category>
       <description>&lt;p&gt;Sophos MDR发现同一周内同一批服务器上存在两类威胁行为者。手动入侵者先尝试NemesIIS利用未成功，随后通过泄露的域账户和针对自定义Web应用的SQL注入获得访问并多次返回；次日早晨，使用至少四种利用工具的NemesIIS利用者开始在两台Web服务器上运行代码，但止步于侦察。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;事件显示NemesIIS（CVE-2026-142748）利用活动与通过泄露域账户和SQL注入的手动入侵者并存，后者更具持续性。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 排查IIS服务器上的NemesIIS利用痕迹与侦察行为&lt;br/&gt;- 审查域账户异常登录及自定义Web应用SQL注入&lt;br/&gt;- 对同一主机上的多源活动进行关联分析&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- Sophos MDR 在同一周内于同一批服务器上发现两类威胁活动：手动入侵者先尝试利用 NemesIIS 但未成功，随后通过被盗域账户和针对自定义 Web 应用的 SQL 注入获得访问权限；次日早晨，使用至少四种利用工具的 NemesIIS 利用者开始在两台 Web 服务器上执行代码，但止步于侦察。 〔1 · Summary〕&lt;br/&gt;- 手动入侵者在第 1 天 15:16 UTC 发起约 14,000 次请求的漏洞扫描，16:13 UTC 使用有效域账户通过 curl 登录自定义报价请求应用，17:51–18:06 UTC 发送 360 次 NemesIIS 利用请求但均未成功，20:51 UTC 转向 SQL 注入。 〔1〕&lt;br/&gt;- 第 2 天 16:24 UTC，SQL Server 的 xp_cmdshell 被启用，九分钟后开始以 SQL Server 服务账户身份执行命令；第 6 天攻击者改用 GET 请求，使 IIS 日志得以显示注入载荷。 〔1〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- NemesIIS 是 IIS 托管的 .NET Framework ASP.NET 中的未认证远程代码执行漏洞，微软于 2026 年 12 月 8 日的 .NET Framework 更新中修复；利用会使 IIS 工作进程 w3wp.exe 编译并运行攻击者代码，首个可见迹象通常是 w3wp.exe 下出现一批 vbc.exe 编译。 〔1 · Background〕&lt;br/&gt;- 一周内 IIS 日志显示至少 25 个 IP 地址使用至少四种工具发起 NemesIIS 请求；其中七个来源触发托管 ConnectWise PSA 的服务器上的 IIS 工作进程以 SYSTEM 身份编译并运行代码，首个观察到的利用编译始于第 2 天 07:22 UTC。 〔1〕&lt;br/&gt;- 手动入侵者以 SQL Server 为据点，在第 2–4 天通过 xp_cmdshell 在一台服务器上运行超过 2,700 条命令，并部署 Python 远程访问工具、经修改 Deno 运行时运行的 JavaScript 加载器以及 Java 进程管理器。 〔1〕&lt;br/&gt;- 第 7 天攻击者通过未受监控设备返回，在 Web 服务器上部署便携式 QEMU 和 1 GB 虚拟磁盘 dwglo.db，虚拟机内运行 Alpine Linux、sing-box 代理和反向 SSH 隧道，将 Web 服务器端口 32147 转发至虚拟机 SSH 服务。 〔1 · Inside the virtual machine〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- Sophos 通过将进程日志中每次利用编译和命令的时间戳与当时在途的 IIS 请求匹配，确认所有观察到的 NemesIIS 利用编译和命令均来自机会主义利用者，而手动入侵者第 1 天的 360 次 NemesIIS 尝试均在代码运行前失败。 〔1〕&lt;br/&gt;- 手动入侵者第 1–7 天的活动被归为同一行为者，依据包括三个 IP 使用相同 curl 构建、同一被盗域账户及后来的域控制器计算机账户、重复出现的工作站名、同一套 Python/Java/JavaScript 工具和共享云载荷桶。 〔1〕&lt;br/&gt;- Sophos 指出无法排除利用者访问配置秘密并共享的可能，但日志没有证据；手动入侵者在任何成功的 NemesIIS 利用之前就已持有有效凭据，且 12 月 9 日至 17 日 NemesIIS 案例中 46% 的主机出现多组行为重叠，多反映无关行为者反复利用同一批暴露服务器。 〔1〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- SQL 注入通过未参数化的查询实现，攻击者利用 OPENROWSET 以另一 SQL 登录名打开第二连接并运行 xp_cmdshell；相关配置弱点包括混合模式认证、拥有 sysadmin 权限且多年未改密码的 SQL 登录、启用的 xp_cmdshell 和即席分布式查询，以及以域账户运行的 SQL Server 服务。 〔1 · How the SQL injection worked〕&lt;br/&gt;- 狩猎线索包括：从用户配置文件、ProgramData 或临时文件夹以 SYSTEM 运行的 QEMU 二进制；含 hostfwd= 或 -netdev user 的命令行；以浏览器或更新程序命名但动作并非真实浏览器路径的计划任务；工作站名与源 IP 真实主机名不符的登录；以及 IIS 查询字符串中的 UNION ALL SELECT、OPENROWSET、xp_cmdshell 或 IS_SRVROLEMEMBER。 〔1 · Hunting guidance〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- Sophos MDR 开启事件、隔离受影响服务器，并与目标组织合作重置凭据、两次轮换 KRBTGT 账户、修补易受攻击系统并封锁已识别基础设施；服务器修补后，所有额外 NemesIIS 尝试均返回 HTTP 400。 〔1〕&lt;br/&gt;- 第 7 天 10:47 UTC QEMU 检测触发案件，ARCH-NemesIIS 于 10:49 UTC 接手，在 35 分钟内重建虚拟机部署、标记凭据滥用，并于 11:22 UTC 隔离服务器并通知目标组织，切断了已使用 34 分钟的隧道。 〔1 · How our AI agent caught the tunnel〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 调查发现九台设备在事件开始时未受 Sophos 监控，包括三台域控制器和第 7 天返回所用的两台设备；其中一台 Web 服务器的 Sophos 代理已在六个月前被移除，导致无法生成端点告警、记录运行内容或通过 MDR 隔离。 〔1〕&lt;br/&gt;- 分析人员修正了 AI 代理的两项发现：虚拟机暂存时间并非数天前而是第 7 天到达，远程桌面会话来源也并非受 MDR 监控的设备；此外，攻击者如何获得特权 SQL 登录密码尚未确认，尽管同一 Web 服务器上五个其他应用在 web.config 中以明文保存 SQL Server 密码。 〔1 · How our AI agent caught the tunnel〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. Sophos Blogs · The NemesIIS case that wasn’t: how a hands-on intruder hid among the exploiters&lt;br/&gt;   https://www.sophos.com/en-us/blog/the-nemesiis-case-that-wasnt&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">report--e50df0af-b517-5aa9-8605-214a68bce70a</guid>
-      <title>Barracuda ESG零日漏洞遭命令注入利用，CISA列入KEV</title>
-      <link>https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html</link>
-      <pubDate>Fri, 18 Dec 2026 16:47:48 GMT</pubDate>
-      <category>c:threat-intel</category>
-      <category>source:bleepingcomputer</category>
-      <category>source:the-hacker-news</category>
-      <category>archive-analysis</category>
-      <category>daily-analysis</category>
-      <category>priority-critical</category>
-      <category>rss-sec-stix</category>
-      <category>vulnerability</category>
-      <category>t:cloud</category>
-      <category>t:vulnerability</category>
-      <description>&lt;p&gt;Barracuda Networks修复了Email Security Gateway（ESG）的命令注入漏洞CVE-2026-151754，该漏洞由Mandiant报告，允许未授权攻击者以ESG web worker身份注入操作系统命令，攻击针对缺乏认证的邮件日志相关Web端点。修复版本为9.4.0.033，Barracuda警告攻击者已利用该漏洞攻击未修补设备。CISA同时将Barracuda ESG、PingAM和Drupal Core的漏洞加入KEV目录。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;零日漏洞已在野利用，攻击者无需认证即可在ESG设备上执行系统命令，且CISA已将其纳入已知被利用漏洞目录。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 立即将ESG升级至9.4.0.033或更高版本&lt;br/&gt;- 检查ESG日志中是否存在异常命令注入或未授权访问&lt;br/&gt;- 限制ESG管理界面暴露范围，并监控相关利用迹象&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- Barracuda 已发布安全补丁修复 Email Security Gateway（ESG）的命令注入漏洞，该漏洞已在攻击中被利用。 〔1 · Summary〕&lt;br/&gt;- 美国网络安全和基础设施安全局（CISA）于周四将该漏洞加入其已知被利用漏洞目录，并要求联邦机构在周日之前完成修补。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 该漏洞编号为 CVE-2026-151754，CVSS 评分为 9.2，属于操作系统命令注入漏洞，未认证的远程攻击者若可访问 Web 界面即可执行任意操作系统命令。 〔2〕&lt;br/&gt;- 受影响的固件版本包括 9.4.x、9.3.x 和 9.2.x，均可通过补丁 BNSF-40690 修复；9.1.x 及更早版本不会发布补丁，需升级至固件 v. 9.4.0.033。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- 该漏洞由 Mandiant 报告，允许无特权威胁行为者以 ESG Web worker 身份注入操作系统命令，攻击针对一个与邮件日志相关且缺乏认证的 Web 端点。 〔1 · Summary〕&lt;br/&gt;- Barracuda 表示已立即启动全面修复流程并发布安全补丁 BNSF-40690，同时确认已识别出影响有限数量 ESG 设备的利用活动。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- Barracuda 建议客户检查设备是否出现异常文件、异常计划任务或设备日志中无法解释的空白，若怀疑设备已被入侵应立即联系支持。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 补丁已自动部署到启用了自动修补的 ESG 设备，Barracuda 要求管理员对尚未运行最新固件的系统尽快手动应用补丁。 〔1 · Summary〕&lt;br/&gt;- 无法立即修补的管理员被建议将 Web 界面访问限制在可信网络，并使用网络访问控制来限制暴露面。 〔1 · Summary〕&lt;br/&gt;- Barracuda 警告应用补丁可防止进一步利用，但不会移除攻击者已在设备上创建的文件或配置更改，并正在联系显示受损迹象的客户。 〔1 · Summary〕&lt;br/&gt;- 联邦民事行政部门（FCEB）机构被建议在 2026 年 12 月 20 日前应用必要补丁，以保护其网络免受潜在安全威胁。 〔2〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. BleepingComputer · New Barracuda ESG vulnerability exploited in zero-day attacks&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks&lt;br/&gt;2. The Hacker News · CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal&lt;br/&gt;   https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">report--9f0a4c6c-80ec-5e79-bc59-ee3a121e6b15</guid>
-      <title>ServiceNow AI平台沙箱逃逸漏洞遭有限利用，可未认证执行代码</title>
-      <link>https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html</link>
-      <pubDate>Fri, 18 Dec 2026 16:47:48 GMT</pubDate>
-      <category>c:threat-intel</category>
-      <category>source:the-hacker-news</category>
-      <category>archive-analysis</category>
-      <category>daily-analysis</category>
-      <category>priority-high</category>
-      <category>rss-sec-stix</category>
-      <category>vulnerability</category>
-      <category>t:cloud</category>
-      <category>t:vulnerability</category>
-      <description>&lt;p&gt;ServiceNow修复了AI平台中的三个安全漏洞，其中CVE-2026-138442（CVSS 9.3）为沙箱逃逸漏洞，可让未认证用户绕过脚本沙箱限制并执行任意代码。ServiceNow表示在修复前检测到该漏洞的有限利用，并已直接通知受影响客户。公司未披露攻击开始时间、受影响组织数量或攻击是否成功。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;该漏洞允许未认证用户绕过脚本沙箱执行任意代码，ServiceNow已确认修复前存在有限利用。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 尽快应用ServiceNow AI平台补丁或升级至已修复版本&lt;br/&gt;- 检查实例中是否存在异常脚本执行或沙箱绕过迹象&lt;br/&gt;- 关注ServiceNow后续披露的受影响范围信息&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 报道日期为2026年12月18日，文章称ServiceNow已发布更新修复AI平台中的三个安全缺陷，其中包括一个可导致受影响实例任意代码执行的关键漏洞。 〔1〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 关键漏洞编号为CVE-2026-138442，CVSS评分为9.3，属于沙箱逃逸缺陷，可使未认证用户绕过脚本沙箱限制并执行任意代码。 〔1〕&lt;br/&gt;- 同一批更新还修复了CVE-2026-133518，CVSS评分为6.9，属于访问控制漏洞，在特定情况下可能使未认证用户创建、修改或删除超出预期范围的实例数据。 〔1〕&lt;br/&gt;- 同一批更新还修复了CVE-2026-129922，CVSS评分为8.7，属于跨站脚本漏洞，在特定情况下可能使未认证用户导致脚本内容在访问受影响页面的另一用户浏览器中执行。 〔1〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- CVE.org上的漏洞描述称，ServiceNow在修复前检测到该漏洞遭到有限利用，并已直接通知被识别为受影响的客户；该描述建议客户尽快应用更新或升级到已修复版本。 〔1〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- ServiceNow已向托管实例部署更新，并将更新提供给合作伙伴和自托管客户。 〔1〕&lt;br/&gt;- Zurich版本列出的修复版本包括Patch 12a W48、Patch 12 W46及更高版本、Patch 12m W46及更高版本、Patch 12a W46及更高版本，以及Patch 13 W46及更高版本。 〔1〕&lt;br/&gt;- Australia版本列出的修复版本包括Patch 5b W48、Patch 5a W46及更高版本、Patch 5b W46及更高版本、Patch 5c、Patch 6 W46及更高版本、Patch 6m W46及更高版本、Patch 7 W46及更高版本、Patch 8 W46及更高版本和Patch 9。 〔1〕&lt;br/&gt;- Brazil版本列出的修复版本包括Patch 2 W46及更高版本和Patch 2m。 〔1〕&lt;br/&gt;- 文章建议自托管客户尽快应用适当更新或升级到已修复版本。 〔1〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- ServiceNow未披露攻击开始时间、受影响组织数量以及这些攻击是否成功，因此无法从公开材料确认实际受害范围或利用结果。 〔1〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. The Hacker News · Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution&lt;br/&gt;   https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">report--9af27413-cc77-58ff-bcd1-381228ea6340</guid>
-      <title>新Rekoobe变种Linux后门在野出现</title>
-      <link>https://securelist.com/new-rekoobe-variant-linux-backdoor/122374</link>
-      <pubDate>Fri, 18 Dec 2026 16:47:48 GMT</pubDate>
-      <category>c:threat-intel</category>
-      <category>source:securelist</category>
-      <category>archive-analysis</category>
-      <category>daily-analysis</category>
-      <category>priority-medium</category>
-      <category>rss-sec-stix</category>
-      <category>vulnerability</category>
-      <category>t:malware</category>
-      <category>t:vulnerability</category>
-      <description>&lt;p&gt;Kaspersky GERT在事件响应中发现一个ELF样本，分析表明其为Rekoobe的新变种，属于基于开源后门Tiny SHell的Linux恶意软件家族。该样本等待攻击者连接其静态配置中指定的端口，允许通过shell与系统交互，并上传和下载文件。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;该后门基于Tiny SHell，可让攻击者通过shell交互并上传下载文件，技术细节和IOC较充分，适合用于Linux主机检测。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 在Linux主机上排查异常ELF样本和可疑监听端口&lt;br/&gt;- 检查与静态配置端口相关的网络连接&lt;br/&gt;- 使用已发布的IOC进行检测&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 卡巴斯基GERT在一次近期事件响应中于Linux系统上发现了一个ELF样本，分析认定其为基于开源后门Tiny SHell的Rekoobe新变种。该样本等待攻击者连接其静态配置中指定的端口，从而提供shell交互及文件上传下载能力。 〔1 · Introduction〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 样本内嵌配置位于两个0x55aa标记之间，共0x200字节，使用固定值0xAA进行XOR解码。解码后得到完整命令行，其中首个词为进程伪装名，-l选项使样本进入监听模式，配置包含协议、监听地址、端口和通信密钥。 〔1 · Embedded configuration〕&lt;br/&gt;- 分析样本的解码配置显示其以iscsistatd为伪装进程名，在TCP 0.0.0.0:35895上监听，并使用一个32字符十六进制密钥保护通信。由于配置中没有远程地址，攻击者需要主动连接受害机器。 〔1 · Embedded configuration〕&lt;br/&gt;- 研究者在野发现多个配置相似的样本，伪装名包括dmisp、rpcbin、picl、nscd、rpcbind、nsc等，部分样本配置了回连地址和端口。由于每个样本使用唯一配置，仅按这些进程名狩猎并不全面。 〔1〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- 报告指出Rekoobe已知被APT31使用，但由于其源自开源软件，其他威胁行为者也可能在攻击中使用。这一归因基于公开威胁情报，报告未提供将本次样本直接绑定到APT31的独立证据。 〔1 · Victimology and attribution〕&lt;br/&gt;- 报告称利用公开威胁情报识别到该恶意软件在若干国家的检测记录，并给出2025–2026年Rekoobe与Tiny SHell样本按国家分布的图表。原文未在正文中列出具体国家名称。 〔1 · Victimology and attribution〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- 样本首次执行时解码配置并调用setenv设置环境变量，随后通过readlink解析/proc/self/exe并以截断后的伪装名重新执行自身。重新执行后，样本用该环境变量内容作为命令行并将其清零，使进程列表中只显示伪装名而无额外参数。 〔1 · Process masquerading〕&lt;br/&gt;- 样本在访问配置前调用函数禁用核心转储：先对RLIMIT_CORE调用getrlimit，再用setrlimit将其设为0，从而阻止可能暴露其行为的core dump生成。 〔1 · Core dumps and SELinux tampering〕&lt;br/&gt;- 样本以root运行且内核版本不以2.4开头时，会在/usr/share下随机选择目录，通过unshare(CLONE_NEWNS)和mount挂载默认256MB的tmpfs，用于隐藏文件系统。 〔1 · Daemonization and hidden tmpfs〕&lt;br/&gt;- 样本在抽象命名空间创建AF_UNIX套接字作为单实例锁，因此磁盘上不会留下锁文件。该套接字名由/var/run/%s.lck格式与程序自身名称组合而成。 〔1 · Daemonization and hidden tmpfs〕&lt;br/&gt;- 样本支持的命令包括收集系统信息、收发文件、流量中继、原始套接字抓包与注入、执行shell或单条命令以及结束会话。执行shell前会构造环境变量，其中HISTFILE=/dev/null且PROMPT_COMMAND为空，以阻止命令被记录。 〔1 · Supported commands〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 报告提供了基于明文字符串和十六进制模式的YARA规则，可同时检测磁盘文件和运行中的进程。报告建议扫描所有运行进程的内存，并提取所发现样本的配置以识别其伪装目标。 〔1 · Detecting and terminating Rekoobe in your environment〕&lt;br/&gt;- 报告指出该样本自身没有持久化机制，建议检查攻击者可能修改的持久化位置，包括crontab、systemd单元文件和RC脚本，并进行事件响应以确定入侵全貌。 〔1〕&lt;br/&gt;- 卡巴斯基产品以HEUR:Backdoor.Linux.Rekoobe.gen、HEUR:Backdoor.Linux.TinyShell.a和HEUR:Trojan.Linux.Agent.gen等判定检测Rekoobe及其变种。 〔1 · Conclusion〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 报告承认其配置提取脚本针对的是本文发布前发现的样本，文章发布后出现的变种可能需要进一步修改脚本才能工作。 〔1 · Similar samples and configuration extraction〕&lt;br/&gt;- 报告强调该样本本身不利用任何漏洞，而是通过隐藏配置、进程名与参数、工作目录并仅响应知晓密钥者来保持隐蔽。因此仅查看进程名或开放端口不足以发现威胁。 〔1 · Conclusion〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. Securelist · A new Rekoobe variant seen in the wild&lt;br/&gt;   https://securelist.com/new-rekoobe-variant-linux-backdoor/122374&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">report--4c8a58c7-5292-5ded-9305-8020478679cf</guid>
-      <title>SonicWall SMA1000认证绕过漏洞遭疑似利用</title>
-      <link>https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html</link>
-      <pubDate>Fri, 18 Dec 2026 16:47:48 GMT</pubDate>
-      <category>c:threat-intel</category>
-      <category>source:bleepingcomputer</category>
-      <category>source:the-hacker-news</category>
-      <category>archive-analysis</category>
-      <category>daily-analysis</category>
-      <category>priority-high</category>
-      <category>rss-sec-stix</category>
-      <category>vulnerability</category>
-      <category>t:vulnerability</category>
-      <description>&lt;p&gt;SonicWall警告SMA 1000系列设备（6210、7210、8200v）管理控制台REST API存在认证绕过漏洞CVE-2026-102255（另一报道编号为CVE-2026-152654），影响12.4.x固件。成功利用可让远程未认证攻击者读取配置、更改安全相关设置，并在SSH可达时接管操作系统。SonicWall称已注意到疑似利用尝试，但客户系统是否受影响尚未确认。修复版本为12.4.3-04052及更高。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;该漏洞可让未认证远程攻击者读取设备配置、更改安全设置，并在SSH可达时控制底层操作系统，SonicWall已报告疑似利用尝试。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 立即升级至12.4.3-04052或更高固件&lt;br/&gt;- 在无法立即升级时限制管理界面访问并阻断SSH暴露&lt;br/&gt;- 审查管理控制台日志中的异常认证或配置变更&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- SonicWall 于 2026 年 12 月 17 日发布安全公告，警告攻击者正针对一个已修复的 SMA1000 认证绕过漏洞进行疑似利用尝试；相关报道日期为 12 月 18 日。 〔1 · Summary〕&lt;br/&gt;- 报道称，2026 年 10 月已有多个网络安全公司将该最高严重性 SMA1000 问题标记为在野利用，但 SonicWall 尚未更新公告确认活跃利用。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 漏洞位于 SMA 1000 系列设备的管理控制台 REST API，影响运行 12.4.3-03670（platform-hotfix）及更早 12.4.x 版本的 6210、7210、8200v 型号。 〔2〕&lt;br/&gt;- SonicWall 表示，运行 12.5.0-03082（platform-hotfix）或更早 12.5.* 版本的 6210、7210、8200v 型号，以及 SMA 100 系列设备不受该问题影响。 〔2〕&lt;br/&gt;- 成功利用可让未认证的远程攻击者读取设备配置并更改安全相关设置；若 SSH 服务可达，攻击者还可能控制底层操作系统。 〔2〕&lt;br/&gt;- Shadowserver 目前追踪到近 400 台暴露在互联网上的 SMA1000 设备，但其中部分可能已修复该漏洞。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- SonicWall 仅确认知悉针对该漏洞的疑似利用尝试，并明确表示影响客户系统的利用尚未得到确认，因此目前不能认定存在已确认的受害者。 〔1 · Summary〕&lt;br/&gt;- 该问题由 Anthropic 技术团队成员 Vlad Stolyarov 发现并报告；报道未给出攻击者身份或归因证据。 〔2〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- SonicWall 建议检查来自管理网络之外的 API 请求，尤其是没有关联管理员登录却成功的请求，以及意外的配置导出。 〔2〕&lt;br/&gt;- 还应检查非管理员所做的 SSH 设置或允许主机列表变更、SSH authorized_keys 中的未知条目，以及来自陌生地址（尤其是 root）的 SSH 登录。 〔2〕&lt;br/&gt;- 其他可疑迹象包括新增或变更的账户、计划任务或启动脚本；这些线索可用于在管理接口曾暴露于互联网时排查失陷。 〔2〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 修复版本为 12.4.3-04052（platform-hotfix）及更高版本；SonicWall 要求运行 12.4.3-03670 及更早 12.4.* 版本的用户立即升级。 〔1 · Summary〕&lt;br/&gt;- 无法立即安装修复版本的管理员应限制管理接口访问、将 SSH 访问限制到特定管理员地址，并阻断入站 SSH 访问。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 两篇报道对同一漏洞给出的编号不一致：一篇称 CVE-2026-102255，另一篇称 CVE-2026-152654（CVSS 9.8），且均未提供可核验的利用样本或受害者证据。 〔2〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. BleepingComputer · SonicWall warns of critical SMA1000 flaw targeted in attacks&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks&lt;br/&gt;2. The Hacker News · SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability&lt;br/&gt;   https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">report--490b11b9-abeb-53ed-ab5f-bebe567717b5</guid>
-      <title>Acronis Backup cPanel插件两个提权漏洞遭有限定向利用</title>
-      <link>https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html</link>
-      <pubDate>Fri, 18 Dec 2026 16:47:48 GMT</pubDate>
-      <category>c:threat-intel</category>
-      <category>source:the-hacker-news</category>
-      <category>archive-analysis</category>
-      <category>daily-analysis</category>
-      <category>priority-medium</category>
-      <category>rss-sec-stix</category>
-      <category>vulnerability</category>
-      <category>t:cloud</category>
-      <category>t:vulnerability</category>
-      <description>&lt;p&gt;Acronis表示攻击者在“有限、定向攻击”中利用了Acronis Backup for cPanel &amp;amp; WHM插件的两个高严重性提权漏洞CVE-2026-152070和CVE-2026-152079，均评为8.8分。CVE-2026-152070源于系统日志收集中的授权不当，CVE-2026-152079为操作系统命令注入。修复版本为1.9.3.1039。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;攻击者已在有限定向攻击中利用两个高严重性提权漏洞，拥有低权限账户的攻击者可借此扩大访问权限。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 将Acronis Backup插件升级至1.9.3.1039&lt;br/&gt;- 审查cPanel/WHM服务器上的低权限账户和异常提权活动&lt;br/&gt;- 限制插件相关接口的访问&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- Acronis本周披露，攻击者已在“有限、定向攻击”中利用cPanel &amp;amp; WHM的Acronis Backup插件另外两个漏洞。 〔1〕&lt;br/&gt;- 这两个漏洞于报道前一日获得公开CVE记录，编号为CVE-2026-152070和CVE-2026-152079，Acronis均评为8.8分；加拿大网络安全中心同日发布警报。 〔1〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 两个漏洞均为高危提权漏洞，攻击者需已持有受影响Linux托管服务器上的低权限账户才能进一步获取访问权限；修复版本为1.9.3.1039。 〔1〕&lt;br/&gt;- CVE-2026-152070源于插件系统日志收集中的授权不当，CVE-2026-152079为操作系统命令注入漏洞。 〔1〕&lt;br/&gt;- 两条CVE记录均将攻击向量归类为本地，要求攻击者已具备服务器访问权限，且仅需低权限、无需他人交互，但未说明具体需要哪类账户；在共享托管环境中，客户通常持有低权限账户，因此该细节很重要。 〔1〕&lt;br/&gt;- 所有低于1.9.3.1039的插件版本均被列为受影响。 〔1〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- Acronis公告称这两个漏洞的利用已在野检测到，但未披露受害者数量、攻击日期、结果及攻击者身份。 〔1〕&lt;br/&gt;- 加拿大网络安全中心援引Acronis称两漏洞在野利用并敦促更新；截至报道当日，CISA尚未将任一漏洞加入KEV目录。 〔1〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- 更新后应检查保护计划是否有意外变更，并查看备份选项中是否配置了未知的前置或后置命令；公告未说明更新是否会移除攻击者已获得的访问权限。 〔1〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 1.9.3分支应更新至1.9.3.1039（HF5），该版本要求Acronis Cyber Cloud服务和保护代理处于C26.11版本。 〔1〕&lt;br/&gt;- 较新的1.9.4分支修复版本仍在准备中，在可用前应降级至已含修复的1.9.3版本。 〔1〕&lt;br/&gt;- 若怀疑遭入侵，公告建议删除现有本地API客户端并重新注册，以更换插件本地API客户端凭据。 〔1〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 这是该插件自9月以来Acronis报告的第三和第四个在野利用漏洞：CVE-2026-87886（文件权限错误导致本地提权，CISA于9月16日加入KEV）和CVE-2026-87887（可暴露敏感信息，12月3日加入KEV，联邦修补期限已于报道前一日到期）。 〔1〕&lt;br/&gt;- 公告或KEV记录均未将这四个漏洞关联到同一攻击者或同一攻击活动。 〔1〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. The Hacker News · Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks&lt;br/&gt;   https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">report--2580c5f2-a8b9-532e-9f3f-d729d174b970</guid>
-      <title>1Password数据泄露溯源：虚假面试植入恶意软件</title>
-      <link>https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview</link>
-      <pubDate>Fri, 18 Dec 2026 16:47:48 GMT</pubDate>
-      <category>c:threat-intel</category>
-      <category>source:bleepingcomputer</category>
-      <category>archive-analysis</category>
-      <category>daily-analysis</category>
-      <category>malware</category>
-      <category>priority-high</category>
-      <category>rss-sec-stix</category>
-      <category>t:credential-theft</category>
-      <category>t:malware</category>
-      <description>&lt;p&gt;1Password表示，11月数据泄露中的攻击者先通过虚假面试感染了一名开发者的个人电脑。攻击者以大型欧洲金融科技公司招聘人员身份在LinkedIn联系该开发者，并邀请其参加“现场编码挑战”；开发者于11月14日下载仓库到个人电脑，其中包含恶意代码。随后攻击者利用被入侵的企业GitHub账户向后端服务部署恶意代码并窃取客户记录，包括姓名、邮箱、账户和用户ID、SRP参数、邀请与恢复令牌等。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;攻击者通过LinkedIn虚假招聘和“现场编码挑战”感染开发者个人电脑，进而利用企业GitHub账户窃取客户数据，社工手法具有可复制性。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 对员工开展针对虚假招聘和编码挑战的社工培训&lt;br/&gt;- 限制个人设备访问企业代码仓库和敏感系统&lt;br/&gt;- 审查GitHub账户的异常登录和代码部署记录&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 1Password 在 11 月下旬披露数据泄露，称攻击者利用员工被入侵的企业 GitHub 账户向公司后端服务部署恶意代码并窃取客户记录。 〔1 · Summary〕&lt;br/&gt;- 1Password 在周四发布的根因分析中称，一名“招聘人员”于 11 月初通过 LinkedIn 联系该开发者，介绍一家大型欧洲金融科技公司的后端职位。 〔1 · Summary〕&lt;br/&gt;- 11 月 14 日，该开发者将仓库下载到个人电脑并完成“实时编码挑战”，该下载同时包含攻击者的恶意代码。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 被窃数据包括客户姓名和电子邮件地址、账户与用户 ID、SRP 协议参数、邀请、配置和账户恢复令牌以及内部账户元数据。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- 1Password 表示攻击者先通过虚假面试在开发者个人电脑上植入恶意软件，随后才发生 11 月的数据窃取。 〔1 · Summary〕&lt;br/&gt;- 调查显示，攻击者利用一条已建立的 SSH 连接从个人设备横向移动到该开发者的 1Password Linux 设备，该设备仅部署了部分安全工具。 〔1 · Summary〕&lt;br/&gt;- 攻击者窃取开发者用于 1Password 内部 GitHub 组织的 GitHub CLI OAuth 令牌，并用其克隆私有仓库、窃取 CI/CD 密钥和 GitHub App 私钥。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- 恶意代码还接管了一条现有路由，该路由返回由服务自身 CDN 密钥签名的 24 小时下载链接，使攻击者可通过 CDN 下载文件而无需直接连接数据库或存储。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 事件响应人员回滚了服务、暂停了被入侵的持续交付工具，并禁用了被入侵账户、撤销了被盗令牌、轮换了所有可能暴露的内部凭据。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 1Password 称该数据无法用于访问账户或保险库数据，未发现利用这些数据进行账户接管的证据，访问日志也未显示攻击者访问或下载了加密客户保险库数据。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. BleepingComputer · 1Password links November security breach to fake job interview&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">report--22ace128-47dd-5aff-a72b-bc6f19ed84ed</guid>
-      <title>NemesIIS漏洞利用升级：从侦察到勒索软件，且存在可绕过补丁的后门</title>
-      <link>https://any.run/cybersecurity-blog/nemesiis-ethersnake-backdoor</link>
-      <pubDate>Fri, 18 Dec 2026 16:47:48 GMT</pubDate>
-      <category>c:threat-intel</category>
-      <category>source:anyrun</category>
-      <category>source:bleepingcomputer</category>
-      <category>source:rapid7</category>
-      <category>archive-analysis</category>
-      <category>daily-analysis</category>
-      <category>priority-critical</category>
-      <category>rss-sec-stix</category>
-      <category>vulnerability</category>
-      <category>t:malware</category>
-      <category>t:ransomware</category>
-      <category>t:vulnerability</category>
-      <description>&lt;p&gt;NemesIIS（CVE-2026-142748）是IIS上经典ASP.NET的严重远程代码执行漏洞，微软已于12月8日发布修复。BleepingComputer报道称，从首次发现利用迹象到尝试加密约22小时，勒索软件已成为有记录的结果。ANY.RUN分析100个沙箱样本后识别出EtherSnake后门，并发现其与EtherRAT可能存在关联，操作者通过以太坊切换命令服务器。Rapid7和CrowdStrike也发布了相关防御与红队内容。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;该漏洞为IIS上ASP.NET的远程代码执行，已观察到从初始利用到加密的完整链条，且攻击者可能留下可存活于补丁之后的后门，仅打补丁不足以恢复安全。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 立即修补所有暴露的IIS服务器，并排查补丁前是否已被入侵&lt;br/&gt;- 检查IIS服务器是否存在EtherSnake后门及异常PowerShell活动&lt;br/&gt;- 对曾暴露的服务器进行取证，确认是否可安全重新上线&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 微软于2026年12月8日发布NemesIIS（CVE-2026-142748）的修复补丁；该漏洞是托管在IIS上的经典ASP.NET/.NET Framework中的严重远程代码执行漏洞，攻击者无需登录即可在受影响服务器上执行代码。 〔1 · What changed after the first NemesIIS reports〕&lt;br/&gt;- ThreatLocker于12月9日发布首份技术报告时，客户环境中观察到的活动多为侦察；此后勒索软件成为已记录的结果。 〔1 · Summary〕&lt;br/&gt;- Huntress于12月12日报告，在有限数量的Windows Server 2012 R2案例中观察到勒索软件紧随漏洞利用之后部署。 〔1 · What changed after the first NemesIIS reports〕&lt;br/&gt;- ANY.RUN在12月10日至11日通过TI Lookup识别出101个与EtherSnake活动相关的沙箱分析，来自24个国家的用户，其中美国占43个。 〔2〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 受影响目标是面向互联网的Microsoft IIS服务器，运行经典ASP.NET；ANY.RUN的行业估计显示MSSP最可能被针对（65%），其次是技术（43%）、教育（30%）、制造（23%）和电信（12%）。 〔2〕&lt;br/&gt;- 在Huntress记录的勒索软件案例中，受影响主机此前已被隔离，随后在勒索软件部署前被恢复上线；这些系统不再接收安全更新，也没有NemesIIS修复。 〔1 · What changed after the first NemesIIS reports〕&lt;br/&gt;- ANY.RUN审查的100个沙箱分析中识别出EtherSnake后门；该后门是Python植入体，从以太坊智能合约读取C2地址，截至2026年12月11日该地址已变更一次。 〔2〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- ANY.RUN以高置信度将12月植入体识别为EtherSnake，依据之一是代码重叠：10月构建的274行代码中有265行以相同顺序出现在12月植入体中。 〔2 · How We Identified EtherSnake〕&lt;br/&gt;- eSentire的独立研究以匹配的SHA-256哈希、以太坊合约和C2域名确认了同一植入体为EtherSnake。 〔2 · How We Identified EtherSnake〕&lt;br/&gt;- ANY.RUN认为EtherSnake很可能是EtherRAT的Python移植版，依据包括11月22日的Python构建与2026年7月至10月的Node.js构建共享同一以太坊合约和钱包，且该Python构建272行代码中有252行出现在本次活动的植入体中。 〔2〕&lt;br/&gt;- Field Effect将启动感染链的命令包装器与NemesIIS漏洞利用关联；ANY.RUN指出该命令以文件形式提交，投递服务器在运行期间未响应，因此支持厂商说法但不能证明命令在IIS服务器上执行。 〔2 · Exploit wrapper〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- ANY.RUN建议在进程创建遥测中查找w3wp.exe启动cmd.exe或powershell.exe且命令行含NEMESIIS的模式，作为疑似漏洞利用的线索。 〔2 · Recommendations for Detecting and Investigating EtherSnake〕&lt;br/&gt;- 植入体暂存线索包括pythonw.exe从%TEMP%\EdgeComponentStaging运行；持久化线索包括名为MicrosoftEdgeUpdateTask后接四位十六进制数字的计划任务，或Startup文件夹中的MicrosoftEdgeUpdate.cmd文件。 〔2 · Recommendations for Detecting and Investigating EtherSnake〕&lt;br/&gt;- C2地址解析线索是单个Python进程在短时间内（如10秒）解析七个以太坊提供者中的四个或更多，并在启动时及约每五分钟重复；由于这些提供者是合法服务，应结合暂存文件夹中的Python进程或Edge主题持久化提高权重。 〔2 · Recommendations for Detecting and Investigating EtherSnake〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- Sophos调查的软件公司中有七台IIS服务器已安装NemesIIS更新但未重启，因此修复尚未生效；仅重启IIS不够。 〔1 · What to verify before restoring public access〕&lt;br/&gt;- 微软指南要求在怀疑遭入侵时替换ASP.NET机器密钥；被盗密钥可使攻击者在服务器打补丁后仍能返回。 〔1 · A patched server isn’t necessarily a clean server〕&lt;br/&gt;- 对于无法打补丁的服务，应保持其不暴露于公网，并迁移到受支持平台；若服务必需，应提供替代访问方式，而不是将未打补丁的服务器恢复原角色。 〔1 · What to verify before restoring public access〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- ANY.RUN的沙箱会话中投递阶段和植入阶段由分析师分别启动，因此记录展示了各阶段行为，但不等于完整端到端自动感染链在真实IIS服务器上被复现。 〔2 · Execution chain〕&lt;br/&gt;- 植入体在IIS应用程序池账户下的行为未被观察到；此外，schtasks调用在中等完整性下返回错误、高完整性下成功，但植入体在两种情况下都记录持久化完成。 〔2 · Installation and persistence〕&lt;br/&gt;- 以太坊合约历史只记录操作者所做的地址变更，不提供受害者数量信息；因此链上数据不能用于估计感染规模。 〔2 · Command-and-control resolution〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. BleepingComputer · NemesIIS exploitation: From reconnaissance to ransomware&lt;br/&gt;   https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware&lt;br/&gt;2. ANY.RUN&amp;#x27;s Cybersecurity Blog · NemesIIS Attacks: EtherSnake Backdoor Can Survive Patching on Microsoft IIS Servers&lt;br/&gt;   https://any.run/cybersecurity-blog/nemesiis-ethersnake-backdoor&lt;br/&gt;3. Rapid7 Cybersecurity Blog · Outpacing a Zero-Day Outbreak: How Continuous Red Teaming Contained the NemesIIS Threat&lt;br/&gt;   https://www.rapid7.com/blog/post/so-outpacing-zero-day-outbreaks-continuous-red-teaming-contained-nemesiis-threat&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">report--1841cc76-8d6f-5e40-8732-d0fa44b29298</guid>
-      <title>Node.js JSON.parse()严重远程代码执行漏洞</title>
-      <link>https://socket.dev/blog/nodejs-json-parse-rce</link>
-      <pubDate>Fri, 18 Dec 2026 16:47:48 GMT</pubDate>
-      <category>c:threat-intel</category>
-      <category>source:socket-dev</category>
-      <category>archive-analysis</category>
-      <category>daily-analysis</category>
-      <category>priority-high</category>
-      <category>rss-sec-stix</category>
-      <category>vulnerability</category>
-      <category>t:vulnerability</category>
-      <description>&lt;p&gt;Node.js项目披露JSON.parse()中的严重漏洞CVE-2026-143945（CVSS 9.8），源于V8引擎的内存损坏问题，允许未认证远程攻击者崩溃应用并在特定条件下执行任意代码。漏洞影响Node.js 26的先前版本，包括上周刚更新的26.15.0，开发者需要再次升级。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;JSON解析在服务端JavaScript中极为普遍，该漏洞可导致未认证远程攻击者崩溃应用并在特定条件下执行任意代码。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 立即升级至已修复的Node.js版本&lt;br/&gt;- 排查暴露的Node.js服务并监控异常崩溃或代码执行迹象&lt;br/&gt;- 关注项目后续安全公告&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 2026年11月6日，一名开发者在解析约380 KB的AI模型输出时遇到内存损坏，并在公开GitHub issue中记录了捕获解析异常后出现的致命进程崩溃。12月17日，Node.js贡献者Antoine du Hamel关闭该issue，确认新版本已修复此缺陷。 〔1 · Vulnerability Affects Routine JSON Request Processing〕&lt;br/&gt;- 12月16日，Node.js安全贡献者Rafael Gonzaga提交了快速通道回溯PR，并获得包括Richard Lau和Matteo Collina在内的多名项目贡献者批准。 〔1〕&lt;br/&gt;- Node.js项目于12月17日披露该严重漏洞，距离其12月安全版本发布仅八天；上周升级到26.15.0的开发者需要再次升级。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 该漏洞影响Node.js 26此前版本，即该运行时最新的LTS线；Node.js 24和22不受影响。 〔1 · Summary〕&lt;br/&gt;- 漏洞位于Node.js捆绑的Google V8 JavaScript引擎中，编号为CVE-2026-143945，CVSS评分为9.8。 〔1 · Summary〕&lt;br/&gt;- 由于JSON解析在服务端JavaScript中极为普遍，应用无需使用冷门API、实验性功能或存在漏洞的npm包即可暴露；即使代码未显式调用JSON.parse()，Express等框架的express.json()中间件也会在应用层校验前委托解析。 〔1 · Vulnerability Affects Routine JSON Request Processing〕&lt;br/&gt;- 畸形、深度嵌套的JSON可在V8解析器中触发释放后使用漏洞；尽管JavaScript应用收到SyntaxError，内存损坏已在JavaScript执行层之下发生，常规异常处理无法防护。 〔1 · Vulnerability Affects Routine JSON Request Processing〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- 安全研究员Tyler Nighswander与Claude及Anthropic Research合作报告了该问题；文章称这是通过AI辅助研究发现的V8内存损坏缺陷。 〔1 · Summary〕&lt;br/&gt;- Node.js安全团队在运行最小HTTP应用的官方Node.js 26.15.0二进制上复现了可工作的RCE利用；该演示有特定应用和部署要求，但项目警告可能存在其他利用方法，且反向代理后的部署不应假定受到保护。 〔1 · Vulnerability Affects Routine JSON Request Processing〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- 公开issue记录显示，解析约380 KB的AI模型输出后，在捕获解析异常后出现意外行为，包括致命进程崩溃；这提示处理AI生成结构化数据的应用即使没有攻击者也可能遇到畸形JSON。 〔1 · Vulnerability Affects Routine JSON Request Processing〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- 修复源自V8上游，由Chromium工程师Patrick Thier提交，标题为“[json] Encapsulate continuation stack in JsonContinuations”；该变更涉及V8 JSON解析器实现的两个文件，确保解析提前终止时按正确顺序释放内部资源。 〔1〕&lt;br/&gt;- Node.js 26用户应升级到26.15.1或更高版本，Node.js 27 alpha用户应升级到27.0.0-alpha.0.4.0或更高版本；组织应核查生产版本、重建受影响容器镜像并在升级后重启服务，仅更新npm依赖无法修复，因为受影响代码编译在运行时本身中。 〔1〕&lt;br/&gt;- Node.js项目打破常规安全发布日程，在临近假期的周四发布修复并致歉；项目称该漏洞被评为严重，因此未遵循常规日程，认为立即提供修复和通知比等待更合适的日期更有利于用户。 〔1〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 文章未说明该漏洞是否已在野被利用，也未给出除Node.js安全团队演示之外的具体利用条件；其关于AI辅助发现压缩披露窗口的讨论属于项目成员观点，而非漏洞利用证据。 〔1 · AI Is Compressing the Vulnerability Disclosure Window〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. Socket · Node.js Patches Critical Remote Code Execution Vulnerability in JSON.parse()&lt;br/&gt;   https://socket.dev/blog/nodejs-json-parse-rce&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="false">report--0f732cf2-4b6f-5b31-a583-a9fd0aa798c0</guid>
-      <title>Redis CI账户遭入侵：攻击者推送27个工作流窃取密钥</title>
-      <link>https://www.stepsecurity.io/blog/redis-ci-account-compromise-timeline</link>
-      <pubDate>Fri, 18 Dec 2026 16:47:48 GMT</pubDate>
-      <category>c:threat-intel</category>
-      <category>source:stepsecurity</category>
-      <category>archive-analysis</category>
-      <category>daily-analysis</category>
-      <category>priority-high</category>
-      <category>rss-sec-stix</category>
-      <category>threat-activity</category>
-      <category>t:credential-theft</category>
-      <category>t:github-actions</category>
-      <category>t:supply-chain</category>
-      <description>&lt;p&gt;12月14日，攻击者使用两名Redis工程师的GitHub账户在15分钟内向9个Redis仓库推送27个工作流，其中1个为探测、26个用于导出密钥，两个工作流在未受保护的环境中添加了可签名packages.redis.io的任务。Redis已更换签名密钥并表示没有软件被修改。根据Redis的说明，攻击者于12月13日通过被入侵的访问密钥读取存储的凭据，12月14日使用被入侵的GitHub令牌添加工作流，并获取了26个入门级数据库的8.4 MB备份数据。&lt;/p&gt;&lt;p&gt;影响&lt;br/&gt;攻击者利用两名Redis工程师的GitHub账户在15分钟内推送大量工作流窃取密钥，并涉及软件包签名密钥，供应链风险突出。&lt;/p&gt;&lt;p&gt;防御建议&lt;br/&gt;- 审查GitHub组织中的工作流变更和令牌使用记录&lt;br/&gt;- 轮换可能暴露的CI/CD密钥、访问密钥和签名密钥&lt;br/&gt;- 限制工作流在受保护环境中的执行权限&lt;/p&gt;&lt;h3&gt;时间线&lt;/h3&gt;&lt;p&gt;- 2026年12月13日，攻击者先入侵Redis用于管理软件测试结果的服务，并利用泄露的访问密钥读取存储的凭据；次日再使用被入侵的GitHub令牌向仓库添加工作流。Redis称当天已撤销这些令牌。 〔1 · Summary〕&lt;br/&gt;- 2026年12月14日18:45至19:00 UTC，攻击者使用两个Redis工程师的GitHub账户操作CI：一个账户向九个仓库推送27次提交，另一个账户在Terraform provider仓库三次创建并删除同一分支但未推送文件。Aikido于12月16日披露此事，Redis同日发布自己的说明。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;影响范围&lt;/h3&gt;&lt;p&gt;- 受影响的九个仓库包括RediSearch、ftsb、RedisJSON、jsonpath_rs、RedisTimeSeries、redis/docs、memtier_benchmark、redis-benchmarks-specification和vector-db-benchmark；攻击者先推送探测工作流，随后推送26个窃取密钥的工作流。 〔1 · Summary〕&lt;br/&gt;- Redis称工作流在内部仓库运行并暴露了有限数量的凭据，攻击者还从26个入门级数据库获取了8.4 MB备份数据，Redis已联系这些数据库的所有者。 〔1 · Summary〕&lt;br/&gt;- 公开的RediSearch、RedisJSON和RedisTimeSeries仓库中的工作流从未运行，因为GitHub将其挂起等待批准且无人批准；Redis已在这九个公开仓库中禁用GitHub Actions并轮换有风险的凭据。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;归因与依据&lt;/h3&gt;&lt;p&gt;- 12月15日bex攻击者推送的工作流与Redis载荷使用相同的作业和步骤名称、带标签的日志标记以及带日期的分支名模式，表明共享模板，但这不能证明是同一操作者。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;检测线索&lt;/h3&gt;&lt;p&gt;- 可搜索的分支名为i27620-secret-audit-20261215，工作流文件为.github/workflows/i27620-secret-audit.yml，日志行以I27620B_或I27620E_开头，回写文件名为i27620-secret-dump-*.txt。 〔1〕&lt;/p&gt;&lt;h3&gt;响应与修复&lt;/h3&gt;&lt;p&gt;- Redis于12月16日将packages.redis.io签名密钥替换为独立的APT和RPM密钥并重新签名两个仓库；其博客称这是预防措施，但安装页面称旧密钥已被泄露并撤销。 〔1 · Summary〕&lt;br/&gt;- Redis称攻击者未修改、替换或发布任何Redis软件，用户无需回滚、固定版本或重新安装；截至12月18日，攻击后没有新的Docker镜像、crate、PyPI发布或模块标签。 〔1 · Summary〕&lt;/p&gt;&lt;h3&gt;证据局限&lt;/h3&gt;&lt;p&gt;- 尚不清楚攻击者如何进入Redis所称的测试结果服务这一起点，也不清楚是谁推送了Terraform provider的v2.21.0标签，以及Redis和bex攻击是否由同一操作者实施。 〔1 · What we don&amp;#x27;t know〕&lt;br/&gt;- 公开记录无法显示签名密钥等秘密是存储在环境、仓库还是组织级别；日志只能证明密钥在对应运行日期已设置，不能证明12月14日前是否变更。 〔1 · Secrets outside any environment〕&lt;/p&gt;&lt;h3&gt;研判来源&lt;/h3&gt;&lt;p&gt;1. Step Security Blog · Redis CI Compromise: Secret-Dumping Workflows Pushed From Two Engineer Accounts&lt;br/&gt;   https://www.stepsecurity.io/blog/redis-ci-account-compromise-timeline&lt;/p&gt;</description>
     </item>
     <item>
       <guid isPermaLink="false">report--e48f3732-43e2-5979-9e3a-193ac5453132</guid>
